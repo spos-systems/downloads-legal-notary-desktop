@@ -24,11 +24,12 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-legal-notary
 ووقت متبقٍ، تنزيل قابل للاستئناف مع 8 محاولات تلقائية، تحقق بصمة SHA256
 إجباري، تثبيت per-user بلا أي نافذة UAC، ويعمل فوراً على أي ويندوز
 10/11 (Framework 4.7.2 مدمج في النظام) — **ملف واحد ~1.8MB** لا يتغير
-مع الإصدارات (ريليز الإصدارات نفسه موجود أيضاً على مستودع التطبيق
-`spos-systems/legal-notary-desktop`):
+مع الإصدارات (ريليز الإصدارات نفسه منشور أيضاً على مستودع التطبيق
+`spos-systems/legal-notary-desktop` — لكن المستودع خاص فروابط الزبائن
+تمر عبر المستودع العام هنا):
 
 ```
-https://github.com/spos-systems/legal-notary-desktop/releases/latest/download/SPOS-ContractOffice-Setup.exe
+https://github.com/spos-systems/downloads-legal-notary-desktop/releases/latest/download/SPOS-ContractOffice-Setup.exe
 ```
 
 > المُطلِق يُبنى مرة واحدة ويصلح للأبد: رفع إصدار جديد هنا يجعل نفس الملف
