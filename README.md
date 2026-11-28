@@ -1,0 +1,60 @@
+# SPOS Contract Office Downloads
+حزم تحديث **مكتب العقود والتوثيق** — SPOS Contract Office application packages.
+
+## التثبيت — الطريقة الموصى بها 🌟
+
+### لينكس (سطر واحد)
+```bash
+curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-legal-notary-desktop/main/SPOS-ContractOffice-Linux-Install.sh | sudo bash
+```
+ينزّل أحدث إصدار رسمي، يتحقق من بصمته SHA256، ويثبّته عبر apt.
+
+> 💡 **ظهرت لديك رسالة «Snap version of curl» أو فشل التنزيل؟** لا مشكلة —
+> المثبّت يتجاوزها تلقائياً (يستخدم wget الأصلي أولاً، أو يمرر التنزيل عبر stdout).
+> وإن أحببت بديلاً صريحاً:
+> ```bash
+> wget -qO- https://raw.githubusercontent.com/spos-systems/downloads-legal-notary-desktop/main/SPOS-ContractOffice-Linux-Install.sh | sudo bash
+> ```
+
+### ويندوز — المثبّت الجميل الصغير (واحد فقط) ⭐
+حمّل المثبّت الصغير وشغّله — **ينزّل أحدث إصدار ويثبّته تلقائياً** على جهازك
+(نفس نمط منظومة الكمبيوتر: واجهة عربية، تنزيل قابل للاستئناف، تحقق بصمة،
+بلا صلاحيات إدارية — حجمه أقل من 1MB ولا يتغير مع الإصدارات):
+
+```
+https://github.com/spos-systems/downloads-legal-notary-desktop/releases/latest/download/SPOS-ContractOffice-Setup.exe
+```
+
+> المثبّت **Bootstrapper** يُبنى مرة واحدة ويصلح للأبد: رفع إصدار جديد هنا
+> يجعل نفس الملف القديم يثبّته فوراً — لذلك لا توجد سوى **حزمة ويندوز واحدة**
+> (zip) يجلبها المثبّت والمحدّث الذاتي داخل التطبيق.
+
+## تنزيل مباشر للحزم (نسخة واحدة من كل حزمة — بلا تكرار)
+| الجهاز | الرابط الثابت (أحدث دائماً) |
+| --- | --- |
+| ويندوز — المثبّت ⭐ | `releases/latest/download/SPOS-ContractOffice-Setup.exe` |
+| ويندوز — حزمة كاملة (zip) | `releases/latest/download/SPOS-ContractOffice-Windows-x64.zip` |
+| لينكس — المثبّت (أوبونتو/ديبيان/منت/زورين) | `releases/latest/download/SPOS-ContractOffice-Linux-x64.deb` |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | `releases/latest/download/SPOS-ContractOffice-Linux-x64.AppImage` |
+| لينكس — حزمة كاملة (zip) للمحدّث الذاتي | `releases/latest/download/SPOS-ContractOffice-Linux-x64.zip` |
+
+(أضف `https://github.com/spos-systems/downloads-legal-notary-desktop/` قبل كل مسار)
+
+### 🐧 تثبيت لينكس عبر حزمة .deb
+نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
+```bash
+sudo apt install ./SPOS-ContractOffice-Linux-x64.deb
+```
+
+> ⚠️ **مركز تطبيقات أوبونتو (الواجهة الرسومية) لا يثبّت ملفات .deb المحلية**
+> في الإصدارات الحديثة (22.04 وأحدث). الحلول: سطر الأوامر أعلاه، أو المثبّت
+> بسطر واحد في أعلى الصفحة (الأسهل)، أو ثبّت `gdebi` وافتح به الحزمة.
+
+بعد التثبيت ستجد «SPOS Contract Office» في قائمة التطبيقات. للإزالة: `sudo apt remove spos-contract-office`
+(AppImage يعمل مباشرة بدون تثبيت: `chmod +x SPOS-ContractOffice-Linux-x64.AppImage && ./SPOS-ContractOffice-Linux-x64.AppImage`)
+
+## قناة التحديث
+التطبيق يحدّث نفسه تلقائياً من مظهر `notary-latest.json` في هذا المستودع
+(الإصدار + روابط الحزم + بصمات SHA256) — نفس نظام منظومة الكمبيوتر.
+
+الدعم الفني: 0935535606 • واتساب: +218 93 553 5606 • spos.ly
