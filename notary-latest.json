@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.4.0",
+  "latest_version": "1.5.0",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.4.0 — الجذر قُطع بدليل تقرير التشخيص نفسه: كانت الواجهة تسقط (تختفي ثم تعود للوحة التحكم) 6 مرات في 10 ثوانٍ برمز 0xC0000005 مع التصيير البرمجي — أي أن تعطيل GPU لم يمنع السقوط بل حشر كل أعمال الرسم داخل عملية الواجهة نفسها. عدنا حرفياً لنهج pos-pc-platform (المطبّق عند المالك على الأجهزة نفسها): ① تسريع العتاد مفعَّل افتراضياً — الرسم في عملية GPU المعزولة. ② إقلاع بـ إلكترون 44.7.0 مطابق لpos-pc-platform (بدل 43.3.0). ③ إن سقطت عملية GPU مرتين: مسح كاشها + علامة دائمة + إقلاع بلا تسريع تلقائياً. ④ إن سقط العارض لأي سبب: استرجاع صفحتك نفسه بعد لحظة. ⑤ تقرير التشخيص نفسه طوّر: ذاكرة الواجهة الحقيقية تظهر الآن (كانت ?)، مع تحذير نفاد ذاكرة الجهاز وشرح رموز السقوط بالعربية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.5.0 — جولة إصلاحات مباشرة من ملاحظات المالك بعد الاستخدام اليومي الحقيقي: ① جذر خطأ «توليد PDF» عند الزبون قُطع نهائياً (Failed to load external module puppeteer): التوليد صار بمحرك إلكترون نفسه (نافذة مخفية + printToPDF بنفس كروميوم التطبيق — بلا puppeteer ولا تنزيل كروميوم ويعمل بلا إنترنت)، وخطوط Amiri/Cairo صارت محلية داخل التطبيق بلا Google Fonts. ② «أزل كل الديبق الذي لا يلزم الزبون»: لوحة التشخيص العائمة اختفت من واجهة الزبون (الرصد الصامت والتقارير للدعم باقٍ — وتظهر اللوحة للدعم فقط بـ Ctrl+Shift+F9)، وشاشة الخطأ نظّفت من عبارات «نسخة فحص» وزر أدوات المطوّر. ③ بيانات الأطراف الإلزامية تُمنع من الأساس: لا يُحفظ طرف ناقص الإثبات/العنوان/المهنة (قابلة للتخصيص من الإعدادات ← التوثيق — والافتراضي يطابق إلزامية السابق)، والفحص يقع فور إنشاء الطرف وفور اختيار الطرفين في العقد الجديد لا بعد إكمال العقد كله. ④ «إرسال العقد للتوقيع» صار إجراءً حقيقياً: حوار يشرح ما سيحدث + إشعار الطرفين بالواتساب برسالة طلب الحضور + طباعة نسخة التوقيع مباشرة. ⑤ زر طباعة واحد وزر PDF واحد في المعاينة (كانا ثلاثة متجاورة). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.4.0 — الجذر قُطع بدليل تقرير التشخيص نفسه: كانت الواجهة تسقط (تختفي ثم تعود للوحة التحكم) 6 مرات في 10 ثوانٍ برمز 0xC0000005 مع التصيير البرمجي — أي أن تعطيل GPU لم يمنع السقوط بل حشر كل أعمال الرسم داخل عملية الواجهة نفسها. عدنا حرفياً لنهج pos-pc-platform (المطبّق عند المالك على الأجهزة نفسها): ① تسريع العتاد مفعَّل افتراضياً — الرسم في عملية GPU المعزولة. ② إقلاع بـ إلكترون 44.7.0 مطابق لpos-pc-platform (بدل 43.3.0). ③ إن سقطت عملية GPU مرتين: مسح كاشها + علامة دائمة + إقلاع بلا تسريع تلقائياً. ④ إن سقط العارض لأي سبب: استرجاع صفحتك نفسه بعد لحظة. ⑤ تقرير التشخيص نفسه طوّر: ذاكرة الواجهة الحقيقية تظهر الآن (كانت ?)، مع تحذير نفاد ذاكرة الجهاز وشرح رموز السقوط بالعربية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Setup.exe",
-    "sha256": "90f672b58bc5afc3507a503b6fec4f936aa2784c638203c211d9e0295fc7d4b7",
+    "changelog": "v1.5.0 — جولة إصلاحات مباشرة من ملاحظات المالك بعد الاستخدام اليومي الحقيقي: ① جذر خطأ «توليد PDF» عند الزبون قُطع نهائياً (Failed to load external module puppeteer): التوليد صار بمحرك إلكترون نفسه (نافذة مخفية + printToPDF بنفس كروميوم التطبيق — بلا puppeteer ولا تنزيل كروميوم ويعمل بلا إنترنت)، وخطوط Amiri/Cairo صارت محلية داخل التطبيق بلا Google Fonts. ② «أزل كل الديبق الذي لا يلزم الزبون»: لوحة التشخيص العائمة اختفت من واجهة الزبون (الرصد الصامت والتقارير للدعم باقٍ — وتظهر اللوحة للدعم فقط بـ Ctrl+Shift+F9)، وشاشة الخطأ نظّفت من عبارات «نسخة فحص» وزر أدوات المطوّر. ③ بيانات الأطراف الإلزامية تُمنع من الأساس: لا يُحفظ طرف ناقص الإثبات/العنوان/المهنة (قابلة للتخصيص من الإعدادات ← التوثيق — والافتراضي يطابق إلزامية السابق)، والفحص يقع فور إنشاء الطرف وفور اختيار الطرفين في العقد الجديد لا بعد إكمال العقد كله. ④ «إرسال العقد للتوقيع» صار إجراءً حقيقياً: حوار يشرح ما سيحدث + إشعار الطرفين بالواتساب برسالة طلب الحضور + طباعة نسخة التوقيع مباشرة. ⑤ زر طباعة واحد وزر PDF واحد في المعاينة (كانا ثلاثة متجاورة). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.0/SPOS-ContractOffice-Setup.exe",
+    "sha256": "787401aa36fdd35d48f76eebe7771141369a60d7ba67b53afca06b7e1a04d1fb",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.0"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "82042094ed4d22864a729d0dd1be0f0f3abbe11ee9607cf36a60cdce26a56725",
-    "size_mb": 269.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.0/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "6e2ab0c41e8f7988919d3bb2698311a4fc1585ba5f8a25db0fe7dc0d97497e12",
+    "size_mb": 271.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.0"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "82042094ed4d22864a729d0dd1be0f0f3abbe11ee9607cf36a60cdce26a56725",
-    "size_mb": 269.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.0/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "6e2ab0c41e8f7988919d3bb2698311a4fc1585ba5f8a25db0fe7dc0d97497e12",
+    "size_mb": 271.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.0"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "21024852540189f49c3cf42a7eacc86888dcf4883e9be1af1672f22e3a808d0f",
-    "size_mb": 229.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.0/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "9d45099ba622b5ba88a9aa7fad584c0324ee9a39012fe5b0639583b5661f3267",
+    "size_mb": 231.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.0"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "8a7cf9fe4fad44cc0d787263f4d6c1c63943aa87005515c65451ea13063b8e19",
-    "size_mb": 196.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.0/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "cd2cc9a80ea11cc32f963f3acaf870214ed27350ffdfaed3eb0b12960b43601c",
+    "size_mb": 198.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.0"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "de213c84c0c2267512a84d24184f3e6a78cf81cce4f5eea9122121be14d7281d",
-    "size_mb": 178.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.0/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "d4376ef65d692ef33260ac838ebe7785399df318a47bebfbbcd6c688f9e1f79c",
+    "size_mb": 180.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.0"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Setup.exe",
-    "sha256": "90f672b58bc5afc3507a503b6fec4f936aa2784c638203c211d9e0295fc7d4b7",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.0/SPOS-ContractOffice-Setup.exe",
+    "sha256": "787401aa36fdd35d48f76eebe7771141369a60d7ba67b53afca06b7e1a04d1fb",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.0"
   }
 }
