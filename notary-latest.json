@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.3.5",
+  "latest_version": "1.4.0",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.3.5 — نسخة التشخيص (بناء دي بَق) بطلب المالك بعد استمرار الأعراض عبر الجولات: «الآن لا نريد بناء عادياً بل بناء ديبق يعرض لنا الأخطاء لنحدد السبب». ① لوحة «تشخيص مباشر» تظهر داخل كل صفحة: الصفحة الحالية، عدد سقوطات الواجهة وآخر سبب، الذاكرة الحية، آخر أخطاء جافاسكربت، والطلبات البطيئة/الفاشلة — مع أزرار نسخ التقرير وأدوات المطوّر. ② شاشة الخطأ صارت تشخيصية كاملة: السبب الفعلي بالعربية (سبب السقوط ورمزه والصفحة)، جدول السقوطات، الأخطاء بتتبعاتها الكاملة، عينات الذاكرة، وأزرار نسص التقرير الكامل وحفظه على سطح المكتب — بدل رسالة «مشكلة مؤقتة» العامة. ③ تقرير تشخيصي كامل يُكتب تلقائياً عند كل سقوط (diagnostic-report-latest.txt + أرشيف لكل حادثة) يشمل: آخر الصفحات، السقوطات بأسبابها وصفحاتها، فشلات التحميل، أخطاء الواجهة بتتبعاتها، كل الطلبات الشبكية بحجمها ومدتها، عينات الذاكرة، ملفات الانهيار الأصلية (minidumps)، وآخر سطور السجل. ④ إصلاح زر «إعادة المحاولة» في شاشة الخطأ — كان ميتاً في كل النسخ السابقة (استدلال require() مستحيل تحت contextIsolation) وهو سبب «سنبقى هكذا للأبد». ⑤ إصلاح سجل server.log (كان سطراً واحداً متصلاً بلا أسطر جديدة). ⑥ مسجّل انهيارات أصلي (crashReporter) بملفات minidump محلية عند أي سقوط حقيقي. مفحوصة بالكامل: قتل العارض عمداً 6 مرات في نسخة مُغلَّفة — كل سقوط مُسجل بسببه وصفحته، التقرير يُكتب فوراً، وشاشة الخطأ تعرض السبب الفعلي. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً. أرسل التقرير للدعم (واتساب 0935535606) فور أي مشكلة وسيصلنا سببها القطعي.",
+  "changelog": "v1.4.0 — الجذر قُطع بدليل تقرير التشخيص نفسه: كانت الواجهة تسقط (تختفي ثم تعود للوحة التحكم) 6 مرات في 10 ثوانٍ برمز 0xC0000005 مع التصيير البرمجي — أي أن تعطيل GPU لم يمنع السقوط بل حشر كل أعمال الرسم داخل عملية الواجهة نفسها. عدنا حرفياً لنهج pos-pc-platform (المطبّق عند المالك على الأجهزة نفسها): ① تسريع العتاد مفعَّل افتراضياً — الرسم في عملية GPU المعزولة. ② إقلاع بـ إلكترون 44.7.0 مطابق لpos-pc-platform (بدل 43.3.0). ③ إن سقطت عملية GPU مرتين: مسح كاشها + علامة دائمة + إقلاع بلا تسريع تلقائياً. ④ إن سقط العارض لأي سبب: استرجاع صفحتك نفسه بعد لحظة. ⑤ تقرير التشخيص نفسه طوّر: ذاكرة الواجهة الحقيقية تظهر الآن (كانت ?)، مع تحذير نفاد ذاكرة الجهاز وشرح رموز السقوط بالعربية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.3.5 — نسخة التشخيص (بناء دي بَق) بطلب المالك بعد استمرار الأعراض عبر الجولات: «الآن لا نريد بناء عادياً بل بناء ديبق يعرض لنا الأخطاء لنحدد السبب». ① لوحة «تشخيص مباشر» تظهر داخل كل صفحة: الصفحة الحالية، عدد سقوطات الواجهة وآخر سبب، الذاكرة الحية، آخر أخطاء جافاسكربت، والطلبات البطيئة/الفاشلة — مع أزرار نسخ التقرير وأدوات المطوّر. ② شاشة الخطأ صارت تشخيصية كاملة: السبب الفعلي بالعربية (سبب السقوط ورمزه والصفحة)، جدول السقوطات، الأخطاء بتتبعاتها الكاملة، عينات الذاكرة، وأزرار نسص التقرير الكامل وحفظه على سطح المكتب — بدل رسالة «مشكلة مؤقتة» العامة. ③ تقرير تشخيصي كامل يُكتب تلقائياً عند كل سقوط (diagnostic-report-latest.txt + أرشيف لكل حادثة) يشمل: آخر الصفحات، السقوطات بأسبابها وصفحاتها، فشلات التحميل، أخطاء الواجهة بتتبعاتها، كل الطلبات الشبكية بحجمها ومدتها، عينات الذاكرة، ملفات الانهيار الأصلية (minidumps)، وآخر سطور السجل. ④ إصلاح زر «إعادة المحاولة» في شاشة الخطأ — كان ميتاً في كل النسخ السابقة (استدلال require() مستحيل تحت contextIsolation) وهو سبب «سنبقى هكذا للأبد». ⑤ إصلاح سجل server.log (كان سطراً واحداً متصلاً بلا أسطر جديدة). ⑥ مسجّل انهيارات أصلي (crashReporter) بملفات minidump محلية عند أي سقوط حقيقي. مفحوصة بالكامل: قتل العارض عمداً 6 مرات في نسخة مُغلَّفة — كل سقوط مُسجل بسببه وصفحته، التقرير يُكتب فوراً، وشاشة الخطأ تعرض السبب الفعلي. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً. أرسل التقرير للدعم (واتساب 0935535606) فور أي مشكلة وسيصلنا سببها القطعي.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Setup.exe",
-    "sha256": "6dea4a327d0d33129e65ac1256a58c0c79ae897abc00de1a69d84f08fa749216",
+    "changelog": "v1.4.0 — الجذر قُطع بدليل تقرير التشخيص نفسه: كانت الواجهة تسقط (تختفي ثم تعود للوحة التحكم) 6 مرات في 10 ثوانٍ برمز 0xC0000005 مع التصيير البرمجي — أي أن تعطيل GPU لم يمنع السقوط بل حشر كل أعمال الرسم داخل عملية الواجهة نفسها. عدنا حرفياً لنهج pos-pc-platform (المطبّق عند المالك على الأجهزة نفسها): ① تسريع العتاد مفعَّل افتراضياً — الرسم في عملية GPU المعزولة. ② إقلاع بـ إلكترون 44.7.0 مطابق لpos-pc-platform (بدل 43.3.0). ③ إن سقطت عملية GPU مرتين: مسح كاشها + علامة دائمة + إقلاع بلا تسريع تلقائياً. ④ إن سقط العارض لأي سبب: استرجاع صفحتك نفسه بعد لحظة. ⑤ تقرير التشخيص نفسه طوّر: ذاكرة الواجهة الحقيقية تظهر الآن (كانت ?)، مع تحذير نفاد ذاكرة الجهاز وشرح رموز السقوط بالعربية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Setup.exe",
+    "sha256": "90f672b58bc5afc3507a503b6fec4f936aa2784c638203c211d9e0295fc7d4b7",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "fc29edc6ab390de9bad518e6734e8824fcfdc65ecf48465830c6ebdb07f4365b",
-    "size_mb": 256.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "82042094ed4d22864a729d0dd1be0f0f3abbe11ee9607cf36a60cdce26a56725",
+    "size_mb": 269.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "fc29edc6ab390de9bad518e6734e8824fcfdc65ecf48465830c6ebdb07f4365b",
-    "size_mb": 256.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "82042094ed4d22864a729d0dd1be0f0f3abbe11ee9607cf36a60cdce26a56725",
+    "size_mb": 269.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "79c4bd336bffb055cddb0ec360ed73bd2841b86ecc032e9a913d1efa502ca48d",
-    "size_mb": 225,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "21024852540189f49c3cf42a7eacc86888dcf4883e9be1af1672f22e3a808d0f",
+    "size_mb": 229.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "26f868027e8cf511a4e0eac6fc99b10f62f94f519d5bad93cfb3b3091a9b3d3f",
-    "size_mb": 192.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "8a7cf9fe4fad44cc0d787263f4d6c1c63943aa87005515c65451ea13063b8e19",
+    "size_mb": 196.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "fe435114cfb5bed0dc31a9c3d49e6f66605ae7edcb953f60a8113c8060109afc",
-    "size_mb": 173.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "de213c84c0c2267512a84d24184f3e6a78cf81cce4f5eea9122121be14d7281d",
+    "size_mb": 178.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Setup.exe",
-    "sha256": "6dea4a327d0d33129e65ac1256a58c0c79ae897abc00de1a69d84f08fa749216",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.4.0/SPOS-ContractOffice-Setup.exe",
+    "sha256": "90f672b58bc5afc3507a503b6fec4f936aa2784c638203c211d9e0295fc7d4b7",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.4.0"
   }
 }
