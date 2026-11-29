@@ -1,26 +1,26 @@
 {
-  "latest_version": "1.3.4",
+  "latest_version": "1.3.5",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.3.4 — جذر «يختفي كل شيء من الشاشة ثم تعود المنظومة للوحة التحكم» مُغلق بقياس فعلي: ① كل القوائم صارت نحيلة (العقود المؤرشفة والمرفقات والنسخ الموقعة والتوقيعات والعقد المفرد بصور الأطراف) — كان كل منها يشحن صور وملفات base64 كاملة بعشرات الميغابايتات في ذاكرة الواجهة (قيس: 43.7KB و11.2KB بدل عشرات الميغابايتات)، والملف يُجلب عند المعاينة من خدمة مستقلة بذاكرة تخزين ETag/304 فلا يُنزَّل إلا مرة. ② الكتابة في حقول البحث لم تعد تجمّد الواجهة (اختبار حرفاً حرفاً — الكومة مستوية 14-43MB على قاعدة 371MB). ③ إن سقط العارض لأي سبب: يستعيد التطبيق صفحتك نفسها (لا يعود للوحة التحكم) مع إشعار واضح «تم استرجاع الصفحة بعد انقطاع مفاجئ» — مُتحقق بقتل العارض عمداً في الاختبار. ④ قاعدة البيانات المدمجة مضبوطة للشبكات الكبيرة (150 اتصالاً بدل 60 + ذاكرة أعلى). تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.3.5 — نسخة التشخيص (بناء دي بَق) بطلب المالك بعد استمرار الأعراض عبر الجولات: «الآن لا نريد بناء عادياً بل بناء ديبق يعرض لنا الأخطاء لنحدد السبب». ① لوحة «تشخيص مباشر» تظهر داخل كل صفحة: الصفحة الحالية، عدد سقوطات الواجهة وآخر سبب، الذاكرة الحية، آخر أخطاء جافاسكربت، والطلبات البطيئة/الفاشلة — مع أزرار نسخ التقرير وأدوات المطوّر. ② شاشة الخطأ صارت تشخيصية كاملة: السبب الفعلي بالعربية (سبب السقوط ورمزه والصفحة)، جدول السقوطات، الأخطاء بتتبعاتها الكاملة، عينات الذاكرة، وأزرار نسص التقرير الكامل وحفظه على سطح المكتب — بدل رسالة «مشكلة مؤقتة» العامة. ③ تقرير تشخيصي كامل يُكتب تلقائياً عند كل سقوط (diagnostic-report-latest.txt + أرشيف لكل حادثة) يشمل: آخر الصفحات، السقوطات بأسبابها وصفحاتها، فشلات التحميل، أخطاء الواجهة بتتبعاتها، كل الطلبات الشبكية بحجمها ومدتها، عينات الذاكرة، ملفات الانهيار الأصلية (minidumps)، وآخر سطور السجل. ④ إصلاح زر «إعادة المحاولة» في شاشة الخطأ — كان ميتاً في كل النسخ السابقة (استدلال require() مستحيل تحت contextIsolation) وهو سبب «سنبقى هكذا للأبد». ⑤ إصلاح سجل server.log (كان سطراً واحداً متصلاً بلا أسطر جديدة). ⑥ مسجّل انهيارات أصلي (crashReporter) بملفات minidump محلية عند أي سقوط حقيقي. مفحوصة بالكامل: قتل العارض عمداً 6 مرات في نسخة مُغلَّفة — كل سقوط مُسجل بسببه وصفحته، التقرير يُكتب فوراً، وشاشة الخطأ تعرض السبب الفعلي. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً. أرسل التقرير للدعم (واتساب 0935535606) فور أي مشكلة وسيصلنا سببها القطعي.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.3.4 — جذر «يختفي كل شيء من الشاشة ثم تعود المنظومة للوحة التحكم» مُغلق بقياس فعلي: ① كل القوائم صارت نحيلة (العقود المؤرشفة والمرفقات والنسخ الموقعة والتوقيعات والعقد المفرد بصور الأطراف) — كان كل منها يشحن صور وملفات base64 كاملة بعشرات الميغابايتات في ذاكرة الواجهة (قيس: 43.7KB و11.2KB بدل عشرات الميغابايتات)، والملف يُجلب عند المعاينة من خدمة مستقلة بذاكرة تخزين ETag/304 فلا يُنزَّل إلا مرة. ② الكتابة في حقول البحث لم تعد تجمّد الواجهة (اختبار حرفاً حرفاً — الكومة مستوية 14-43MB على قاعدة 371MB). ③ إن سقط العارض لأي سبب: يستعيد التطبيق صفحتك نفسها (لا يعود للوحة التحكم) مع إشعار واضح «تم استرجاع الصفحة بعد انقطاع مفاجئ» — مُتحقق بقتل العارض عمداً في الاختبار. ④ قاعدة البيانات المدمجة مضبوطة للشبكات الكبيرة (150 اتصالاً بدل 60 + ذاكرة أعلى). تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Setup.exe",
+    "changelog": "v1.3.5 — نسخة التشخيص (بناء دي بَق) بطلب المالك بعد استمرار الأعراض عبر الجولات: «الآن لا نريد بناء عادياً بل بناء ديبق يعرض لنا الأخطاء لنحدد السبب». ① لوحة «تشخيص مباشر» تظهر داخل كل صفحة: الصفحة الحالية، عدد سقوطات الواجهة وآخر سبب، الذاكرة الحية، آخر أخطاء جافاسكربت، والطلبات البطيئة/الفاشلة — مع أزرار نسخ التقرير وأدوات المطوّر. ② شاشة الخطأ صارت تشخيصية كاملة: السبب الفعلي بالعربية (سبب السقوط ورمزه والصفحة)، جدول السقوطات، الأخطاء بتتبعاتها الكاملة، عينات الذاكرة، وأزرار نسص التقرير الكامل وحفظه على سطح المكتب — بدل رسالة «مشكلة مؤقتة» العامة. ③ تقرير تشخيصي كامل يُكتب تلقائياً عند كل سقوط (diagnostic-report-latest.txt + أرشيف لكل حادثة) يشمل: آخر الصفحات، السقوطات بأسبابها وصفحاتها، فشلات التحميل، أخطاء الواجهة بتتبعاتها، كل الطلبات الشبكية بحجمها ومدتها، عينات الذاكرة، ملفات الانهيار الأصلية (minidumps)، وآخر سطور السجل. ④ إصلاح زر «إعادة المحاولة» في شاشة الخطأ — كان ميتاً في كل النسخ السابقة (استدلال require() مستحيل تحت contextIsolation) وهو سبب «سنبقى هكذا للأبد». ⑤ إصلاح سجل server.log (كان سطراً واحداً متصلاً بلا أسطر جديدة). ⑥ مسجّل انهيارات أصلي (crashReporter) بملفات minidump محلية عند أي سقوط حقيقي. مفحوصة بالكامل: قتل العارض عمداً 6 مرات في نسخة مُغلَّفة — كل سقوط مُسجل بسببه وصفحته، التقرير يُكتب فوراً، وشاشة الخطأ تعرض السبب الفعلي. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً. أرسل التقرير للدعم (واتساب 0935535606) فور أي مشكلة وسيصلنا سببها القطعي.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Setup.exe",
     "sha256": "6dea4a327d0d33129e65ac1256a58c0c79ae897abc00de1a69d84f08fa749216",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "9051b6873f1577b99aef92956f45975857d6fa406551c2977673b8599e3524b5",
-    "size_mb": 258.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "fc29edc6ab390de9bad518e6734e8824fcfdc65ecf48465830c6ebdb07f4365b",
+    "size_mb": 256.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "9051b6873f1577b99aef92956f45975857d6fa406551c2977673b8599e3524b5",
-    "size_mb": 258.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "fc29edc6ab390de9bad518e6734e8824fcfdc65ecf48465830c6ebdb07f4365b",
+    "size_mb": 256.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
   },
   "linux": {
     "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Linux-x64.zip",
@@ -41,9 +41,9 @@
     "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.5/SPOS-ContractOffice-Setup.exe",
     "sha256": "6dea4a327d0d33129e65ac1256a58c0c79ae897abc00de1a69d84f08fa749216",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.5"
   }
 }
