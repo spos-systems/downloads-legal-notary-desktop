@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.3.3",
+  "latest_version": "1.3.4",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.3.3 — علاج الشاشة البيضاء والتجميد نهائياً بنهج pos-pc-platform (صمود التشغيل): إذا صارت الشاشة بيضاء وعلق التطبيق (الإعدادات مثلاً أو عند إضافة الأطراف) ولا يستقيم شيء إلا بإغلاق البرنامج وفتحه من جديد — فذلك سقوط عملية العارض أو عملية GPU (تعريفات رسوميات طائشة على أجهزة المكاتب). الآن ثلاث طبقات حماية: ① سقوط GPU مرتين ← إعادة تشغيل تلقائية بلا تسريع عتاد + علامة دائمة تقلع بها كل الجلسات التالية مستقرة. ② مقتل العارض ← إعادة تحميل الصفحة تلقائياً بعد لحظة (بدل نافذة بيضاء ميتة) وبعد 5 مرات تظهر صفحة خطأ عربية واضحة. ③ مسح كاش GPU التالف تلقائياً بعد التحديث وقبل أول نافذة. كل تجمّد أو خطأ واجهة يُسجَّل الآن في server.log فيرينا التشخيص الحقيقي في المرة القادمة. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.3.4 — جذر «يختفي كل شيء من الشاشة ثم تعود المنظومة للوحة التحكم» مُغلق بقياس فعلي: ① كل القوائم صارت نحيلة (العقود المؤرشفة والمرفقات والنسخ الموقعة والتوقيعات والعقد المفرد بصور الأطراف) — كان كل منها يشحن صور وملفات base64 كاملة بعشرات الميغابايتات في ذاكرة الواجهة (قيس: 43.7KB و11.2KB بدل عشرات الميغابايتات)، والملف يُجلب عند المعاينة من خدمة مستقلة بذاكرة تخزين ETag/304 فلا يُنزَّل إلا مرة. ② الكتابة في حقول البحث لم تعد تجمّد الواجهة (اختبار حرفاً حرفاً — الكومة مستوية 14-43MB على قاعدة 371MB). ③ إن سقط العارض لأي سبب: يستعيد التطبيق صفحتك نفسها (لا يعود للوحة التحكم) مع إشعار واضح «تم استرجاع الصفحة بعد انقطاع مفاجئ» — مُتحقق بقتل العارض عمداً في الاختبار. ④ قاعدة البيانات المدمجة مضبوطة للشبكات الكبيرة (150 اتصالاً بدل 60 + ذاكرة أعلى). تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.3.3 — علاج الشاشة البيضاء والتجميد نهائياً بنهج pos-pc-platform (صمود التشغيل): إذا صارت الشاشة بيضاء وعلق التطبيق (الإعدادات مثلاً أو عند إضافة الأطراف) ولا يستقيم شيء إلا بإغلاق البرنامج وفتحه من جديد — فذلك سقوط عملية العارض أو عملية GPU (تعريفات رسوميات طائشة على أجهزة المكاتب). الآن ثلاث طبقات حماية: ① سقوط GPU مرتين ← إعادة تشغيل تلقائية بلا تسريع عتاد + علامة دائمة تقلع بها كل الجلسات التالية مستقرة. ② مقتل العارض ← إعادة تحميل الصفحة تلقائياً بعد لحظة (بدل نافذة بيضاء ميتة) وبعد 5 مرات تظهر صفحة خطأ عربية واضحة. ③ مسح كاش GPU التالف تلقائياً بعد التحديث وقبل أول نافذة. كل تجمّد أو خطأ واجهة يُسجَّل الآن في server.log فيرينا التشخيص الحقيقي في المرة القادمة. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.3/SPOS-ContractOffice-Setup.exe",
-    "sha256": "2bcc3fe00b3f5b4f97b214910854a4bcd66d393c7ecb86e08b51f78d1887cc60",
+    "changelog": "v1.3.4 — جذر «يختفي كل شيء من الشاشة ثم تعود المنظومة للوحة التحكم» مُغلق بقياس فعلي: ① كل القوائم صارت نحيلة (العقود المؤرشفة والمرفقات والنسخ الموقعة والتوقيعات والعقد المفرد بصور الأطراف) — كان كل منها يشحن صور وملفات base64 كاملة بعشرات الميغابايتات في ذاكرة الواجهة (قيس: 43.7KB و11.2KB بدل عشرات الميغابايتات)، والملف يُجلب عند المعاينة من خدمة مستقلة بذاكرة تخزين ETag/304 فلا يُنزَّل إلا مرة. ② الكتابة في حقول البحث لم تعد تجمّد الواجهة (اختبار حرفاً حرفاً — الكومة مستوية 14-43MB على قاعدة 371MB). ③ إن سقط العارض لأي سبب: يستعيد التطبيق صفحتك نفسها (لا يعود للوحة التحكم) مع إشعار واضح «تم استرجاع الصفحة بعد انقطاع مفاجئ» — مُتحقق بقتل العارض عمداً في الاختبار. ④ قاعدة البيانات المدمجة مضبوطة للشبكات الكبيرة (150 اتصالاً بدل 60 + ذاكرة أعلى). تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Setup.exe",
+    "sha256": "6dea4a327d0d33129e65ac1256a58c0c79ae897abc00de1a69d84f08fa749216",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.3"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.3/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "0395da5bcfce4ed307c77f9ebb95d824775074cd4912806d19453f0582f74db7",
-    "size_mb": 258,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.3"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "9051b6873f1577b99aef92956f45975857d6fa406551c2977673b8599e3524b5",
+    "size_mb": 258.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.3/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "0395da5bcfce4ed307c77f9ebb95d824775074cd4912806d19453f0582f74db7",
-    "size_mb": 258,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.3"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "9051b6873f1577b99aef92956f45975857d6fa406551c2977673b8599e3524b5",
+    "size_mb": 258.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.3/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "2225c317fb049a277b6b1300d4ba272b1d87c71d676b08e70874a5f7c3cdf575",
-    "size_mb": 224.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.3"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "79c4bd336bffb055cddb0ec360ed73bd2841b86ecc032e9a913d1efa502ca48d",
+    "size_mb": 225,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.3/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "8b54320d1e7a3ebd40255b0aeb4bc4422bfd0760becbf17106920c543009c333",
-    "size_mb": 192.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.3"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "26f868027e8cf511a4e0eac6fc99b10f62f94f519d5bad93cfb3b3091a9b3d3f",
+    "size_mb": 192.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.3/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "2516f6ed99a6f8b6e0a37d2e029be36791458dc234a2d78d2b699258237b80e3",
-    "size_mb": 173.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.3"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "fe435114cfb5bed0dc31a9c3d49e6f66605ae7edcb953f60a8113c8060109afc",
+    "size_mb": 173.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.3/SPOS-ContractOffice-Setup.exe",
-    "sha256": "2bcc3fe00b3f5b4f97b214910854a4bcd66d393c7ecb86e08b51f78d1887cc60",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.3.4/SPOS-ContractOffice-Setup.exe",
+    "sha256": "6dea4a327d0d33129e65ac1256a58c0c79ae897abc00de1a69d84f08fa749216",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.3"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.3.4"
   }
 }
