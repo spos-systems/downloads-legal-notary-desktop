@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.7.0",
+  "latest_version": "1.8.0",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.7.0 — إصلاح جذري لبلاغ المالك عن المقاعد والأجهزة الفرعية: ① «أخذ الجهاز مقعداً وبقي مقعدي الواحد — نظرياً مقاعد غير محدودة» انتهى: المزامنة كانت تعيد إنشاء مقعد فارغ من بيانات خادم التراخيص بعد كل احتلال (الاحتلال محلي أصلاً بنهج pos-pc-platform) — الآن مصالحة حقيقية: السعة الصالحة من مقاعد الترخيص غير المنتهية، والمشغول محلياً مصان، ولا يُولد مقعد فارغ جديد بعد الامتلاء أبداً. ② «رغم موافقتي بقى الفرعي في جاري الاتصال إلى ما لا نهاية» انتهى من جذره: موافقة UDP واحدة قد تضيع أو يحجبها جدار حماية ويندوز على الجهاز الفرعي — الآن الجهاز الفرعي يستطلع حالة موافقته عبر HTTP كل 3 ثوانٍ (نهج clientPairPoll في pos-pc-platform) مع إعادة إرسال طلب الاقتران كل 10 ثوانٍ، وبيانات الدخول تبقى مشفرة AES-256-GCM. ③ إصلاح جذري خفي: الجهاز الفرعي كان يكتب فوق إعدادات الجهاز الرئيسي المشتركة فيحول دوره إلى «فرعي» فيتوقف تشغيل خدمة الشبكة تلقائياً على الرئيسي بعد أول إقلاع — الدور صار محفوظاً محلياً على كل جهاز مع إصلاح تلقائي للرئيسيين المتأثرة. ④ المقاعد المؤقتة المنتهية لا تُحتسب فارغة ولا تُشغل، مع إنذار واضح عند تجاوز عدد الأجهزة سعة الترخيص، ومهلات صريحة لكل طلبات الشبكة فلا تعليق بلا نهاية. فحص دخاني شامل على البناء من المصدر بتدفق المقاعد كاملاً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.8.0 — الوثائق بصيغة المكاتب الليبية الحقيقية: 📝 شكل العقد مطابق للمعاينة تماماً وعقد السيارة في صفحة واحدة. 🏭 بلد الصنع يظهر في عقد السيارة. 👤 تسجيل طرف جديد كامل: الإثبات بأي وثيقة (جواز/بطاقة/رقم وطني) والجنسية حرة. ✋ الشهود اختياريون في كل العقود. 🔴 الحقول الناقصة تظهر بالأحمر فوراً. 🚪 أُصلحت نافذة الدخول. 🐧 التحديث في لينوكس يعمل. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.7.0 — إصلاح جذري لبلاغ المالك عن المقاعد والأجهزة الفرعية: ① «أخذ الجهاز مقعداً وبقي مقعدي الواحد — نظرياً مقاعد غير محدودة» انتهى: المزامنة كانت تعيد إنشاء مقعد فارغ من بيانات خادم التراخيص بعد كل احتلال (الاحتلال محلي أصلاً بنهج pos-pc-platform) — الآن مصالحة حقيقية: السعة الصالحة من مقاعد الترخيص غير المنتهية، والمشغول محلياً مصان، ولا يُولد مقعد فارغ جديد بعد الامتلاء أبداً. ② «رغم موافقتي بقى الفرعي في جاري الاتصال إلى ما لا نهاية» انتهى من جذره: موافقة UDP واحدة قد تضيع أو يحجبها جدار حماية ويندوز على الجهاز الفرعي — الآن الجهاز الفرعي يستطلع حالة موافقته عبر HTTP كل 3 ثوانٍ (نهج clientPairPoll في pos-pc-platform) مع إعادة إرسال طلب الاقتران كل 10 ثوانٍ، وبيانات الدخول تبقى مشفرة AES-256-GCM. ③ إصلاح جذري خفي: الجهاز الفرعي كان يكتب فوق إعدادات الجهاز الرئيسي المشتركة فيحول دوره إلى «فرعي» فيتوقف تشغيل خدمة الشبكة تلقائياً على الرئيسي بعد أول إقلاع — الدور صار محفوظاً محلياً على كل جهاز مع إصلاح تلقائي للرئيسيين المتأثرة. ④ المقاعد المؤقتة المنتهية لا تُحتسب فارغة ولا تُشغل، مع إنذار واضح عند تجاوز عدد الأجهزة سعة الترخيص، ومهلات صريحة لكل طلبات الشبكة فلا تعليق بلا نهاية. فحص دخاني شامل على البناء من المصدر بتدفق المقاعد كاملاً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.7.0/SPOS-ContractOffice-Setup.exe",
-    "sha256": "fc39521ecd11e42285d1f02b7498bfb62da41010ae4e70f0440f9bad5fca7833",
+    "changelog": "v1.8.0 — الوثائق بصيغة المكاتب الليبية الحقيقية: 📝 شكل العقد مطابق للمعاينة تماماً وعقد السيارة في صفحة واحدة. 🏭 بلد الصنع يظهر في عقد السيارة. 👤 تسجيل طرف جديد كامل: الإثبات بأي وثيقة (جواز/بطاقة/رقم وطني) والجنسية حرة. ✋ الشهود اختياريون في كل العقود. 🔴 الحقول الناقصة تظهر بالأحمر فوراً. 🚪 أُصلحت نافذة الدخول. 🐧 التحديث في لينوكس يعمل. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.8.0/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ecdbc9fa3e232a730f5a01c080d50446208d2e125a77b77fabeb09731d5d8dc3",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.8.0"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.7.0/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "0da3a7543c430a12e756ff81e0048672cdaacf1958c82e26e187ae52a921c4b3",
-    "size_mb": 294.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.7.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.8.0/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "b7909c5781c4e116cdabbe033434ba5a19b750f1df68741d6c953a0f4dac7a97",
+    "size_mb": 344.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.8.0"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.7.0/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "0da3a7543c430a12e756ff81e0048672cdaacf1958c82e26e187ae52a921c4b3",
-    "size_mb": 294.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.7.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.8.0/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "b7909c5781c4e116cdabbe033434ba5a19b750f1df68741d6c953a0f4dac7a97",
+    "size_mb": 344.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.8.0"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.7.0/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "1eabc92686a5545075e6706c1bed07a18d167e70295a73dc6046ffb4047df75e",
-    "size_mb": 254.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.7.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.8.0/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "b8495672d6406f69069c91fca0dca26b1346c5448d682fd795a8d147648ad609",
+    "size_mb": 305.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.8.0"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.7.0/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "4b47aebf1dcf23ed5d123ccab476129afbaa66e63af7abb13f7f28e1b1b3f0f9",
-    "size_mb": 221.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.7.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.8.0/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "65aaa96641ab6d22b7261e41679c452fdb2c29e5e8c85d5452a102791ac0db74",
+    "size_mb": 248.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.8.0"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.7.0/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "d9a017c76c78862c72f8f47e84a6dc4bcfbad0344e59d7f18498cc326e2b137d",
-    "size_mb": 204.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.7.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.8.0/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "44bbaf9c70c443a2a8fd2e90b088bf4ae245fb231562e10ee27bcb194166cdaf",
+    "size_mb": 253.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.8.0"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.7.0/SPOS-ContractOffice-Setup.exe",
-    "sha256": "fc39521ecd11e42285d1f02b7498bfb62da41010ae4e70f0440f9bad5fca7833",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.8.0/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ecdbc9fa3e232a730f5a01c080d50446208d2e125a77b77fabeb09731d5d8dc3",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.8.0"
   }
 }
