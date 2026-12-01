@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.5.1",
+  "latest_version": "1.5.2",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.5.1 — إصلاح إضافة الجهاز الفرعي من جذره: ① «خطأ في الموافقة» مع psql انتهى — إنشاء حساب قاعدة البيانات للجهاز الفرعي صار عبر عميل PostgreSQL المدمج بصلاحيات مدير العنقود (بلا psql من مسار النظام). ② «أساساً لا يجب أن يظهر الطلب لعدم وجود مقعد» — الجهاز بلا مقعد فارغ يُرفض فوراً ولا يظهر أي طلب معلق للمدير. ③ الموافقة تحتل المقعد فعلياً (الإحصائيات صارت صحيحة) وفك الارتباط يحذف حساب قاعدة البيانات للجهاز المفكوك. ④ إصلاح سباق تسجيل معالج الاقتران بين ثلاثة مواقع (صار مركزياً). فحص دخاني شامل 48/48 بجهاز افتراضي كامل: موافقة ثم مفتاح مشفر ثم اتصال القاعدة من الشبكة بحساب الجهاز ثم تجديد ثم بوابة المقاعد ثم فك الارتباط. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.5.2 — إصلاح جذري لبلاغ المالك عن المقاعد والأجهزة الفرعية: ① «أخذ الجهاز مقعداً وبقي مقعدي الواحد — نظرياً مقاعد غير محدودة» انتهى: المزامنة كانت تعيد إنشاء مقعد فارغ من بيانات خادم التراخيص بعد كل احتلال (الاحتلال محلي أصلاً بنهج pos-pc-platform) — الآن مصالحة حقيقية: السعة الصالحة من مقاعد الترخيص غير المنتهية، والمشغول محلياً مصان، ولا يُولد مقعد فارغ جديد بعد الامتلاء أبداً. ② «رغم موافقتي بقى الفرعي في جاري الاتصال إلى ما لا نهاية» انتهى من جذره: موافقة UDP واحدة قد تضيع أو يحجبها جدار حماية ويندوز على الجهاز الفرعي — الآن الجهاز الفرعي يستطلع حالة موافقته عبر HTTP كل 3 ثوانٍ (نهج clientPairPoll في pos-pc-platform) مع إعادة إرسال طلب الاقتران كل 10 ثوانٍ، وبيانات الدخول تبقى مشفرة AES-256-GCM. ③ إصلاح جذري خفي: الجهاز الفرعي كان يكتب فوق إعدادات الجهاز الرئيسي المشتركة فيحول دوره إلى «فرعي» فيتوقف تشغيل خدمة الشبكة تلقائياً على الرئيسي بعد أول إقلاع — الدور صار محفوظاً محلياً على كل جهاز مع إصلاح تلقائي للرئيسيين المتأثرة. ④ المقاعد المؤقتة المنتهية لا تُحتسب فارغة ولا تُشغل، مع إنذار واضح عند تجاوز عدد الأجهزة سعة الترخيص، ومهلات صريحة لكل طلبات الشبكة فلا تعليق بلا نهاية. فحص دخاني شامل على البناء من المصدر بتدفق المقاعد كاملاً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.5.1 — إصلاح إضافة الجهاز الفرعي من جذره: ① «خطأ في الموافقة» مع psql انتهى — إنشاء حساب قاعدة البيانات للجهاز الفرعي صار عبر عميل PostgreSQL المدمج بصلاحيات مدير العنقود (بلا psql من مسار النظام). ② «أساساً لا يجب أن يظهر الطلب لعدم وجود مقعد» — الجهاز بلا مقعد فارغ يُرفض فوراً ولا يظهر أي طلب معلق للمدير. ③ الموافقة تحتل المقعد فعلياً (الإحصائيات صارت صحيحة) وفك الارتباط يحذف حساب قاعدة البيانات للجهاز المفكوك. ④ إصلاح سباق تسجيل معالج الاقتران بين ثلاثة مواقع (صار مركزياً). فحص دخاني شامل 48/48 بجهاز افتراضي كامل: موافقة ثم مفتاح مشفر ثم اتصال القاعدة من الشبكة بحساب الجهاز ثم تجديد ثم بوابة المقاعد ثم فك الارتباط. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.1/SPOS-ContractOffice-Setup.exe",
+    "changelog": "v1.5.2 — إصلاح جذري لبلاغ المالك عن المقاعد والأجهزة الفرعية: ① «أخذ الجهاز مقعداً وبقي مقعدي الواحد — نظرياً مقاعد غير محدودة» انتهى: المزامنة كانت تعيد إنشاء مقعد فارغ من بيانات خادم التراخيص بعد كل احتلال (الاحتلال محلي أصلاً بنهج pos-pc-platform) — الآن مصالحة حقيقية: السعة الصالحة من مقاعد الترخيص غير المنتهية، والمشغول محلياً مصان، ولا يُولد مقعد فارغ جديد بعد الامتلاء أبداً. ② «رغم موافقتي بقى الفرعي في جاري الاتصال إلى ما لا نهاية» انتهى من جذره: موافقة UDP واحدة قد تضيع أو يحجبها جدار حماية ويندوز على الجهاز الفرعي — الآن الجهاز الفرعي يستطلع حالة موافقته عبر HTTP كل 3 ثوانٍ (نهج clientPairPoll في pos-pc-platform) مع إعادة إرسال طلب الاقتران كل 10 ثوانٍ، وبيانات الدخول تبقى مشفرة AES-256-GCM. ③ إصلاح جذري خفي: الجهاز الفرعي كان يكتب فوق إعدادات الجهاز الرئيسي المشتركة فيحول دوره إلى «فرعي» فيتوقف تشغيل خدمة الشبكة تلقائياً على الرئيسي بعد أول إقلاع — الدور صار محفوظاً محلياً على كل جهاز مع إصلاح تلقائي للرئيسيين المتأثرة. ④ المقاعد المؤقتة المنتهية لا تُحتسب فارغة ولا تُشغل، مع إنذار واضح عند تجاوز عدد الأجهزة سعة الترخيص، ومهلات صريحة لكل طلبات الشبكة فلا تعليق بلا نهاية. فحص دخاني شامل على البناء من المصدر بتدفق المقاعد كاملاً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.2/SPOS-ContractOffice-Setup.exe",
     "sha256": "85b041f47684348fc82c44ed7401e427fb756da6ca963ed0d7f1bc6c31e1fc5d",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.1"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.2"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.1/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "3e3963c66e34d2b71fced880ced6a4bb2ea8789da1b4a8784729ea05362b4e86",
-    "size_mb": 269.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.1"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.2/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "0f0e48843cb035b6c087dfbb3ad296c4fb5c3966356a71cb3cca13994558f147",
+    "size_mb": 271.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.2"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.1/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "3e3963c66e34d2b71fced880ced6a4bb2ea8789da1b4a8784729ea05362b4e86",
-    "size_mb": 269.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.1"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.2/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "0f0e48843cb035b6c087dfbb3ad296c4fb5c3966356a71cb3cca13994558f147",
+    "size_mb": 271.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.2"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.1/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "91881eadef54212ca2b96dd5b52f0745225e6827bf495fb96dbdde0ea228a4c7",
-    "size_mb": 229.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.1"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.2/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "fdc87d94c9528bcc061767d900a09942cf6ae204a24b9ccf0e5f05c4bbf3d316",
+    "size_mb": 231.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.2"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.1/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "82b0110fd1223bc415c60d2ddf32b8a1b7b0b4609975876469c6812cf3398b56",
-    "size_mb": 197,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.1"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.2/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "f63787f4629cc5793d6134f5c28485f6d255960780fdfafff085e9760e1aad96",
+    "size_mb": 198.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.2"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.1/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "7439541da2c2bd4f0568ca405c9365b8775240e688d31f643891c0ecfd0442ec",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.2/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "8007502124d588304201183c33dc5020ee2bc498ca6bfb10d951a72ec5b04832",
     "size_mb": 180.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.1"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.2"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.1/SPOS-ContractOffice-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.5.2/SPOS-ContractOffice-Setup.exe",
     "sha256": "85b041f47684348fc82c44ed7401e427fb756da6ca963ed0d7f1bc6c31e1fc5d",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.1"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.5.2"
   }
 }
