@@ -205,9 +205,31 @@ if [ "$APT_OK" != 1 ]; then
 fi
 
 INSTALLED_VERSION=$(dpkg-query -W -f='${Version}' "$PKG_NAME" 2>/dev/null || true)
+
+# ---------- 5) اختصار سطح المكتب (كما في ويندوز) ----------
+# حزمة .deb تُنشئ قائمة التطبيقات تلقائياً؛ هنا نضيف اختصاراً على سطح
+# مكتب المستخدم الفعلي (الذي استدعى sudo — لا الجذر) تماماً كمثبّت
+# ويندوز. فشل الاختصار لا يفشل التثبيت أبداً.
+DESKTOP_FILE=""
+for f in /usr/share/applications/${PKG_NAME}*.desktop /usr/share/applications/SPOS*.desktop; do
+  if [ -f "$f" ]; then DESKTOP_FILE="$f"; break; fi
+done
+REAL_USER="${SUDO_USER:-}"
+if [ -n "$DESKTOP_FILE" ] && [ -n "$REAL_USER" ] && [ "$REAL_USER" != "root" ]; then
+  REAL_HOME=$(getent passwd "$REAL_USER" 2>/dev/null | cut -d: -f6 || true)
+  if [ -n "$REAL_HOME" ] && [ -d "$REAL_HOME" ]; then
+    if cp -f "$DESKTOP_FILE" "$REAL_HOME/Desktop/" 2>/dev/null; then
+      chown "$REAL_USER" "$REAL_HOME/Desktop/$(basename "$DESKTOP_FILE")" 2>/dev/null || true
+      # بعض بيئات سطح المكتب لا تثق باختصار منسوخ حديثاً — نسمح به
+      chmod +x "$REAL_HOME/Desktop/$(basename "$DESKTOP_FILE")" 2>/dev/null || true
+      say "تمت إضافة اختصار على سطح المكتب ✓"
+    fi
+  fi
+fi
+
 say ""
 say "=== تم التثبيت بنجاح ✓ (النسخة ${INSTALLED_VERSION:-مجهولة}) ==="
-say "افتح «SPOS Contract Office» من قائمة التطبيقات (تصنيف Office)"
-say "أو من الطرفية: spos-solah-pc"
-say "للتحديث مستقبلاً: أعد تشغيل نفس أمر التثبيت"
+say "افتح «SPOS Contract Office» من قائمة التطبيقات (تصنيف Office) أو من اختصار سطح المكتب"
+say "أو من الطرفية: SPOS-ContractOffice"
+say "للتحديث مستقبلاً: أعد تشغيل نفس أمر التثبيت — بياناتك وقاعدتك كما هي"
 say "للإزالة لاحقاً: sudo apt remove $PKG_NAME"
