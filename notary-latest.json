@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.4",
+  "latest_version": "1.9.5",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.4 — إصلاح جذري لفشل التحديث عند «تجهيز الملفات الجديدة»: 🔎 الجذر الحقيقي (مُثبَت من الحزم المنشورة نفسها): البناء كان يستبدل فحص نظام التشغيل بثابت وقت البناء فيُنزّل محدّث ويندوز حزمةَ لينكس دائماً منذ v1.8.0 فتفشل رسالة «حزمة التحديث غير صالحة» — الآن فحص المنصة وقت التشغيل + حارس يرفض أي حزمة لا تطابق نظامك برسالة صريحة. 🌉 جسر إنقاذ في قناة التحديث: كل مثبَّت معطوب (v1.8.0 حتى v1.9.2) سيتحول مباشرة إلى هذه النسخة بضغطة تحديث واحدة. 🛡️ عادت للحياة حمايات كانت تُمحى من الحزمة المنشورة دون علم أحد: مسار PowerShell الاحتياطي لفك الحزم، بادئة المسارات الطويلة لويندوز، قواعد جدار الحماية للأجهزة الفرعية، وإخفاء ملف هوية الجهاز — مع بوابة بناء جديدة تفحص الحزمة المُجمَّعة نفسها وترفض نشر أي حزمة محيوة الحراس. 📏 الحجم المعروض عند تحديث لينكس صار مطابقاً للحجم المنزَّل فعلياً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.9.5 — محرّر التنسيق العام من الإعدادات — لا تكرار في كل عقد: 🎨 تبويب جديد «تنسيق الوثائق» في الإعدادات: اضبط شكل الوثيقة مرة واحدة على وثيقة عيّنة كاملة الأنواع (أو على أي عقد حقيقي تختاره للمعاينة) — الحفظ الواحد يُطبَّق على جميع العقود الجديدة والقديمة في المعاينة والطباعة و PDF معاً. ✂️ وإن احتجت لمسة خاصة بعقد واحد فمن زر 🎨 داخل معاينته — ويُحفظ له الاختلاف عن العام فقط فلا يحجب تحديثاته أبداً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.4 — إصلاح جذري لفشل التحديث عند «تجهيز الملفات الجديدة»: 🔎 الجذر الحقيقي (مُثبَت من الحزم المنشورة نفسها): البناء كان يستبدل فحص نظام التشغيل بثابت وقت البناء فيُنزّل محدّث ويندوز حزمةَ لينكس دائماً منذ v1.8.0 فتفشل رسالة «حزمة التحديث غير صالحة» — الآن فحص المنصة وقت التشغيل + حارس يرفض أي حزمة لا تطابق نظامك برسالة صريحة. 🌉 جسر إنقاذ في قناة التحديث: كل مثبَّت معطوب (v1.8.0 حتى v1.9.2) سيتحول مباشرة إلى هذه النسخة بضغطة تحديث واحدة. 🛡️ عادت للحياة حمايات كانت تُمحى من الحزمة المنشورة دون علم أحد: مسار PowerShell الاحتياطي لفك الحزم، بادئة المسارات الطويلة لويندوز، قواعد جدار الحماية للأجهزة الفرعية، وإخفاء ملف هوية الجهاز — مع بوابة بناء جديدة تفحص الحزمة المُجمَّعة نفسها وترفض نشر أي حزمة محيوة الحراس. 📏 الحجم المعروض عند تحديث لينكس صار مطابقاً للحجم المنزَّل فعلياً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.4/SPOS-ContractOffice-Setup.exe",
-    "sha256": "610e3c36178bd6b61abeb191cd68ff81d8b5748eac3776a11a4a6310559305e2",
+    "changelog": "v1.9.5 — محرّر التنسيق العام من الإعدادات — لا تكرار في كل عقد: 🎨 تبويب جديد «تنسيق الوثائق» في الإعدادات: اضبط شكل الوثيقة مرة واحدة على وثيقة عيّنة كاملة الأنواع (أو على أي عقد حقيقي تختاره للمعاينة) — الحفظ الواحد يُطبَّق على جميع العقود الجديدة والقديمة في المعاينة والطباعة و PDF معاً. ✂️ وإن احتجت لمسة خاصة بعقد واحد فمن زر 🎨 داخل معاينته — ويُحفظ له الاختلاف عن العام فقط فلا يحجب تحديثاته أبداً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Setup.exe",
+    "sha256": "726000802ca1a320be5d570d797e66a2ca5c1d58198f52d1910bf614cef2516b",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.4/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "28e6ba93ad3b305d4b879d634e46b97e230cf20bfa382c265e7bdb0cb92ea567",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "15a5f1b1d5dd8a711e558e4a1542de4d3c24c61f4929d61530fe9d4acfb34b5e",
     "size_mb": 303,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.4/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "28e6ba93ad3b305d4b879d634e46b97e230cf20bfa382c265e7bdb0cb92ea567",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "15a5f1b1d5dd8a711e558e4a1542de4d3c24c61f4929d61530fe9d4acfb34b5e",
     "size_mb": 303,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.4/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "ebef6c9833da86e481d71cde9d5755f2d6ae938e02692767e4cf7b8327ec8e48",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "81a31d2d2307c30f421dbb67c1520f46308719ec997ade2373acf86766caae5f",
     "size_mb": 255.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.4/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "7b5c43fa864147845e37584a745e53b19e42633438b85b74f61567eadd3fbe2d",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "5d3af0c12557b031df4f773632559aa7eddf1f0b1228775e92acf5f240369978",
     "size_mb": 224.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.4/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "bc56610e25e0eabb9a259251968a340f4d00d3dc8caa4a4687108bcbba858178",
-    "size_mb": 206.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.4"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "dca3adbfbd3f4d1688264106deeb6f7b0b2a6dbea2a739f2b126cc3a186b3f8e",
+    "size_mb": 204.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.4/SPOS-ContractOffice-Setup.exe",
-    "sha256": "610e3c36178bd6b61abeb191cd68ff81d8b5748eac3776a11a4a6310559305e2",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Setup.exe",
+    "sha256": "726000802ca1a320be5d570d797e66a2ca5c1d58198f52d1910bf614cef2516b",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.4"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
   }
 }
