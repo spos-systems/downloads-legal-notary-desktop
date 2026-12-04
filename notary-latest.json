@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.0",
+  "latest_version": "1.9.1",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.0 — وثائق العقود بالطراز الرسمي الجديد: ⚖️ كل عقد يخرج الآن بمظهر رسمي احترافي على نمط الوثائق الليبية الفعلية: إطار رسمي مزدوج حول الورقة (يتكرر على كل صفحة)، سطر «ليبيا / وزارة العدل»، ترويسة جدولية ثلاثية بميزان العدالة الذهبي والعنوان في الوسط وصندوق الأرقام (مجموعة/ترتيب/ملف/دمغة) يساراً، خط Amiri الأصيل مع تعريض الأسماء والأرقام وترقيم البنود، توقيعات مؤطرة بخلايا متساوية تتوسع لقوائم الورثة، خاتم رسمي بجوار توقيع المحرر، علامة مائية بميزان العدالة، واملاء ذكي للصفحة (القصيرة تمتلئ بأناقة والطويلة يمتد إطارها وترتكز توقيعاتها أسفل الصفحة الأخيرة). المعاينة والطباعة وPDF الرسمي بنفس الشكل تماماً. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.9.1 — استوديو الترويسات + عودة المثبّت الجميل WPF + إصلاح قناة التحديث: 🎨 استوديو الترويسات في الإعدادات: ترويسات متعددة لكل واحدة شعارها وختمها وتوقيع محررها ونصوصها (سطر الدولة واسم المكتب والقيد) وألوان إطارها وعناصر عرضها (الميزان والعلامة المائية) — بمعاينة حية بالوثيقة الرسمية نفسها، وكل تحرير (قالب) يُربط بترويسته من نافذة تعديل القوالب. 🖼️ الشعار عاد إلى وثائق العقود فعلياً (كان يُحفظ ولا يظهر) — في يمين الترويسة أو وسطها بدل الميزان، حسب اختيارك. ✍️ توقيع المحرر (الشيء المنسي) يُرفع مرة واحدة في ترويسته ويظهر فوق اسمه في خاتمة كل وثيقة. 🔧 قناة التحديث أُصلحت جذرياً: المثبّت والمحدّث كانا يعرضان v1.8.1 ويرفضان التحديث لأن ملف القناة على الفرع الرئيسي لم يُحدَّث — الآن يُحدَّث تلقائياً مع كل نشر. 🪟 المثبّت الرسمي عاد مُطلِق WPF الجميل (~1.8MB) بنافذته العائمة العصرية بدل واجهة NSIS. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.0 — وثائق العقود بالطراز الرسمي الجديد: ⚖️ كل عقد يخرج الآن بمظهر رسمي احترافي على نمط الوثائق الليبية الفعلية: إطار رسمي مزدوج حول الورقة (يتكرر على كل صفحة)، سطر «ليبيا / وزارة العدل»، ترويسة جدولية ثلاثية بميزان العدالة الذهبي والعنوان في الوسط وصندوق الأرقام (مجموعة/ترتيب/ملف/دمغة) يساراً، خط Amiri الأصيل مع تعريض الأسماء والأرقام وترقيم البنود، توقيعات مؤطرة بخلايا متساوية تتوسع لقوائم الورثة، خاتم رسمي بجوار توقيع المحرر، علامة مائية بميزان العدالة، واملاء ذكي للصفحة (القصيرة تمتلئ بأناقة والطويلة يمتد إطارها وترتكز توقيعاتها أسفل الصفحة الأخيرة). المعاينة والطباعة وPDF الرسمي بنفس الشكل تماماً. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.0/SPOS-ContractOffice-Setup.exe",
-    "sha256": "f949b6235481702b01a047ce3eda7ae42092b9398e6a73bb92f6917616cfb8f7",
-    "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.0"
+    "changelog": "v1.9.1 — استوديو الترويسات + عودة المثبّت الجميل WPF + إصلاح قناة التحديث: 🎨 استوديو الترويسات في الإعدادات: ترويسات متعددة لكل واحدة شعارها وختمها وتوقيع محررها ونصوصها (سطر الدولة واسم المكتب والقيد) وألوان إطارها وعناصر عرضها (الميزان والعلامة المائية) — بمعاينة حية بالوثيقة الرسمية نفسها، وكل تحرير (قالب) يُربط بترويسته من نافذة تعديل القوالب. 🖼️ الشعار عاد إلى وثائق العقود فعلياً (كان يُحفظ ولا يظهر) — في يمين الترويسة أو وسطها بدل الميزان، حسب اختيارك. ✍️ توقيع المحرر (الشيء المنسي) يُرفع مرة واحدة في ترويسته ويظهر فوق اسمه في خاتمة كل وثيقة. 🔧 قناة التحديث أُصلحت جذرياً: المثبّت والمحدّث كانا يعرضان v1.8.1 ويرفضان التحديث لأن ملف القناة على الفرع الرئيسي لم يُحدَّث — الآن يُحدَّث تلقائياً مع كل نشر. 🪟 المثبّت الرسمي عاد مُطلِق WPF الجميل (~1.8MB) بنافذته العائمة العصرية بدل واجهة NSIS. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.1/SPOS-ContractOffice-Setup.exe",
+    "sha256": "a76cc424554ce2a4fd4451a563082e800ea715d65744a5ce40b1a8ea48927ebf",
+    "size_mb": 1.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.1"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.0/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "44ca0f440e706da731719b3716bfdbbef1b277eec92883bfbdb57b0963749c73",
-    "size_mb": 294.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.1/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "30227d87e50490ff38eea8fcbd95c6fb61a52e0c17eaf83bc2e3a0076de43c27",
+    "size_mb": 296.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.1"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.0/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "44ca0f440e706da731719b3716bfdbbef1b277eec92883bfbdb57b0963749c73",
-    "size_mb": 294.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.1/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "30227d87e50490ff38eea8fcbd95c6fb61a52e0c17eaf83bc2e3a0076de43c27",
+    "size_mb": 296.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.1"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.0/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "98b2db40b565e982b047d35e18ef99a462870c48864560b382391a6bb04e01d1",
-    "size_mb": 254.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.1/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "4f4cc433b522df21ddfe052844f58e555847f09f308b9153ebdfeaa41ee13be7",
+    "size_mb": 256.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.1"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.0/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "ec52131e59a8850ca423806fdbda4b2110e10c8a17c2199a93244397b310ab3a",
-    "size_mb": 221.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.1/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "a925aba93d331e506d6e57ba6144638b4951476dea749aa822cd0346c73fab94",
+    "size_mb": 223.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.1"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.0/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "89b5d6f4ddd236eb359e89bb666cb2266efcaadebb69fa4862bdff0608c304da",
-    "size_mb": 203.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.1/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "ad70b490f8545bf15f60ad07831182010bf8f9e514ebac6e06538b8484d4ee12",
+    "size_mb": 204.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.1"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.0/SPOS-ContractOffice-Setup.exe",
-    "sha256": "f949b6235481702b01a047ce3eda7ae42092b9398e6a73bb92f6917616cfb8f7",
-    "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.0"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.1/SPOS-ContractOffice-Setup.exe",
+    "sha256": "a76cc424554ce2a4fd4451a563082e800ea715d65744a5ce40b1a8ea48927ebf",
+    "size_mb": 1.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.1"
   }
 }
