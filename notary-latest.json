@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.7",
+  "latest_version": "1.9.8",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.7 — استوديو القوالب الاحترافي: بطاقات عربية بدل الأكواد + معاينة A4 بكامل العرض بأدوات كاملة: 🏷️ لا يرى المستخدم أي كود غريب بعد اليوم — كل حقل يظهر في المحرر بطاقة عربية ملوّنة باسمها الواضح («وظيفة الطرف الأول» بدل {{party1.occupation}}) تنقر عليها من قائمة الحقول فتُدرج مكان المؤشر، ومن كتب كوداً بيده يتحول تلقائياً إلى بطاقة عربية. 🔍 المعاينة تملأ كامل عرض الشاشة (لا زاوية صغيرة) مع كل الأدوات: تكبير وتصغير وملاءمة العرض وملاءمة الصفحة وCtrl+عجلة، وتحريك بالسحب، وترقيم الصفحات «الصفحة 2 من 3»، وطباعة مباشرة، وفتح في نافذة مستقلة. ✨ استوديو ثلاثي المساحات: المحتوى / معاينة الطباعة / الإعدادات — مع «معاينة حية» جانبية تتحدّث تلقائياً أثناء الكتابة. 🗂️ 60+ حقلاً جديداً بأسمائها العربية الكاملة (مكان الميلاد، نوع الإثبات، جهة الإصدار، الجنسية، النائب، تفاصيل العقارات والشركات والتوكيلات…) — صفر أكواد خام في أي قلب نظامي. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.8 — لوحة الحقول الكاملة بلا قصّ + رقم الإصدار الحقيقي: 🔢 «حملت v1.9.7 ويظهر v1.9.6 والمشكلة بالرقم فقط» — قُطع الجذر: الحزمة كانت تحمل داخلها رقماً قديماً من بناء سابق والواجهة تقرأه — الآن رقم التطبيق يأتي من الملف التنفيذي نفسه الذي تعمل منه فعلاً (يختمه البناء وقت التجميع — لا يمكن أن يكذب أبداً) وبوابة بناء ترفض أي رقم لا يطابق. 🧩 «ودجت إضافة حقل مقصوصة» — قُطع الجذر (مُثبَت قياساً): في الشاشات الضيقة كانت ورقة المحرر ترتفع لطول محتواها فتدفع لوحة الحقول خارج الحدود فتُقص — الآن حصة محدودة للوحة تتمرر داخلياً بلا قصّ في أي حجم نافذة، وتمرير أصلي دائماً الظاهر. ✨ سهولة أكثر: أقسام قابلة للطي بأيقونات ملوّنة وأعداد («الأطراف» مفتوح والبقية بنقرة) بدل جدار من 116 حقلاً + قسم «الأكثر استخداماً» يعرض آخر حقولك أول شيء + إشعار «✓ أُدرج» فوري بعد كل إدراج + بحث أذكى يشمل القيم العيّنة (اكتب «محمد عبدالله» يجد الاسم) مع زر مسح وEnter يُدرج أول نتيجة + أزرار أكبر وأوضح. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.7 — استوديو القوالب الاحترافي: بطاقات عربية بدل الأكواد + معاينة A4 بكامل العرض بأدوات كاملة: 🏷️ لا يرى المستخدم أي كود غريب بعد اليوم — كل حقل يظهر في المحرر بطاقة عربية ملوّنة باسمها الواضح («وظيفة الطرف الأول» بدل {{party1.occupation}}) تنقر عليها من قائمة الحقول فتُدرج مكان المؤشر، ومن كتب كوداً بيده يتحول تلقائياً إلى بطاقة عربية. 🔍 المعاينة تملأ كامل عرض الشاشة (لا زاوية صغيرة) مع كل الأدوات: تكبير وتصغير وملاءمة العرض وملاءمة الصفحة وCtrl+عجلة، وتحريك بالسحب، وترقيم الصفحات «الصفحة 2 من 3»، وطباعة مباشرة، وفتح في نافذة مستقلة. ✨ استوديو ثلاثي المساحات: المحتوى / معاينة الطباعة / الإعدادات — مع «معاينة حية» جانبية تتحدّث تلقائياً أثناء الكتابة. 🗂️ 60+ حقلاً جديداً بأسمائها العربية الكاملة (مكان الميلاد، نوع الإثبات، جهة الإصدار، الجنسية، النائب، تفاصيل العقارات والشركات والتوكيلات…) — صفر أكواد خام في أي قلب نظامي. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.7/SPOS-ContractOffice-Setup.exe",
-    "sha256": "457163546175a0305977f2cc86f22a5b7b236e087e78fb19d760f8daa68e51ba",
+    "changelog": "v1.9.8 — لوحة الحقول الكاملة بلا قصّ + رقم الإصدار الحقيقي: 🔢 «حملت v1.9.7 ويظهر v1.9.6 والمشكلة بالرقم فقط» — قُطع الجذر: الحزمة كانت تحمل داخلها رقماً قديماً من بناء سابق والواجهة تقرأه — الآن رقم التطبيق يأتي من الملف التنفيذي نفسه الذي تعمل منه فعلاً (يختمه البناء وقت التجميع — لا يمكن أن يكذب أبداً) وبوابة بناء ترفض أي رقم لا يطابق. 🧩 «ودجت إضافة حقل مقصوصة» — قُطع الجذر (مُثبَت قياساً): في الشاشات الضيقة كانت ورقة المحرر ترتفع لطول محتواها فتدفع لوحة الحقول خارج الحدود فتُقص — الآن حصة محدودة للوحة تتمرر داخلياً بلا قصّ في أي حجم نافذة، وتمرير أصلي دائماً الظاهر. ✨ سهولة أكثر: أقسام قابلة للطي بأيقونات ملوّنة وأعداد («الأطراف» مفتوح والبقية بنقرة) بدل جدار من 116 حقلاً + قسم «الأكثر استخداماً» يعرض آخر حقولك أول شيء + إشعار «✓ أُدرج» فوري بعد كل إدراج + بحث أذكى يشمل القيم العيّنة (اكتب «محمد عبدالله» يجد الاسم) مع زر مسح وEnter يُدرج أول نتيجة + أزرار أكبر وأوضح. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.8/SPOS-ContractOffice-Setup.exe",
+    "sha256": "765b890e8273f305e640fef6c68e76ab464a6cb6fc90aa96e55470099f4f96de",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.7"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.8"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.7/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "58404436bee357d8c1d7788065bade52a13c0f8c792cbc1c7babef95c37aa712",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.8/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "c80b850e38860e862a1c3e9550b68b5eba5e40e8c15a265fdda7ab452caeb6d7",
     "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.7"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.8"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.7/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "58404436bee357d8c1d7788065bade52a13c0f8c792cbc1c7babef95c37aa712",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.8/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "c80b850e38860e862a1c3e9550b68b5eba5e40e8c15a265fdda7ab452caeb6d7",
     "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.7"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.8"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.7/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "74eef14c7b6642545ad2715feb4f4277028dd661e78d53393f4d3863c27118aa",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.8/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "f8f297cdf9752b6e92d32795e4ea5bea460ccd19f61c5fcb19e8b9d8f2ec03bd",
     "size_mb": 255.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.7"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.8"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.7/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "891f9cb2fb6ee30ab4620c2a7c6048206b4e404d2c9b6e8a286435ab87fa4aea",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.8/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "dcc31a53cfbcae423bcb45946a1f2083454f9aa21f13b0ea257b207587648e99",
     "size_mb": 224.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.7"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.8"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.7/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "26e21765e5ceef9a2780a57cf7daf1fa13303ac5639ca37d290d228472d7f609",
-    "size_mb": 207.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.7"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.8/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "b07cdf19adca191e88db848c55a65c78fd768a8bc0af0f4c304189649c393280",
+    "size_mb": 204.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.8"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.7/SPOS-ContractOffice-Setup.exe",
-    "sha256": "457163546175a0305977f2cc86f22a5b7b236e087e78fb19d760f8daa68e51ba",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.8/SPOS-ContractOffice-Setup.exe",
+    "sha256": "765b890e8273f305e640fef6c68e76ab464a6cb6fc90aa96e55470099f4f96de",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.7"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.8"
   }
 }
