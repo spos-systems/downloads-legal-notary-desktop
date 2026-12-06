@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.5",
+  "latest_version": "1.9.6",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.5 — محرّر التنسيق العام من الإعدادات — لا تكرار في كل عقد: 🎨 تبويب جديد «تنسيق الوثائق» في الإعدادات: اضبط شكل الوثيقة مرة واحدة على وثيقة عيّنة كاملة الأنواع (أو على أي عقد حقيقي تختاره للمعاينة) — الحفظ الواحد يُطبَّق على جميع العقود الجديدة والقديمة في المعاينة والطباعة و PDF معاً. ✂️ وإن احتجت لمسة خاصة بعقد واحد فمن زر 🎨 داخل معاينته — ويُحفظ له الاختلاف عن العام فقط فلا يحجب تحديثاته أبداً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+  "changelog": "v1.9.6 — محرّر قوالب سهل للجميع + معاينة كما ستُطبع تماماً + مشاركة واستيراد القوالب + أرشفة حقيقية + دخل دقيق مربوط بالسندات والإقفالات: 📝 محرر القوالب صار بسيطاً — الحقول تُدرج بضغطة زر مكان المؤشر، ومعاينة حقيقية بنفس محرك الطباعة و PDF (ورقة A4 كاملة بالترويسة والإطار). 📤 زر «مشاركة» لكل قالب (ملف JSON ينتقل بين الأجهزة) وزر «استيراد قالب». 🗄️ ما يؤرشف يختفي فعلاً من القوائم واللوحات والتقارير (ويظهر بمفتاح «إظهار المؤرشفة»)، والعقود القديمة تربط نفسها بأطراف النظام برقم الهوية. 💰 كل دفعة على عقد تُصدر سند قبض تلقائياً فيدخل الدخل في التقفيل اليومي والشهري والتقارير، والإقفال الشهري مفروض فعلاً على كل السندات والمدفوعات. 🚫 الضرائب أزيلت نهائياً من كل الواجهات والسندات والتقارير والطباعة. 📊 أشرطة التقدم والتحميل تمتلئ من اليمين، وإصلاح فشل توليد التقارير وإعادة تحميل الصفحة. 👥 صلاحيات دقيقة لكل مستخدم + دوران جديدان: محاسب وأمين أرشيف. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.5 — محرّر التنسيق العام من الإعدادات — لا تكرار في كل عقد: 🎨 تبويب جديد «تنسيق الوثائق» في الإعدادات: اضبط شكل الوثيقة مرة واحدة على وثيقة عيّنة كاملة الأنواع (أو على أي عقد حقيقي تختاره للمعاينة) — الحفظ الواحد يُطبَّق على جميع العقود الجديدة والقديمة في المعاينة والطباعة و PDF معاً. ✂️ وإن احتجت لمسة خاصة بعقد واحد فمن زر 🎨 داخل معاينته — ويُحفظ له الاختلاف عن العام فقط فلا يحجب تحديثاته أبداً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Setup.exe",
-    "sha256": "726000802ca1a320be5d570d797e66a2ca5c1d58198f52d1910bf614cef2516b",
+    "changelog": "v1.9.6 — محرّر قوالب سهل للجميع + معاينة كما ستُطبع تماماً + مشاركة واستيراد القوالب + أرشفة حقيقية + دخل دقيق مربوط بالسندات والإقفالات: 📝 محرر القوالب صار بسيطاً — الحقول تُدرج بضغطة زر مكان المؤشر، ومعاينة حقيقية بنفس محرك الطباعة و PDF (ورقة A4 كاملة بالترويسة والإطار). 📤 زر «مشاركة» لكل قالب (ملف JSON ينتقل بين الأجهزة) وزر «استيراد قالب». 🗄️ ما يؤرشف يختفي فعلاً من القوائم واللوحات والتقارير (ويظهر بمفتاح «إظهار المؤرشفة»)، والعقود القديمة تربط نفسها بأطراف النظام برقم الهوية. 💰 كل دفعة على عقد تُصدر سند قبض تلقائياً فيدخل الدخل في التقفيل اليومي والشهري والتقارير، والإقفال الشهري مفروض فعلاً على كل السندات والمدفوعات. 🚫 الضرائب أزيلت نهائياً من كل الواجهات والسندات والتقارير والطباعة. 📊 أشرطة التقدم والتحميل تمتلئ من اليمين، وإصلاح فشل توليد التقارير وإعادة تحميل الصفحة. 👥 صلاحيات دقيقة لكل مستخدم + دوران جديدان: محاسب وأمين أرشيف. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك كما هي تماماً.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.6/SPOS-ContractOffice-Setup.exe",
+    "sha256": "2530e015dc1fb735cd379e1ea906da93dc4ac15e9bab654e976021118bab7314",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.6"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "15a5f1b1d5dd8a711e558e4a1542de4d3c24c61f4929d61530fe9d4acfb34b5e",
-    "size_mb": 303,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.6/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "83edb47f0724d07ebb9e3f713c8d3a97649e1512ed5813b61a39650e4f838a50",
+    "size_mb": 303.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.6"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "15a5f1b1d5dd8a711e558e4a1542de4d3c24c61f4929d61530fe9d4acfb34b5e",
-    "size_mb": 303,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.6/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "83edb47f0724d07ebb9e3f713c8d3a97649e1512ed5813b61a39650e4f838a50",
+    "size_mb": 303.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.6"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "81a31d2d2307c30f421dbb67c1520f46308719ec997ade2373acf86766caae5f",
-    "size_mb": 255.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.6/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "9a0503a6f601d3ef98993d12022c0f68c8eb35ecb8a2bb295f6e857531b615f8",
+    "size_mb": 255.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.6"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "5d3af0c12557b031df4f773632559aa7eddf1f0b1228775e92acf5f240369978",
-    "size_mb": 224.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.6/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "ad9624f8b24ec391b3505dee815210fa5773d28d58b906d17be3f0fd4d5bf487",
+    "size_mb": 224.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.6"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "dca3adbfbd3f4d1688264106deeb6f7b0b2a6dbea2a739f2b126cc3a186b3f8e",
-    "size_mb": 204.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.6/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "3da8717d858c75d5630602d7f10530ca698ad820b198b69b691de4d7b5196b40",
+    "size_mb": 205.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.6"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.5/SPOS-ContractOffice-Setup.exe",
-    "sha256": "726000802ca1a320be5d570d797e66a2ca5c1d58198f52d1910bf614cef2516b",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.6/SPOS-ContractOffice-Setup.exe",
+    "sha256": "2530e015dc1fb735cd379e1ea906da93dc4ac15e9bab654e976021118bab7314",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.5"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.6"
   }
 }
