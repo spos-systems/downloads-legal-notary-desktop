@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.12",
+  "latest_version": "1.9.13",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.12 — طباعة تعمل فعلاً + نوافذ قبيحة أزيلت + زر تصدير واحد شامل: 🖨️ «أزرار الطباعة من المعاينة لا تعمل» — انتهى نهائياً: زر الطباعة كان يستدعي طباعة الإطار الداخلي وهي معطلة عملياً داخل تطبيق سطح المكتب فيسقط صمتاً — الآن محرك طباعة موحّد (نافذة مخفية داخل التطبيق تحمل الوثيقة نفسها وتفتح حوار طباعة النظام) يعمل في معاينة العقد ومعاينة السند والطباعة المجمعة. 🚪 أُزيلت كل أزرار النوافذ القبيحة الزائدة بطلبك: زر «نافذة» في المعاينة، وزر الطباعة المباشر بصفحة السندات وصفحة العقود، وزر «فتح في نافذة» في التقارير — المعاينة نفسها هي ساحة الطباعة الآن بزر واحد. 🎨 زر «تنسيق الوثيقة» عائم الآن فوق المعاينة ويعمل: كان مطموراً أسفل الوثيقة في إطار غير تفاعلي فلا يستجيب — الآن زر عائم يفتح استوديو تنسيق تفاعلياً كاملاً والحفظ يحدّث المعاينة فوراً. 📦 زر «تصدير» واحد شامل: يضم PDF الرسمي (يُولَّد تلقائياً إن لم يوجد) والنسخ الموقعة الممسوحة والمرفقات والسندات في ملف ZIP واحد. 📜 سجل الأحداث في نافذة العقد يعرض الآن كل شيء: كان يعرض تغييرات الحالة فقط — الآن خط زمني كامل لكل ما جرى على العقد (إنشاء، تعديل، طباعة، توليد PDF، تصدير، أرشفة…). ✨ حركات حقيقية في كل مكان: نوافذ تفتح وتغلق بحركة ناعمة، وتبديل التبويبات والصفحات بانتقال ظاهر — الجذر: كانت الحركات تعتمد على حزمة خارجية قد لا تُحمّل وعلى إعداد ويندوز «تقليل الحركة» فتتعطل كلياً — الآن حركات محلية داخل التطبيق تعمل دائماً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.13 — دليل استخدام تفاعلي: 115 جولة تشرح كل شيء: 🎓 مكتبة الجولات التعليمية (جديدة كلياً): 115 جولة تفاعلية تغطي كل شيء يفعله النظام — من إضافة طرف إلى التقفيل النهائي إلى نسخ Google Drive — قائمة واحدة مرتبة بعشر فئات تطابق أقسام القائمة الجانبية مع بحث فوري وتتبع تقدم (أكملت X من 115 جولة) وعلامة خضراء لكل جولة مكتملة. تفتح من زر «الجولات التعليمية» بالشريط العلوي ومن القائمة الجانبية ومن زر «؟» في أي صفحة. 🧭 محرك جولات يعمل على الشاشة الحقيقية: ضوء كاشف يبرز العنصر نفسه خطوة بخطوة مع بطاقة شرح عربية واضحة — والنقر على العنصر المُبرز ينفذه فعلاً وينتقل بالجولة تلقائياً (تعلم بالممارسة). كل جولة تفتح صفحتها بنفسها، وخطوة عنصرها بنافذة مغلقة تُعرض مركزة مع تلميح بدل أن تتعطل. 💡 زر «؟» في كل صفحة صار بوابة الشرح: جولة الصفحة الرئيسية + مكتبة كل الجولات + نصائح سريعة — وكل صفحة من صفحات النظام العشرين لها جولة رئيسية. إصلاحات مرافقة: الشريط الجانبي كان يعرض «الإصدار 1.0.0» نصاً ثابتاً — الآن يعرض الرقم الحقيقي من النظام. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.12 — طباعة تعمل فعلاً + نوافذ قبيحة أزيلت + زر تصدير واحد شامل: 🖨️ «أزرار الطباعة من المعاينة لا تعمل» — انتهى نهائياً: زر الطباعة كان يستدعي طباعة الإطار الداخلي وهي معطلة عملياً داخل تطبيق سطح المكتب فيسقط صمتاً — الآن محرك طباعة موحّد (نافذة مخفية داخل التطبيق تحمل الوثيقة نفسها وتفتح حوار طباعة النظام) يعمل في معاينة العقد ومعاينة السند والطباعة المجمعة. 🚪 أُزيلت كل أزرار النوافذ القبيحة الزائدة بطلبك: زر «نافذة» في المعاينة، وزر الطباعة المباشر بصفحة السندات وصفحة العقود، وزر «فتح في نافذة» في التقارير — المعاينة نفسها هي ساحة الطباعة الآن بزر واحد. 🎨 زر «تنسيق الوثيقة» عائم الآن فوق المعاينة ويعمل: كان مطموراً أسفل الوثيقة في إطار غير تفاعلي فلا يستجيب — الآن زر عائم يفتح استوديو تنسيق تفاعلياً كاملاً والحفظ يحدّث المعاينة فوراً. 📦 زر «تصدير» واحد شامل: يضم PDF الرسمي (يُولَّد تلقائياً إن لم يوجد) والنسخ الموقعة الممسوحة والمرفقات والسندات في ملف ZIP واحد. 📜 سجل الأحداث في نافذة العقد يعرض الآن كل شيء: كان يعرض تغييرات الحالة فقط — الآن خط زمني كامل لكل ما جرى على العقد (إنشاء، تعديل، طباعة، توليد PDF، تصدير، أرشفة…). ✨ حركات حقيقية في كل مكان: نوافذ تفتح وتغلق بحركة ناعمة، وتبديل التبويبات والصفحات بانتقال ظاهر — الجذر: كانت الحركات تعتمد على حزمة خارجية قد لا تُحمّل وعلى إعداد ويندوز «تقليل الحركة» فتتعطل كلياً — الآن حركات محلية داخل التطبيق تعمل دائماً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Setup.exe",
-    "sha256": "ce2508e0536e88b2eb488b9e587bb79d7696f8f5e2428a7c81c20099238a4b5b",
+    "changelog": "v1.9.13 — دليل استخدام تفاعلي: 115 جولة تشرح كل شيء: 🎓 مكتبة الجولات التعليمية (جديدة كلياً): 115 جولة تفاعلية تغطي كل شيء يفعله النظام — من إضافة طرف إلى التقفيل النهائي إلى نسخ Google Drive — قائمة واحدة مرتبة بعشر فئات تطابق أقسام القائمة الجانبية مع بحث فوري وتتبع تقدم (أكملت X من 115 جولة) وعلامة خضراء لكل جولة مكتملة. تفتح من زر «الجولات التعليمية» بالشريط العلوي ومن القائمة الجانبية ومن زر «؟» في أي صفحة. 🧭 محرك جولات يعمل على الشاشة الحقيقية: ضوء كاشف يبرز العنصر نفسه خطوة بخطوة مع بطاقة شرح عربية واضحة — والنقر على العنصر المُبرز ينفذه فعلاً وينتقل بالجولة تلقائياً (تعلم بالممارسة). كل جولة تفتح صفحتها بنفسها، وخطوة عنصرها بنافذة مغلقة تُعرض مركزة مع تلميح بدل أن تتعطل. 💡 زر «؟» في كل صفحة صار بوابة الشرح: جولة الصفحة الرئيسية + مكتبة كل الجولات + نصائح سريعة — وكل صفحة من صفحات النظام العشرين لها جولة رئيسية. إصلاحات مرافقة: الشريط الجانبي كان يعرض «الإصدار 1.0.0» نصاً ثابتاً — الآن يعرض الرقم الحقيقي من النظام. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Setup.exe",
+    "sha256": "13fdd43794c481afb6ceea471ae02007d97a77a6593732be31853102d76370f2",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "448cd1ecec598aed6a460dd41023d6f1528617bb13b1f48f06c5bea11863bcc0",
-    "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "eeed41e9d62a353605ee1ee337b1664f100f2d1d0e378d8504a89121958f6a1a",
+    "size_mb": 303.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "448cd1ecec598aed6a460dd41023d6f1528617bb13b1f48f06c5bea11863bcc0",
-    "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "eeed41e9d62a353605ee1ee337b1664f100f2d1d0e378d8504a89121958f6a1a",
+    "size_mb": 303.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "91c0fb7b0acef54f79ce8d0a003cb586d9829e46c234f5210fe94e86f8571d6c",
-    "size_mb": 255.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "8e567d42d42b3c6e1c3f9b1f91ed3810bb9835a8e2a5a81f606a023138f948ee",
+    "size_mb": 255.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "b44b779e7696b85709baf8115e2971204f6b738f304bc51b1478788fb56207f2",
-    "size_mb": 224.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "2a335b94708e869a6d287ed076f8beb286fb399e9aceb7777ab6da6981d7aa95",
+    "size_mb": 224.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "12d6fa3e7fedf5335b7b0df1df916adabfc988663867efec9203bcb906bf77d0",
-    "size_mb": 206.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "33612cfbd1ffa715629c4981108b6c7d0a9c57df032dd005395bf4b34aa82ec9",
+    "size_mb": 203.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Setup.exe",
-    "sha256": "ce2508e0536e88b2eb488b9e587bb79d7696f8f5e2428a7c81c20099238a4b5b",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Setup.exe",
+    "sha256": "13fdd43794c481afb6ceea471ae02007d97a77a6593732be31853102d76370f2",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
   }
 }
