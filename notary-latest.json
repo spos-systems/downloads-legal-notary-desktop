@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.11",
+  "latest_version": "1.9.12",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.11 — نوافذ تفتح فعلاً + ✕ بلا التصاق + معاينة واحدة موحدة: 🪟 «بعض أزرار النافذة لا تفتح وتظهر رسالة خطأ (Get an app to open this blob link)» — انتهى نهائياً: روابط المعاينات (blob) كانت تُسلَّم للنظام فيظهر خطأ ويندوز ولا تُفتح أي نافذة — الآن تُفتح نافذة معاينة داخلية حقيقية تحمل الوثيقة أو PDF كاملاً (زر «نافذة» في معاينة A4 و«فتح في نافذة» في التقارير). ✕ «لازالت هناك أزرار تلتصق في الزر العلوي ومنها زر المشاركة» — الجذر الحقيقي: الحجز السابق كان 44px بينما زر ✕ يمتد حتى 48px أي تداخل صريح 4px — الآن الحجز 64/72px بفجوة فعلية مضمونة (مثبَت بالقياس: أقرب زر يبعد 16px كاملة عن ✕ في محرر القالب). 📄 معاينة واحدة موحدة أعجبتك: كل المعاينات صارت بنمط معاينة إنشاء القالب (تكبير/تصغير/ملاءمة عرض/ملاءمة صفحة/تحريك بالسحب/ترقيم الصفحات/طباعة) — في معاينة المسودة قبل الاعتماد وفي نافذة عرض العقد. 🟢 الشريط الأخضر الذي فيه طباعة أُزيل من كل المعاينات الداخلية تماماً — وفي نافذة الطباعة المستقلة أعيد تصميمه شريطاً فاتحاً أنيقاً بأسلوب التطبيق. 📜 سكرول واحد فقط: نوافذ المعاينة (النسخ الموقعة والمرفقات ومعاينة المسودة وعرض العقد) لم تعد تُظهر شريطي تمرير أحدهما ميت — تخطيط نظيف بتمرير واحد. 📐 لا نافذة تخرج عن حدود الشاشة: نافذة عرض العقد كانت مثبتة 1400px فتتجاوز شاشات 1366 الشائعة — الآن 1400px على الشاشات الواسعة و96% من الشاشة على الأصغر، وفُحصت كل النوافذ على 1280 و1366. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.12 — طباعة تعمل فعلاً + نوافذ قبيحة أزيلت + زر تصدير واحد شامل: 🖨️ «أزرار الطباعة من المعاينة لا تعمل» — انتهى نهائياً: زر الطباعة كان يستدعي طباعة الإطار الداخلي وهي معطلة عملياً داخل تطبيق سطح المكتب فيسقط صمتاً — الآن محرك طباعة موحّد (نافذة مخفية داخل التطبيق تحمل الوثيقة نفسها وتفتح حوار طباعة النظام) يعمل في معاينة العقد ومعاينة السند والطباعة المجمعة. 🚪 أُزيلت كل أزرار النوافذ القبيحة الزائدة بطلبك: زر «نافذة» في المعاينة، وزر الطباعة المباشر بصفحة السندات وصفحة العقود، وزر «فتح في نافذة» في التقارير — المعاينة نفسها هي ساحة الطباعة الآن بزر واحد. 🎨 زر «تنسيق الوثيقة» عائم الآن فوق المعاينة ويعمل: كان مطموراً أسفل الوثيقة في إطار غير تفاعلي فلا يستجيب — الآن زر عائم يفتح استوديو تنسيق تفاعلياً كاملاً والحفظ يحدّث المعاينة فوراً. 📦 زر «تصدير» واحد شامل: يضم PDF الرسمي (يُولَّد تلقائياً إن لم يوجد) والنسخ الموقعة الممسوحة والمرفقات والسندات في ملف ZIP واحد. 📜 سجل الأحداث في نافذة العقد يعرض الآن كل شيء: كان يعرض تغييرات الحالة فقط — الآن خط زمني كامل لكل ما جرى على العقد (إنشاء، تعديل، طباعة، توليد PDF، تصدير، أرشفة…). ✨ حركات حقيقية في كل مكان: نوافذ تفتح وتغلق بحركة ناعمة، وتبديل التبويبات والصفحات بانتقال ظاهر — الجذر: كانت الحركات تعتمد على حزمة خارجية قد لا تُحمّل وعلى إعداد ويندوز «تقليل الحركة» فتتعطل كلياً — الآن حركات محلية داخل التطبيق تعمل دائماً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.11 — نوافذ تفتح فعلاً + ✕ بلا التصاق + معاينة واحدة موحدة: 🪟 «بعض أزرار النافذة لا تفتح وتظهر رسالة خطأ (Get an app to open this blob link)» — انتهى نهائياً: روابط المعاينات (blob) كانت تُسلَّم للنظام فيظهر خطأ ويندوز ولا تُفتح أي نافذة — الآن تُفتح نافذة معاينة داخلية حقيقية تحمل الوثيقة أو PDF كاملاً (زر «نافذة» في معاينة A4 و«فتح في نافذة» في التقارير). ✕ «لازالت هناك أزرار تلتصق في الزر العلوي ومنها زر المشاركة» — الجذر الحقيقي: الحجز السابق كان 44px بينما زر ✕ يمتد حتى 48px أي تداخل صريح 4px — الآن الحجز 64/72px بفجوة فعلية مضمونة (مثبَت بالقياس: أقرب زر يبعد 16px كاملة عن ✕ في محرر القالب). 📄 معاينة واحدة موحدة أعجبتك: كل المعاينات صارت بنمط معاينة إنشاء القالب (تكبير/تصغير/ملاءمة عرض/ملاءمة صفحة/تحريك بالسحب/ترقيم الصفحات/طباعة) — في معاينة المسودة قبل الاعتماد وفي نافذة عرض العقد. 🟢 الشريط الأخضر الذي فيه طباعة أُزيل من كل المعاينات الداخلية تماماً — وفي نافذة الطباعة المستقلة أعيد تصميمه شريطاً فاتحاً أنيقاً بأسلوب التطبيق. 📜 سكرول واحد فقط: نوافذ المعاينة (النسخ الموقعة والمرفقات ومعاينة المسودة وعرض العقد) لم تعد تُظهر شريطي تمرير أحدهما ميت — تخطيط نظيف بتمرير واحد. 📐 لا نافذة تخرج عن حدود الشاشة: نافذة عرض العقد كانت مثبتة 1400px فتتجاوز شاشات 1366 الشائعة — الآن 1400px على الشاشات الواسعة و96% من الشاشة على الأصغر، وفُحصت كل النوافذ على 1280 و1366. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.11/SPOS-ContractOffice-Setup.exe",
-    "sha256": "42e63b022d82528dab4590bf11ab5beea4c9f454f518f71710102b26a98e051f",
+    "changelog": "v1.9.12 — طباعة تعمل فعلاً + نوافذ قبيحة أزيلت + زر تصدير واحد شامل: 🖨️ «أزرار الطباعة من المعاينة لا تعمل» — انتهى نهائياً: زر الطباعة كان يستدعي طباعة الإطار الداخلي وهي معطلة عملياً داخل تطبيق سطح المكتب فيسقط صمتاً — الآن محرك طباعة موحّد (نافذة مخفية داخل التطبيق تحمل الوثيقة نفسها وتفتح حوار طباعة النظام) يعمل في معاينة العقد ومعاينة السند والطباعة المجمعة. 🚪 أُزيلت كل أزرار النوافذ القبيحة الزائدة بطلبك: زر «نافذة» في المعاينة، وزر الطباعة المباشر بصفحة السندات وصفحة العقود، وزر «فتح في نافذة» في التقارير — المعاينة نفسها هي ساحة الطباعة الآن بزر واحد. 🎨 زر «تنسيق الوثيقة» عائم الآن فوق المعاينة ويعمل: كان مطموراً أسفل الوثيقة في إطار غير تفاعلي فلا يستجيب — الآن زر عائم يفتح استوديو تنسيق تفاعلياً كاملاً والحفظ يحدّث المعاينة فوراً. 📦 زر «تصدير» واحد شامل: يضم PDF الرسمي (يُولَّد تلقائياً إن لم يوجد) والنسخ الموقعة الممسوحة والمرفقات والسندات في ملف ZIP واحد. 📜 سجل الأحداث في نافذة العقد يعرض الآن كل شيء: كان يعرض تغييرات الحالة فقط — الآن خط زمني كامل لكل ما جرى على العقد (إنشاء، تعديل، طباعة، توليد PDF، تصدير، أرشفة…). ✨ حركات حقيقية في كل مكان: نوافذ تفتح وتغلق بحركة ناعمة، وتبديل التبويبات والصفحات بانتقال ظاهر — الجذر: كانت الحركات تعتمد على حزمة خارجية قد لا تُحمّل وعلى إعداد ويندوز «تقليل الحركة» فتتعطل كلياً — الآن حركات محلية داخل التطبيق تعمل دائماً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ce2508e0536e88b2eb488b9e587bb79d7696f8f5e2428a7c81c20099238a4b5b",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.11"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.11/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "e207a9d07622adec819777a19d831d6ed516fafc0fe32ba6e3d91a50bd63686e",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "448cd1ecec598aed6a460dd41023d6f1528617bb13b1f48f06c5bea11863bcc0",
     "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.11"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.11/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "e207a9d07622adec819777a19d831d6ed516fafc0fe32ba6e3d91a50bd63686e",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "448cd1ecec598aed6a460dd41023d6f1528617bb13b1f48f06c5bea11863bcc0",
     "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.11"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.11/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "85feb05a1cd552c718f79e60759a9f7700d20b9d9d272e6b69ade46aa803eedc",
-    "size_mb": 255.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.11"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "91c0fb7b0acef54f79ce8d0a003cb586d9829e46c234f5210fe94e86f8571d6c",
+    "size_mb": 255.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.11/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "750d4640b7b7d1416dc4c3d94d1b8c9b4a7e13c768f7639cd41caef06ea868a1",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "b44b779e7696b85709baf8115e2971204f6b738f304bc51b1478788fb56207f2",
     "size_mb": 224.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.11"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.11/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "7d814578378a5ca87383e0f6907faecd4d6fdce92c03225ff1377d23294a74d5",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "12d6fa3e7fedf5335b7b0df1df916adabfc988663867efec9203bcb906bf77d0",
     "size_mb": 206.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.11"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.11/SPOS-ContractOffice-Setup.exe",
-    "sha256": "42e63b022d82528dab4590bf11ab5beea4c9f454f518f71710102b26a98e051f",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.12/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ce2508e0536e88b2eb488b9e587bb79d7696f8f5e2428a7c81c20099238a4b5b",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.11"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.12"
   }
 }
