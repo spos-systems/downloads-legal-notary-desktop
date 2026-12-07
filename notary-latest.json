@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.9",
+  "latest_version": "1.9.10",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.9 — إصلاح جذري لمحاذاة النوافذ + معاينة الطباعة نظيفة بسكرول واحد: 🧭 «لازالت العديد من النوافذ تحاذي بعض عناوينها ومحتوياتها لليسار رغم طلباتي المتعدده» — وُجد الجذر الحقيقي: مكونات Radix UI (أشرطة التبويبات والقوائم المنسدلة وأقسام الطي…) ترسم dir=ltr على جذرها افتراضياً فتنقلب محاذاة كل ما داخلها إلى اليسار مهما كُتب في الكود — الآن مزوّد اتجاه عربي واحد يغلف التطبيق فتبع العربيةَ كل هذه المكونات في كل شاشات النظام ونوافذه دفعة واحدة (مُثبَت بالقياس: صفر عناصر بمحاذاة يسار في تدقيق آلي على 14 شاشة). 📄 معاينة الطباعة في نافذة تحديث القالب «كانت مشوهة بسكرولين واحدهما لا يعمل»: أُصلحت أربعة جذور — الورقة الآن تملأ العرض متمركزة تماماً (كانت تُقاس بعرض الحاوية 1158px بدل عرض A4 الحقيقي 794px فتظهر مزاحة بفراغ رمادي وشريط أفقي أعمى)، وعدد الصفحات صار دقيقاً («الصفحة 1 من 2» بدل «1 من 1» مع صفحتين معروضتين — كان يقاس قبل تقسيم المحرك)، وشريط واحد فقط داخل المعاينة (كانت حشوة وشريط وثائق يسافران داخلها من محرك الطباعة)، والسكرول الميت بجوار النافذة (شريط الخلفية الذي لا يستجيب) اختفى نهائياً — والخلفية كذلك لم تعد تستدعي حوار الطباعة تلقائياً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.10 — إحساس تطبيق حقيقي: لا اهتزاز + حركات جميلة + أزرار عربية يسار النافذة + نوافذ موحدة أوسع: 🪟 «تمدد وانكماش الصفحات بسبب السكرول بار عند فتح وإغلاق النافذة» — انتهى نهائياً: حضن شريط التمرير يُحجز دائماً فلا يتحرك المحتوى بكسلاً واحداً عند فتح أي نافذة أو زر (مُثبَت بالقياس: نفس العرض بالبكسل قبل وأثناء وبعد). ✕ أزرار إغلاق النوافذ «كانت تلتصق بالأزرار بشكل سيئ» — صارت أزراراً دائرية مميزة بحدود وظل مع مساحة محجوزة إلزامياً في كل رؤوس النوافذ فلا التصاق بعد اليوم. 🎬 «الانتقال وتحميل الصفحات فوري بدون انيميشن» — حركة دخول ناعمة عند كل تنقل بين الصفحات + فتح وإغلاق النوافذ بحركة صعود وتلاشٍ احترافية + لمسة ضغط مرنة لكل زر في النظام. ⬅️ «أزرار الحفظ والإغلاق يجب أن تكون يسار النافذة لأننا عربي» — كل الأزرار السفلية في النوافذ (الحفظ والإلغاء) انتقلت لجهة اليسار — نهاية الاتجاه العربي — مع بقائها مثبتة أسفل النافذة طوال التمرير في النماذج الطويلة بدل الضياع في القاع. 📐 توحيد نمط النوافذ وتوسيعها: سلم عروض موحد لكل نوافذ النظام مع توسيع الضيقة منها (نافذة المستخدم 512→600، الأطراف 768→860…) وحد أقصى للارتفاع فلا تخرج أي نافذة عن حدود الشاشة مهما طال محتواها. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.9 — إصلاح جذري لمحاذاة النوافذ + معاينة الطباعة نظيفة بسكرول واحد: 🧭 «لازالت العديد من النوافذ تحاذي بعض عناوينها ومحتوياتها لليسار رغم طلباتي المتعدده» — وُجد الجذر الحقيقي: مكونات Radix UI (أشرطة التبويبات والقوائم المنسدلة وأقسام الطي…) ترسم dir=ltr على جذرها افتراضياً فتنقلب محاذاة كل ما داخلها إلى اليسار مهما كُتب في الكود — الآن مزوّد اتجاه عربي واحد يغلف التطبيق فتبع العربيةَ كل هذه المكونات في كل شاشات النظام ونوافذه دفعة واحدة (مُثبَت بالقياس: صفر عناصر بمحاذاة يسار في تدقيق آلي على 14 شاشة). 📄 معاينة الطباعة في نافذة تحديث القالب «كانت مشوهة بسكرولين واحدهما لا يعمل»: أُصلحت أربعة جذور — الورقة الآن تملأ العرض متمركزة تماماً (كانت تُقاس بعرض الحاوية 1158px بدل عرض A4 الحقيقي 794px فتظهر مزاحة بفراغ رمادي وشريط أفقي أعمى)، وعدد الصفحات صار دقيقاً («الصفحة 1 من 2» بدل «1 من 1» مع صفحتين معروضتين — كان يقاس قبل تقسيم المحرك)، وشريط واحد فقط داخل المعاينة (كانت حشوة وشريط وثائق يسافران داخلها من محرك الطباعة)، والسكرول الميت بجوار النافذة (شريط الخلفية الذي لا يستجيب) اختفى نهائياً — والخلفية كذلك لم تعد تستدعي حوار الطباعة تلقائياً. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.9/SPOS-ContractOffice-Setup.exe",
-    "sha256": "f7b35d08ea9c097918580b7bdd336dde14f6f9de03ffd77f648a6a0bc2ac483d",
+    "changelog": "v1.9.10 — إحساس تطبيق حقيقي: لا اهتزاز + حركات جميلة + أزرار عربية يسار النافذة + نوافذ موحدة أوسع: 🪟 «تمدد وانكماش الصفحات بسبب السكرول بار عند فتح وإغلاق النافذة» — انتهى نهائياً: حضن شريط التمرير يُحجز دائماً فلا يتحرك المحتوى بكسلاً واحداً عند فتح أي نافذة أو زر (مُثبَت بالقياس: نفس العرض بالبكسل قبل وأثناء وبعد). ✕ أزرار إغلاق النوافذ «كانت تلتصق بالأزرار بشكل سيئ» — صارت أزراراً دائرية مميزة بحدود وظل مع مساحة محجوزة إلزامياً في كل رؤوس النوافذ فلا التصاق بعد اليوم. 🎬 «الانتقال وتحميل الصفحات فوري بدون انيميشن» — حركة دخول ناعمة عند كل تنقل بين الصفحات + فتح وإغلاق النوافذ بحركة صعود وتلاشٍ احترافية + لمسة ضغط مرنة لكل زر في النظام. ⬅️ «أزرار الحفظ والإغلاق يجب أن تكون يسار النافذة لأننا عربي» — كل الأزرار السفلية في النوافذ (الحفظ والإلغاء) انتقلت لجهة اليسار — نهاية الاتجاه العربي — مع بقائها مثبتة أسفل النافذة طوال التمرير في النماذج الطويلة بدل الضياع في القاع. 📐 توحيد نمط النوافذ وتوسيعها: سلم عروض موحد لكل نوافذ النظام مع توسيع الضيقة منها (نافذة المستخدم 512→600، الأطراف 768→860…) وحد أقصى للارتفاع فلا تخرج أي نافذة عن حدود الشاشة مهما طال محتواها. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.10/SPOS-ContractOffice-Setup.exe",
+    "sha256": "5c3effd4e4b701a826ed42cebb7315fcde54dd717d8962ae2ba9f327fa7d27f0",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.9"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.10"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.9/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "bfb69b950fefde9ad6dfb3968c3de2645c360fba67668fb439503af9600b4f17",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.10/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "78edf57ed44456d6358cfcfb723aa7b6afd2546ada3f5d515ae85e8ffaaeae18",
     "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.9"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.10"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.9/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "bfb69b950fefde9ad6dfb3968c3de2645c360fba67668fb439503af9600b4f17",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.10/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "78edf57ed44456d6358cfcfb723aa7b6afd2546ada3f5d515ae85e8ffaaeae18",
     "size_mb": 303.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.9"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.10"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.9/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "cccd91bdd7018e33de6593d5389b35342353ecccf305409a43d4e4cdc4aa275e",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.10/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "6c8e0d38bfe8121c7bb856fd07c6cb9acab605c5baa7a836f6e20ac80ffaea4b",
     "size_mb": 255.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.9"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.10"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.9/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "168cb39484b6a3b04101248e18634fa0b7c6cc975996abac9acc81d340abf0b3",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.10/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "fbe1d65529c69267eb70a63a66c2c2f3c80c227b2af90b8b09e7225c15b57d3b",
     "size_mb": 224.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.9"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.10"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.9/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "2004f33fc2c146f12fbcfd2a3f839ac213b94c16a006da5c69386cc9e6604b17",
-    "size_mb": 206.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.9"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.10/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "4132514c4d06f762e9ad94555308b899569e9f19bb6783a370ba28a3bccbc7f5",
+    "size_mb": 205.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.10"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.9/SPOS-ContractOffice-Setup.exe",
-    "sha256": "f7b35d08ea9c097918580b7bdd336dde14f6f9de03ffd77f648a6a0bc2ac483d",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.10/SPOS-ContractOffice-Setup.exe",
+    "sha256": "5c3effd4e4b701a826ed42cebb7315fcde54dd717d8962ae2ba9f327fa7d27f0",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.9"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.10"
   }
 }
