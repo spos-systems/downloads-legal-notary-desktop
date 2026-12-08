@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.13",
+  "latest_version": "1.9.14",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.13 — دليل استخدام تفاعلي: 115 جولة تشرح كل شيء: 🎓 مكتبة الجولات التعليمية (جديدة كلياً): 115 جولة تفاعلية تغطي كل شيء يفعله النظام — من إضافة طرف إلى التقفيل النهائي إلى نسخ Google Drive — قائمة واحدة مرتبة بعشر فئات تطابق أقسام القائمة الجانبية مع بحث فوري وتتبع تقدم (أكملت X من 115 جولة) وعلامة خضراء لكل جولة مكتملة. تفتح من زر «الجولات التعليمية» بالشريط العلوي ومن القائمة الجانبية ومن زر «؟» في أي صفحة. 🧭 محرك جولات يعمل على الشاشة الحقيقية: ضوء كاشف يبرز العنصر نفسه خطوة بخطوة مع بطاقة شرح عربية واضحة — والنقر على العنصر المُبرز ينفذه فعلاً وينتقل بالجولة تلقائياً (تعلم بالممارسة). كل جولة تفتح صفحتها بنفسها، وخطوة عنصرها بنافذة مغلقة تُعرض مركزة مع تلميح بدل أن تتعطل. 💡 زر «؟» في كل صفحة صار بوابة الشرح: جولة الصفحة الرئيسية + مكتبة كل الجولات + نصائح سريعة — وكل صفحة من صفحات النظام العشرين لها جولة رئيسية. إصلاحات مرافقة: الشريط الجانبي كان يعرض «الإصدار 1.0.0» نصاً ثابتاً — الآن يعرض الرقم الحقيقي من النظام. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.14 — جولات تفاعلية تُظهر الضغط وتتبع الخطوات: 🖱️ إظهار الضغط (بطلبك): كل خطوة عملية صار عليها مؤشر فأرة متحرك يضغط العنصر المُبرز أمامك مع حلقة تموج متكررة وشارة نابضة «اضغط هنا» فوقه — ترى بعينك أين وكيف تنقر. 📊 تتبع الخطوات: شريط تقدم بالنسبة المئوية وعداد «الخطوة X من Y» وعلامات ✓ لكل خطوة منجزة، ووميض أخضر «أنجزت الخطوة» عند نقر العنصر الحقيقي — والجولة تتذكر موضعك وتستكمله لاحقاً بزر «متابعة» (وزر «من جديد» يعيد من الصفر). ⏭️ التجاوز بـ«التالي»: الزر مفعّل دائماً ويتجاوز أي خطوة دون تنفيذها — بلا أي تعطل. 🛠️ إصلاح «تبدأ غريبة وبلا خطوات تفاعلية»: كثير من الخطوات لم يكن يظهر عنصرها أصلاً (تسميات الحقول والنجمة الإجبارية وأزرار نصها داخل عناصر فرعية) — أُصلح المحلل فتُبرز الخطوات عناصرها الحقيقية حتى داخل النوافذ المفتوحة. 🌑 إصلاح «أحيانا تصبح فقط تعتيماً بلا خطوات»: الضوء القديم كان يبقى بمكان خاطئ أثناء البحث، والبطاقة كانت تخرج عن الشاشة في وضع معين، والنقر على التعتيم كان يقطع الجولة بلا سبب — الثلاثة أُصلحت: بطاقة مرئية دائماً داخل حدود الشاشة مع حالة «جارٍ التحديد…»، والنقر خارج الضوء يكتفي بتنبيه. 📚 صفحة الجولات في القائمة الجانبية (بطلبك): «الجولات التعليمية» صارت صفحة كاملة من السايد بار (ليست نافذة منبثقة) تضم الـ115 جولة بفئاتها وبحثها وتقدمك «أكملت X من 115» — وكل المداخل تنقل إليها. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.13 — دليل استخدام تفاعلي: 115 جولة تشرح كل شيء: 🎓 مكتبة الجولات التعليمية (جديدة كلياً): 115 جولة تفاعلية تغطي كل شيء يفعله النظام — من إضافة طرف إلى التقفيل النهائي إلى نسخ Google Drive — قائمة واحدة مرتبة بعشر فئات تطابق أقسام القائمة الجانبية مع بحث فوري وتتبع تقدم (أكملت X من 115 جولة) وعلامة خضراء لكل جولة مكتملة. تفتح من زر «الجولات التعليمية» بالشريط العلوي ومن القائمة الجانبية ومن زر «؟» في أي صفحة. 🧭 محرك جولات يعمل على الشاشة الحقيقية: ضوء كاشف يبرز العنصر نفسه خطوة بخطوة مع بطاقة شرح عربية واضحة — والنقر على العنصر المُبرز ينفذه فعلاً وينتقل بالجولة تلقائياً (تعلم بالممارسة). كل جولة تفتح صفحتها بنفسها، وخطوة عنصرها بنافذة مغلقة تُعرض مركزة مع تلميح بدل أن تتعطل. 💡 زر «؟» في كل صفحة صار بوابة الشرح: جولة الصفحة الرئيسية + مكتبة كل الجولات + نصائح سريعة — وكل صفحة من صفحات النظام العشرين لها جولة رئيسية. إصلاحات مرافقة: الشريط الجانبي كان يعرض «الإصدار 1.0.0» نصاً ثابتاً — الآن يعرض الرقم الحقيقي من النظام. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Setup.exe",
-    "sha256": "13fdd43794c481afb6ceea471ae02007d97a77a6593732be31853102d76370f2",
+    "changelog": "v1.9.14 — جولات تفاعلية تُظهر الضغط وتتبع الخطوات: 🖱️ إظهار الضغط (بطلبك): كل خطوة عملية صار عليها مؤشر فأرة متحرك يضغط العنصر المُبرز أمامك مع حلقة تموج متكررة وشارة نابضة «اضغط هنا» فوقه — ترى بعينك أين وكيف تنقر. 📊 تتبع الخطوات: شريط تقدم بالنسبة المئوية وعداد «الخطوة X من Y» وعلامات ✓ لكل خطوة منجزة، ووميض أخضر «أنجزت الخطوة» عند نقر العنصر الحقيقي — والجولة تتذكر موضعك وتستكمله لاحقاً بزر «متابعة» (وزر «من جديد» يعيد من الصفر). ⏭️ التجاوز بـ«التالي»: الزر مفعّل دائماً ويتجاوز أي خطوة دون تنفيذها — بلا أي تعطل. 🛠️ إصلاح «تبدأ غريبة وبلا خطوات تفاعلية»: كثير من الخطوات لم يكن يظهر عنصرها أصلاً (تسميات الحقول والنجمة الإجبارية وأزرار نصها داخل عناصر فرعية) — أُصلح المحلل فتُبرز الخطوات عناصرها الحقيقية حتى داخل النوافذ المفتوحة. 🌑 إصلاح «أحيانا تصبح فقط تعتيماً بلا خطوات»: الضوء القديم كان يبقى بمكان خاطئ أثناء البحث، والبطاقة كانت تخرج عن الشاشة في وضع معين، والنقر على التعتيم كان يقطع الجولة بلا سبب — الثلاثة أُصلحت: بطاقة مرئية دائماً داخل حدود الشاشة مع حالة «جارٍ التحديد…»، والنقر خارج الضوء يكتفي بتنبيه. 📚 صفحة الجولات في القائمة الجانبية (بطلبك): «الجولات التعليمية» صارت صفحة كاملة من السايد بار (ليست نافذة منبثقة) تضم الـ115 جولة بفئاتها وبحثها وتقدمك «أكملت X من 115» — وكل المداخل تنقل إليها. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.14/SPOS-ContractOffice-Setup.exe",
+    "sha256": "1a8deab381f6199293f0e324f5e7d16aee2bfe8e2e6022fde52d163e6e207b55",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.14"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "eeed41e9d62a353605ee1ee337b1664f100f2d1d0e378d8504a89121958f6a1a",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.14/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "b0959be8e357b878145dc758de68319a2405809c44b5579459f45057f821a4b9",
     "size_mb": 303.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.14"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "eeed41e9d62a353605ee1ee337b1664f100f2d1d0e378d8504a89121958f6a1a",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.14/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "b0959be8e357b878145dc758de68319a2405809c44b5579459f45057f821a4b9",
     "size_mb": 303.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.14"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "8e567d42d42b3c6e1c3f9b1f91ed3810bb9835a8e2a5a81f606a023138f948ee",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.14/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "8a8d520b42af983746bdebefaf53ba0bb506d071ff1d03739a409a4f5ffa482c",
     "size_mb": 255.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.14"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "2a335b94708e869a6d287ed076f8beb286fb399e9aceb7777ab6da6981d7aa95",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.14/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "6fc23baf5a24bf54acbabd275591aa10824616b04972d5baca18423873f7d37d",
     "size_mb": 224.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.14"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "33612cfbd1ffa715629c4981108b6c7d0a9c57df032dd005395bf4b34aa82ec9",
-    "size_mb": 203.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.14/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "04f0d8b0746c3dcc10d5a61f6132d0c2689c2d4df696c34680c48617a4b9b4bf",
+    "size_mb": 206.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.14"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.13/SPOS-ContractOffice-Setup.exe",
-    "sha256": "13fdd43794c481afb6ceea471ae02007d97a77a6593732be31853102d76370f2",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.14/SPOS-ContractOffice-Setup.exe",
+    "sha256": "1a8deab381f6199293f0e324f5e7d16aee2bfe8e2e6022fde52d163e6e207b55",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.13"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.14"
   }
 }
