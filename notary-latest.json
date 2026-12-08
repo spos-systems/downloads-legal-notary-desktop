@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.15",
+  "latest_version": "1.9.16",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.15 — إعادة بناء نظام الجولات التعليمية كاملاً: 🎯 لا زر «التالي» ولا «السابق» إطلاقاً: كل خطوة عملية لا تتقدم إلا بنقرك أنت على العنصر المُبرَز — تنفيذ حقيقي بيدك لا تجاوز (بلاغ المالك: «أظن زر التالي لا يجب أن يوجد لأنه ببساطة يمكن أن يضغطه بلا تنفيذ الخطوة بلا فتح نافذة أو ضغط على زر») وبطاقات القراءة وحدها لها زر «فهمت، تابع». 🔒 النوافذ في الخطوات لا تغلق بلا سبب بعد الآن — الجذر الحقيقي: نقر التعتيم كان يمر إلى نظام النوافذ فيغلق النافذة تحته، وكان تنقل المحرك يعيد تركيب الصفحة فتفقد نوافذها: الآن قاطع على مستوى المتصفح (قبل كل المستمعين) يمنع أي ضغطة خارج [العنصر المُبرَز + بطاقة الجولة + النوافذ المفتوحة] من الوصول لأي شيء، والتنقل يقع فقط عند اختلاف الصفحة فعلاً. 🪟 مكتبة الجولات نافذة كبيرة (وليست صفحة): زر «الجولات التعليمية» في أسفل القائمة الجانبية وفي الشريط العلوي يفتح نافذة الدليل بفئاتها العشر وبحثها الفوري وتقدمك — من أي صفحة كنت فيها، وبدء الجولة يغلقها. 🖱️ مؤشر فأرة يضغط العنصر أمامك وشارة «اضغط هنا»، وأثناء غياب العنصر (نافذته مغلقة) يبقى التفاعل حراً كي تفتحها بنفسك فتستيقظ الخطوة تلقائياً وتبحث بلا كلل. ⏸️ الجولة تتذكر موضعك: بطاقتها تعرض «متابعة من الخطوة X» و«من جديد». 🚫 قفل تمرير الخلفية: فتح أي نافذة — ومنها نافذة التحديث من الإعدادات — يمنع الآن تمرير الصفحة الخلفية (بلاغ المالك: «يبقى بإمكاني عمل سكرول للصفحة الخلفية وهذا سيء وغريب»). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.16 — إصلاحات دليل الاستخدام والنوافذ الثلاثة بعد بلاغ المالك: ✅ زرّا بطاقة إكمال الجولة «إعادة الجولة» و«إغلاق» يعملان أخيراً — كان قاطع التفاعل يظل نشطاً حتى بعد الإكمال فيبتلع نقرات الزرين قبل وصولهما إليهما. ✍️ خطوات الإدخال صحيحة: الجولة تُبرز حقل الإدخال نفسه (لا عنوانه) وتطلب منك الكتابة فيه — شارة «اكتب هنا» مكان «اضغط هنا» والخطوة تتقدم فور كتابتك فيه فعلياً لا بالنقر على عنوان الحقل (بلاغ المالك حرفياً). 🖥️ نافذة التحديث — وكل نافذة داخل صفحة — تظهر داخل الشاشة دائماً حتى بعد تمرير الصفحة لأسفل: الجذر المُثبَت أن حركة انتقال الصفحات كانت تُبقي قيمة تحويل محسوبة على حاوية الصفحة فتصير أرضية احتواء تُلزم النوافذ الثابتة بموضع المحتوى الطويل بدل الشاشة المرئية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.15 — إعادة بناء نظام الجولات التعليمية كاملاً: 🎯 لا زر «التالي» ولا «السابق» إطلاقاً: كل خطوة عملية لا تتقدم إلا بنقرك أنت على العنصر المُبرَز — تنفيذ حقيقي بيدك لا تجاوز (بلاغ المالك: «أظن زر التالي لا يجب أن يوجد لأنه ببساطة يمكن أن يضغطه بلا تنفيذ الخطوة بلا فتح نافذة أو ضغط على زر») وبطاقات القراءة وحدها لها زر «فهمت، تابع». 🔒 النوافذ في الخطوات لا تغلق بلا سبب بعد الآن — الجذر الحقيقي: نقر التعتيم كان يمر إلى نظام النوافذ فيغلق النافذة تحته، وكان تنقل المحرك يعيد تركيب الصفحة فتفقد نوافذها: الآن قاطع على مستوى المتصفح (قبل كل المستمعين) يمنع أي ضغطة خارج [العنصر المُبرَز + بطاقة الجولة + النوافذ المفتوحة] من الوصول لأي شيء، والتنقل يقع فقط عند اختلاف الصفحة فعلاً. 🪟 مكتبة الجولات نافذة كبيرة (وليست صفحة): زر «الجولات التعليمية» في أسفل القائمة الجانبية وفي الشريط العلوي يفتح نافذة الدليل بفئاتها العشر وبحثها الفوري وتقدمك — من أي صفحة كنت فيها، وبدء الجولة يغلقها. 🖱️ مؤشر فأرة يضغط العنصر أمامك وشارة «اضغط هنا»، وأثناء غياب العنصر (نافذته مغلقة) يبقى التفاعل حراً كي تفتحها بنفسك فتستيقظ الخطوة تلقائياً وتبحث بلا كلل. ⏸️ الجولة تتذكر موضعك: بطاقتها تعرض «متابعة من الخطوة X» و«من جديد». 🚫 قفل تمرير الخلفية: فتح أي نافذة — ومنها نافذة التحديث من الإعدادات — يمنع الآن تمرير الصفحة الخلفية (بلاغ المالك: «يبقى بإمكاني عمل سكرول للصفحة الخلفية وهذا سيء وغريب»). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.15/SPOS-ContractOffice-Setup.exe",
-    "sha256": "4e025fc5bfdbda64ecff5375f9f9f19fd68c9dad39a3a82f4be002883241b823",
+    "changelog": "v1.9.16 — إصلاحات دليل الاستخدام والنوافذ الثلاثة بعد بلاغ المالك: ✅ زرّا بطاقة إكمال الجولة «إعادة الجولة» و«إغلاق» يعملان أخيراً — كان قاطع التفاعل يظل نشطاً حتى بعد الإكمال فيبتلع نقرات الزرين قبل وصولهما إليهما. ✍️ خطوات الإدخال صحيحة: الجولة تُبرز حقل الإدخال نفسه (لا عنوانه) وتطلب منك الكتابة فيه — شارة «اكتب هنا» مكان «اضغط هنا» والخطوة تتقدم فور كتابتك فيه فعلياً لا بالنقر على عنوان الحقل (بلاغ المالك حرفياً). 🖥️ نافذة التحديث — وكل نافذة داخل صفحة — تظهر داخل الشاشة دائماً حتى بعد تمرير الصفحة لأسفل: الجذر المُثبَت أن حركة انتقال الصفحات كانت تُبقي قيمة تحويل محسوبة على حاوية الصفحة فتصير أرضية احتواء تُلزم النوافذ الثابتة بموضع المحتوى الطويل بدل الشاشة المرئية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Setup.exe",
+    "sha256": "d7f477b8ac471ba9e4cf702e73e792c2934b59a3722481421037f530fafddd9c",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.15"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.15/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "8da180a2b9db2f60ebd3dc3eb85496ce8fd9df09860ffe64382d1f1643373e29",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "a1284aba6a9812563232f4f0aa37925af62f18488a426c861f211c7a82cad96f",
     "size_mb": 303.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.15"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.15/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "8da180a2b9db2f60ebd3dc3eb85496ce8fd9df09860ffe64382d1f1643373e29",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "a1284aba6a9812563232f4f0aa37925af62f18488a426c861f211c7a82cad96f",
     "size_mb": 303.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.15"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.15/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "621f8fd8fc8ed17692cfa522e6dad851a8c31ad22742b6ddc4dfbfa910a8ae75",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "38d673f996f70fb8af53624b22773ace034d029a23099de34e0e822a29a8859d",
     "size_mb": 255.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.15"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.15/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "ae58ae2456bdd77432859dfa176bb7684aee4dfacc1eb1bcd5acd5a1790d6f16",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "943633f4aea81eb019f19cf1bb41a1788b25029f5c72d5ab19fcb9f00c1d6925",
     "size_mb": 224.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.15"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.15/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "bc30c1f34e53f606ae44fff346e42112639d2d5fef29e90b03ab6afe7af99c23",
-    "size_mb": 205.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.15"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "014ac9d2b53e652633ef951ec7b9aa3d6acaed78cfe7eb70e4e74ce2b291dabe",
+    "size_mb": 205.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.15/SPOS-ContractOffice-Setup.exe",
-    "sha256": "4e025fc5bfdbda64ecff5375f9f9f19fd68c9dad39a3a82f4be002883241b823",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Setup.exe",
+    "sha256": "d7f477b8ac471ba9e4cf702e73e792c2934b59a3722481421037f530fafddd9c",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.15"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
   }
 }
