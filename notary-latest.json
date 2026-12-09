@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.19",
+  "latest_version": "1.9.20",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.19 — سكرول واحد في كل المعاينات (بلاغ المالك: «هناك 2 سكرول مجدداً»): 🔍 استوديو الترويسات كان المكان الوحيد المخالف — نافذته تمر وصندوق معاينتها يمر فيظهر سكرولان حول الوثيقة — الآن أساس محرر القوالب نفسه: النافذة لا تمر أبداً وعمودا الحقول والمعاينة كلٌّ يمر وحده. 📄 معاينة الاستوديو صارت A4PrintPreview الموحّدة نفسها المعتمدة في «إنشاء قالب» كما هي بلا تعديل: زر طباعة مباشرة + تكبير/تصغير/100% + ملاءمة العرض + ملاءمة الصفحة + ترقيم الصفحات «الصفحة X من Y» + سحب للتحريك + Ctrl+عجلة + سكرول واحد فقط. 🧾 تدقيق كل المعاينات: معاينة إنشاء القالب وخطوة معاينة المعالج ونافذة العقد والسندات ومعاينة القالب — كلها على المعاينة الموحّدة بسكرول واحد مؤكدة بقياس حي. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.20 — قوائم منسدلة موحّدة الثيم في المنظومة كلها (بلاغ المالك: «بعض الكوتبو بوكس ثيمهم سيئ وهو html صافي… راجع كامل المنظومه وكونبواتها»): 🎨 حصر كامل للمنظومة وجد موضعين يظهران بمظهر HTML الخام — مدة الإقفال التلقائي (الإعدادات ← النظام ← الأمان والقفل) وقائمة وثيقة المعاينة (تنسيق الوثائق) — كلاهما الآن مكوّن النظام الموحّد نفسه المعتمد في كل التطبيق: زر أنيق بحواف دائرية وسهم قائمة + قائمة منبثقة بظل عائم وحدود ناعمة + علامة صح للعنصر المختار + RTL أصيل + حركة فتح/إغلاق ناعمة. 💾 اختيار مدة الإقفال يحفظ فوراً. 📄 اختيار وثيقة المعاينة يبدّل المعاينة فعلاً بين وثيقة العيّنة وأي عقد حقيقي. ✅ مسح 22 صفحة في التطبيق كله: صفر عناصر HTML خام. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.19 — سكرول واحد في كل المعاينات (بلاغ المالك: «هناك 2 سكرول مجدداً»): 🔍 استوديو الترويسات كان المكان الوحيد المخالف — نافذته تمر وصندوق معاينتها يمر فيظهر سكرولان حول الوثيقة — الآن أساس محرر القوالب نفسه: النافذة لا تمر أبداً وعمودا الحقول والمعاينة كلٌّ يمر وحده. 📄 معاينة الاستوديو صارت A4PrintPreview الموحّدة نفسها المعتمدة في «إنشاء قالب» كما هي بلا تعديل: زر طباعة مباشرة + تكبير/تصغير/100% + ملاءمة العرض + ملاءمة الصفحة + ترقيم الصفحات «الصفحة X من Y» + سحب للتحريك + Ctrl+عجلة + سكرول واحد فقط. 🧾 تدقيق كل المعاينات: معاينة إنشاء القالب وخطوة معاينة المعالج ونافذة العقد والسندات ومعاينة القالب — كلها على المعاينة الموحّدة بسكرول واحد مؤكدة بقياس حي. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Setup.exe",
-    "sha256": "8650315d7a12bd84092edd0968178b998d46273dcdd4155fe0a5e035a2bdb30b",
+    "changelog": "v1.9.20 — قوائم منسدلة موحّدة الثيم في المنظومة كلها (بلاغ المالك: «بعض الكوتبو بوكس ثيمهم سيئ وهو html صافي… راجع كامل المنظومه وكونبواتها»): 🎨 حصر كامل للمنظومة وجد موضعين يظهران بمظهر HTML الخام — مدة الإقفال التلقائي (الإعدادات ← النظام ← الأمان والقفل) وقائمة وثيقة المعاينة (تنسيق الوثائق) — كلاهما الآن مكوّن النظام الموحّد نفسه المعتمد في كل التطبيق: زر أنيق بحواف دائرية وسهم قائمة + قائمة منبثقة بظل عائم وحدود ناعمة + علامة صح للعنصر المختار + RTL أصيل + حركة فتح/إغلاق ناعمة. 💾 اختيار مدة الإقفال يحفظ فوراً. 📄 اختيار وثيقة المعاينة يبدّل المعاينة فعلاً بين وثيقة العيّنة وأي عقد حقيقي. ✅ مسح 22 صفحة في التطبيق كله: صفر عناصر HTML خام. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.20/SPOS-ContractOffice-Setup.exe",
+    "sha256": "73e5d17aa69774261d6f94b057f80563f1165929cf9ca62c34b2a2402b643a49",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.20"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "fedc6022e0496a50c0753240017972b518d6c93f4342a2e92ba131f24ef18848",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.20/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "d21ec0cfdec9e3772a796eec3e657fa01c5ffcc0d7e5d619dc93b7eb414dc2d5",
     "size_mb": 303.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.20"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "fedc6022e0496a50c0753240017972b518d6c93f4342a2e92ba131f24ef18848",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.20/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "d21ec0cfdec9e3772a796eec3e657fa01c5ffcc0d7e5d619dc93b7eb414dc2d5",
     "size_mb": 303.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.20"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "3003ef65ca806c1ca5073235236732ab152a223f8ce3214eed0ea4a603fe86d8",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.20/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "a3be956e94bc976417cebbeefdace0ebb31014c766bcde498b17241b4c1dc6b6",
     "size_mb": 255.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.20"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "0fe8524a771cc871b550b60adfaae9ebbaf6775bac422e490683464dd01f1ee6",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.20/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "ac0b7b854cdc94ce560397ed3c9989de7003db09b2208df5188bbfddbd665353",
     "size_mb": 224.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.20"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "80dc9a86fcda85252f5173ab375e6f4fbe80c8d00020ddf79f21c89106a91967",
-    "size_mb": 205.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.20/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "3a11db00715ea2fd3b84a61cc2e00eee2b64a5800380b56a93488d1eabbdccae",
+    "size_mb": 207,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.20"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Setup.exe",
-    "sha256": "8650315d7a12bd84092edd0968178b998d46273dcdd4155fe0a5e035a2bdb30b",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.20/SPOS-ContractOffice-Setup.exe",
+    "sha256": "73e5d17aa69774261d6f94b057f80563f1165929cf9ca62c34b2a2402b643a49",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.20"
   }
 }
