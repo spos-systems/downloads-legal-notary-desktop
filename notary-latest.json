@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.16",
+  "latest_version": "1.9.17",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.16 — إصلاحات دليل الاستخدام والنوافذ الثلاثة بعد بلاغ المالك: ✅ زرّا بطاقة إكمال الجولة «إعادة الجولة» و«إغلاق» يعملان أخيراً — كان قاطع التفاعل يظل نشطاً حتى بعد الإكمال فيبتلع نقرات الزرين قبل وصولهما إليهما. ✍️ خطوات الإدخال صحيحة: الجولة تُبرز حقل الإدخال نفسه (لا عنوانه) وتطلب منك الكتابة فيه — شارة «اكتب هنا» مكان «اضغط هنا» والخطوة تتقدم فور كتابتك فيه فعلياً لا بالنقر على عنوان الحقل (بلاغ المالك حرفياً). 🖥️ نافذة التحديث — وكل نافذة داخل صفحة — تظهر داخل الشاشة دائماً حتى بعد تمرير الصفحة لأسفل: الجذر المُثبَت أن حركة انتقال الصفحات كانت تُبقي قيمة تحويل محسوبة على حاوية الصفحة فتصير أرضية احتواء تُلزم النوافذ الثابتة بموضع المحتوى الطويل بدل الشاشة المرئية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.17 — ترويسة الوثائق الرسمية أعيد تصميمها + فحص شامل كصاحب مكتب: 📜 عنوان الوثيقة (تحريرة بيع عقار…) صار سطراً مستقلاً بارزاً مسطراً أسفل جدول الترويسة كالنموذج الرسمي — كان محبوساً داخل العمود الأوسط تحت ميزان العدالة فيبدو تعليقاً للصورة. 🏛️ أعمدة الترويسة الثلاثة (هوية المكتب / الميزان / صندوق الأرقام) متوازنة الآن 34/32/34 بارتفاعات متساوية وصفوف أرحب. ✏️ خانات الأرقام غير المولدة تظهر نقاطاً (…) بدل قوسين فارغين () فيبدوان خللاً. 🔤 خط Cairo-Bold حقيقي مضاف (كان ملفه مفقوداً 404 فتسقط العناوين العربية إلى خط بديل في السندات والتقارير وPDF). 🧹 أسماء عرض تجريبية («المحامي: عبد الحفيظ ميلاد») كانت تُطبع في السندات وحمولة QR إذا لم تكتمل الإعدادات — أزيلت. ⚡ زر «صياغة عقد جديد» في لوحة التحكم يفتح معالج الصياغة مباشرة (كان ينقل للصفحة فقط). 🔤 إصلاحات اتجاه عربي: «+100.0%» كانت تنقلب «100.0%+» و«@admin» ينفصل حرف @ — كلاهما باتجاه معزول. 📋 سجل التدقيق: الأحداث التي كانت تظهر بإنجليزيتها الخام (pdf_download وأخواتها) صارت بتسميات عربية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.16 — إصلاحات دليل الاستخدام والنوافذ الثلاثة بعد بلاغ المالك: ✅ زرّا بطاقة إكمال الجولة «إعادة الجولة» و«إغلاق» يعملان أخيراً — كان قاطع التفاعل يظل نشطاً حتى بعد الإكمال فيبتلع نقرات الزرين قبل وصولهما إليهما. ✍️ خطوات الإدخال صحيحة: الجولة تُبرز حقل الإدخال نفسه (لا عنوانه) وتطلب منك الكتابة فيه — شارة «اكتب هنا» مكان «اضغط هنا» والخطوة تتقدم فور كتابتك فيه فعلياً لا بالنقر على عنوان الحقل (بلاغ المالك حرفياً). 🖥️ نافذة التحديث — وكل نافذة داخل صفحة — تظهر داخل الشاشة دائماً حتى بعد تمرير الصفحة لأسفل: الجذر المُثبَت أن حركة انتقال الصفحات كانت تُبقي قيمة تحويل محسوبة على حاوية الصفحة فتصير أرضية احتواء تُلزم النوافذ الثابتة بموضع المحتوى الطويل بدل الشاشة المرئية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Setup.exe",
-    "sha256": "d7f477b8ac471ba9e4cf702e73e792c2934b59a3722481421037f530fafddd9c",
-    "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
+    "changelog": "v1.9.17 — ترويسة الوثائق الرسمية أعيد تصميمها + فحص شامل كصاحب مكتب: 📜 عنوان الوثيقة (تحريرة بيع عقار…) صار سطراً مستقلاً بارزاً مسطراً أسفل جدول الترويسة كالنموذج الرسمي — كان محبوساً داخل العمود الأوسط تحت ميزان العدالة فيبدو تعليقاً للصورة. 🏛️ أعمدة الترويسة الثلاثة (هوية المكتب / الميزان / صندوق الأرقام) متوازنة الآن 34/32/34 بارتفاعات متساوية وصفوف أرحب. ✏️ خانات الأرقام غير المولدة تظهر نقاطاً (…) بدل قوسين فارغين () فيبدوان خللاً. 🔤 خط Cairo-Bold حقيقي مضاف (كان ملفه مفقوداً 404 فتسقط العناوين العربية إلى خط بديل في السندات والتقارير وPDF). 🧹 أسماء عرض تجريبية («المحامي: عبد الحفيظ ميلاد») كانت تُطبع في السندات وحمولة QR إذا لم تكتمل الإعدادات — أزيلت. ⚡ زر «صياغة عقد جديد» في لوحة التحكم يفتح معالج الصياغة مباشرة (كان ينقل للصفحة فقط). 🔤 إصلاحات اتجاه عربي: «+100.0%» كانت تنقلب «100.0%+» و«@admin» ينفصل حرف @ — كلاهما باتجاه معزول. 📋 سجل التدقيق: الأحداث التي كانت تظهر بإنجليزيتها الخام (pdf_download وأخواتها) صارت بتسميات عربية. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.17/SPOS-ContractOffice-Setup.exe",
+    "sha256": "daa03784e42ef24e074a029464625c15a4ad32e4a28a4f55408680633f68770b",
+    "size_mb": 0.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.17"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "a1284aba6a9812563232f4f0aa37925af62f18488a426c861f211c7a82cad96f",
-    "size_mb": 303.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.17/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "260248751ec1aa219ec0a8055839840493faf5c089932bb8ebea6ea3652b1ae8",
+    "size_mb": 303.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.17"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "a1284aba6a9812563232f4f0aa37925af62f18488a426c861f211c7a82cad96f",
-    "size_mb": 303.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.17/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "260248751ec1aa219ec0a8055839840493faf5c089932bb8ebea6ea3652b1ae8",
+    "size_mb": 303.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.17"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "38d673f996f70fb8af53624b22773ace034d029a23099de34e0e822a29a8859d",
-    "size_mb": 255.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.17/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "4e8fc40db15dd397c3d18b490be20bf99b184186e7fc799d949394f1bbb563d0",
+    "size_mb": 255.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.17"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "943633f4aea81eb019f19cf1bb41a1788b25029f5c72d5ab19fcb9f00c1d6925",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.17/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "6c72b86ee891a40687d2c12481e91f4f2c61fa4a3169911b1b2816ac2f160db1",
     "size_mb": 224.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.17"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "014ac9d2b53e652633ef951ec7b9aa3d6acaed78cfe7eb70e4e74ce2b291dabe",
-    "size_mb": 205.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.17/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "461b2e2736f3a2f1c4cc8108d8b44bd3175e3cc7d8e1fc994e1868ea168bb7c7",
+    "size_mb": 206,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.17"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.16/SPOS-ContractOffice-Setup.exe",
-    "sha256": "d7f477b8ac471ba9e4cf702e73e792c2934b59a3722481421037f530fafddd9c",
-    "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.16"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.17/SPOS-ContractOffice-Setup.exe",
+    "sha256": "daa03784e42ef24e074a029464625c15a4ad32e4a28a4f55408680633f68770b",
+    "size_mb": 0.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.17"
   }
 }
