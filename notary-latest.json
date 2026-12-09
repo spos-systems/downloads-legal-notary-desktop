@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.18",
+  "latest_version": "1.9.19",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.18 — ترويسة رسمية جديدة تماماً بتصميم مركزي + تتبع كل المعاينات: 🏛️ الترويسة أُعيد بناؤها من الصفر: ميزان العدالة داخل ختم دائري بحلقة مزدوجة كبيراً في مركز الوثيقة، اسم المكتب بخط بارز تحته، سطر المحرر ثم المدينة والقيد، مسطرة رفيعة واحدة، ثم الأرقام في سطر مركزي أنيق بفواصل عمودية — بلا جدول مؤطر (كان صندوقاً مزدحماً غير متوازن: الميزان صغيراً في خلية فارغة والأرقام مكزّقة والاسم محشواً). 🧾 سند القبض بنفس اللغة الرسمية: ختم دائري بالميزان بدل حرف واحد وسطر المحرر تحت الاسم. 🔍 معاينة استوديو الترويسات كانت مصغرة ثابتة غير مقروءة — الآن ملاءمة تكيفية بأزرار تكبير، وبترويسة تُعرض ببيانات مكتبك الحقيقية لا بأسماء تجريبية. 🧹 تحسينات فحص صاحب المكتب: تاريخ الميلاد يُعرض بصيغة عربية داخل الوثيقة (كان ISO خاماً)، تصحيح رسم الشهود، بطاقة أتعاب القالب، بطاقة المصروفات محايدة عند الصفر، تسميات الرسم الدائري لم تعد تُقص، أرقام محور الرسوم لم تعد مقصوصة، زر حفظ الإعدادات شريط لاصق دائماً مرئي، وخلايا مبالغ السند بمحاذاة مريحة. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.19 — سكرول واحد في كل المعاينات (بلاغ المالك: «هناك 2 سكرول مجدداً»): 🔍 استوديو الترويسات كان المكان الوحيد المخالف — نافذته تمر وصندوق معاينتها يمر فيظهر سكرولان حول الوثيقة — الآن أساس محرر القوالب نفسه: النافذة لا تمر أبداً وعمودا الحقول والمعاينة كلٌّ يمر وحده. 📄 معاينة الاستوديو صارت A4PrintPreview الموحّدة نفسها المعتمدة في «إنشاء قالب» كما هي بلا تعديل: زر طباعة مباشرة + تكبير/تصغير/100% + ملاءمة العرض + ملاءمة الصفحة + ترقيم الصفحات «الصفحة X من Y» + سحب للتحريك + Ctrl+عجلة + سكرول واحد فقط. 🧾 تدقيق كل المعاينات: معاينة إنشاء القالب وخطوة معاينة المعالج ونافذة العقد والسندات ومعاينة القالب — كلها على المعاينة الموحّدة بسكرول واحد مؤكدة بقياس حي. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.18 — ترويسة رسمية جديدة تماماً بتصميم مركزي + تتبع كل المعاينات: 🏛️ الترويسة أُعيد بناؤها من الصفر: ميزان العدالة داخل ختم دائري بحلقة مزدوجة كبيراً في مركز الوثيقة، اسم المكتب بخط بارز تحته، سطر المحرر ثم المدينة والقيد، مسطرة رفيعة واحدة، ثم الأرقام في سطر مركزي أنيق بفواصل عمودية — بلا جدول مؤطر (كان صندوقاً مزدحماً غير متوازن: الميزان صغيراً في خلية فارغة والأرقام مكزّقة والاسم محشواً). 🧾 سند القبض بنفس اللغة الرسمية: ختم دائري بالميزان بدل حرف واحد وسطر المحرر تحت الاسم. 🔍 معاينة استوديو الترويسات كانت مصغرة ثابتة غير مقروءة — الآن ملاءمة تكيفية بأزرار تكبير، وبترويسة تُعرض ببيانات مكتبك الحقيقية لا بأسماء تجريبية. 🧹 تحسينات فحص صاحب المكتب: تاريخ الميلاد يُعرض بصيغة عربية داخل الوثيقة (كان ISO خاماً)، تصحيح رسم الشهود، بطاقة أتعاب القالب، بطاقة المصروفات محايدة عند الصفر، تسميات الرسم الدائري لم تعد تُقص، أرقام محور الرسوم لم تعد مقصوصة، زر حفظ الإعدادات شريط لاصق دائماً مرئي، وخلايا مبالغ السند بمحاذاة مريحة. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.18/SPOS-ContractOffice-Setup.exe",
-    "sha256": "e935f1a6a38992e5c6c82ea396cd8db09b02fb5f91e86998f75e7d5310d0ccf8",
-    "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.18"
+    "changelog": "v1.9.19 — سكرول واحد في كل المعاينات (بلاغ المالك: «هناك 2 سكرول مجدداً»): 🔍 استوديو الترويسات كان المكان الوحيد المخالف — نافذته تمر وصندوق معاينتها يمر فيظهر سكرولان حول الوثيقة — الآن أساس محرر القوالب نفسه: النافذة لا تمر أبداً وعمودا الحقول والمعاينة كلٌّ يمر وحده. 📄 معاينة الاستوديو صارت A4PrintPreview الموحّدة نفسها المعتمدة في «إنشاء قالب» كما هي بلا تعديل: زر طباعة مباشرة + تكبير/تصغير/100% + ملاءمة العرض + ملاءمة الصفحة + ترقيم الصفحات «الصفحة X من Y» + سحب للتحريك + Ctrl+عجلة + سكرول واحد فقط. 🧾 تدقيق كل المعاينات: معاينة إنشاء القالب وخطوة معاينة المعالج ونافذة العقد والسندات ومعاينة القالب — كلها على المعاينة الموحّدة بسكرول واحد مؤكدة بقياس حي. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Setup.exe",
+    "sha256": "8650315d7a12bd84092edd0968178b998d46273dcdd4155fe0a5e035a2bdb30b",
+    "size_mb": 0.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.18/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "80a75dd7bf24fa71e10260ec55bc5dc179cfd892dda58cda053f789528c9b07e",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "fedc6022e0496a50c0753240017972b518d6c93f4342a2e92ba131f24ef18848",
     "size_mb": 303.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.18"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.18/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "80a75dd7bf24fa71e10260ec55bc5dc179cfd892dda58cda053f789528c9b07e",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "fedc6022e0496a50c0753240017972b518d6c93f4342a2e92ba131f24ef18848",
     "size_mb": 303.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.18"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.18/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "2e9f3b7e7008cb03c0276015ace4c7ee7f2908e0c847c7bf46862799b451a356",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "3003ef65ca806c1ca5073235236732ab152a223f8ce3214eed0ea4a603fe86d8",
     "size_mb": 255.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.18"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.18/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "d02524705ca31c663ea7e2a7965e1a7ebf1f5218b59b7ad01768bceefad0caf9",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "0fe8524a771cc871b550b60adfaae9ebbaf6775bac422e490683464dd01f1ee6",
     "size_mb": 224.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.18"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.18/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "805c6c528446b0c9f2928b9b522f7b161faf891d3b58304d936572f83e95f55e",
-    "size_mb": 206.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.18"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "80dc9a86fcda85252f5173ab375e6f4fbe80c8d00020ddf79f21c89106a91967",
+    "size_mb": 205.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.18/SPOS-ContractOffice-Setup.exe",
-    "sha256": "e935f1a6a38992e5c6c82ea396cd8db09b02fb5f91e86998f75e7d5310d0ccf8",
-    "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.18"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.19/SPOS-ContractOffice-Setup.exe",
+    "sha256": "8650315d7a12bd84092edd0968178b998d46273dcdd4155fe0a5e035a2bdb30b",
+    "size_mb": 0.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.19"
   }
 }
