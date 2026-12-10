@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.24",
+  "latest_version": "1.9.25",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.24 — عودة كل شيء كما كان + المعاينة الخارجية للعقود فقط صارت بطاقة مصغّرة بلا أي سكرول نهائياً (بلاغ المالك: «ماذا هذا؟ كان طلبي يتعلق فقط بالمعاينة الخارجية… كان طلبي أن نضع مثلاً نصف الصفحة العلوي أو ما شابه بدل أن نضيف سكرولات وأنت تفعل أشياء غريبة ولم أطلبها إطلاقاً»): 🔄 أُلغيت كل تغييرات الجولة السابقة غير المطلوبة وعاد التطبيق كما كان تماماً — محرر الترويسة بعموده الواحد وفورماته العشرة والتحكم الدقيق كما كان، وبطاقات الترويسات بشكلها المعروف، وأشرطة التمرير الظاهرة في بقية التطبيق كما كانت، وكل المعاينات الأخرى (المسودة والقوالب والسند) على وضعها المعتاد — لا تغيير على أي شيء لم يُطلب + 🖥️ المعاينة الخارجية للعقد فقط: حاوية الورقة مقصوصة تماماً (overflow:hidden) فيستحيل فيزيائياً ظهور أي شريط تمرير في أي حال، والصفحة كاملة تُصغَّر تلقائياً حتى تلائم البطاقة (بحد تقريبي نصف الصفحة أو أقل إن كانت النافذة قصيرة)، والتنقل بين الصفحات بالأسهم كقارئ PDF، والتكبير بالأزرار والتحريك بعد التكبير بالسحب بالإصبع/الفأرة — بلا أي سكرول في أي وضع. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.25 — المعاينات الخارجية في بطاقات الترويسات وأزرار الفورمات بلا أي سكرول نهائياً + إصلاح قصّ يسار الورقة (بلاغ المالك: «لازاله المعاينات الخارجيه والتي تكون في بطاقه ترويسه او زر بدل ان تنظم شكلها او حجم الورقه او الزر تقوم بعمل سكرول قبيح جدا»): 🐛 الجذر أُصلح في مُصيِّر المعاينة المجردة: وسم أنماط مكسور كان يُسقط قاعدة box-sizing فيتمدد الورق إلى 232mm (877px) داخل إطار عرضه 794px — فظهر سكرول أفقي 91px في كل بطاقة ترويسة وكل زر فورمات، ومع اتجاه RTL كان يسار الورقة يُقصّ (ميزان «الشعار يسار الصفحة» مبتوراً كما في اللقطات) — أُصلح فصارت الورقة 210mm بالضبط تملأ البطاقة/الزر بلا أي قصّ + 🖼️ الفورمات الطويلة (المركزي الرسمي باسم مكتب طويل / داخل صندوق مؤطر) التي كانت تُظهر سكرولاً رأسياً: يُقاس ارتفاع المحتوى الحقيقي بعد جاهزية الخطوط فتتمدد نافذة المعاينة للمحتوى كاملاً ثم تُصغَّر الورقة تلقائياً حتى تلائم إطار البطاقة/الزر عرضاً وارتفاعاً — نفس نهج بطاقة معاينة العقد المعتمد — والمعاينة المجردة نفسها مقصوصة (overflow:hidden) فيستحيل فيزيائياً ظهور أي شريط تمرير في أي حال + 🎨 شكل البطاقات نفسه لم يتغير (النسبة الثابتة كما عرفها المالك) — المحتوى القصير يملأ العرض كما كان بالضبط، والطويل يظهر رأس الورقة كاملاً بدل قصّه — ولا تغيير على أي شيء آخر في التطبيق. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.24 — عودة كل شيء كما كان + المعاينة الخارجية للعقود فقط صارت بطاقة مصغّرة بلا أي سكرول نهائياً (بلاغ المالك: «ماذا هذا؟ كان طلبي يتعلق فقط بالمعاينة الخارجية… كان طلبي أن نضع مثلاً نصف الصفحة العلوي أو ما شابه بدل أن نضيف سكرولات وأنت تفعل أشياء غريبة ولم أطلبها إطلاقاً»): 🔄 أُلغيت كل تغييرات الجولة السابقة غير المطلوبة وعاد التطبيق كما كان تماماً — محرر الترويسة بعموده الواحد وفورماته العشرة والتحكم الدقيق كما كان، وبطاقات الترويسات بشكلها المعروف، وأشرطة التمرير الظاهرة في بقية التطبيق كما كانت، وكل المعاينات الأخرى (المسودة والقوالب والسند) على وضعها المعتاد — لا تغيير على أي شيء لم يُطلب + 🖥️ المعاينة الخارجية للعقد فقط: حاوية الورقة مقصوصة تماماً (overflow:hidden) فيستحيل فيزيائياً ظهور أي شريط تمرير في أي حال، والصفحة كاملة تُصغَّر تلقائياً حتى تلائم البطاقة (بحد تقريبي نصف الصفحة أو أقل إن كانت النافذة قصيرة)، والتنقل بين الصفحات بالأسهم كقارئ PDF، والتكبير بالأزرار والتحريك بعد التكبير بالسحب بالإصبع/الفأرة — بلا أي سكرول في أي وضع. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.24/SPOS-ContractOffice-Setup.exe",
-    "sha256": "294ec0d5cf48a6c712b5a30fc2145662c404bdee0084dd0e9b65be4c1d59a2e5",
+    "changelog": "v1.9.25 — المعاينات الخارجية في بطاقات الترويسات وأزرار الفورمات بلا أي سكرول نهائياً + إصلاح قصّ يسار الورقة (بلاغ المالك: «لازاله المعاينات الخارجيه والتي تكون في بطاقه ترويسه او زر بدل ان تنظم شكلها او حجم الورقه او الزر تقوم بعمل سكرول قبيح جدا»): 🐛 الجذر أُصلح في مُصيِّر المعاينة المجردة: وسم أنماط مكسور كان يُسقط قاعدة box-sizing فيتمدد الورق إلى 232mm (877px) داخل إطار عرضه 794px — فظهر سكرول أفقي 91px في كل بطاقة ترويسة وكل زر فورمات، ومع اتجاه RTL كان يسار الورقة يُقصّ (ميزان «الشعار يسار الصفحة» مبتوراً كما في اللقطات) — أُصلح فصارت الورقة 210mm بالضبط تملأ البطاقة/الزر بلا أي قصّ + 🖼️ الفورمات الطويلة (المركزي الرسمي باسم مكتب طويل / داخل صندوق مؤطر) التي كانت تُظهر سكرولاً رأسياً: يُقاس ارتفاع المحتوى الحقيقي بعد جاهزية الخطوط فتتمدد نافذة المعاينة للمحتوى كاملاً ثم تُصغَّر الورقة تلقائياً حتى تلائم إطار البطاقة/الزر عرضاً وارتفاعاً — نفس نهج بطاقة معاينة العقد المعتمد — والمعاينة المجردة نفسها مقصوصة (overflow:hidden) فيستحيل فيزيائياً ظهور أي شريط تمرير في أي حال + 🎨 شكل البطاقات نفسه لم يتغير (النسبة الثابتة كما عرفها المالك) — المحتوى القصير يملأ العرض كما كان بالضبط، والطويل يظهر رأس الورقة كاملاً بدل قصّه — ولا تغيير على أي شيء آخر في التطبيق. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.25/SPOS-ContractOffice-Setup.exe",
+    "sha256": "41dc8de36c8235354cbed1d27c32e7396cbe7dc21d918880a603011fe2f6cc23",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.24"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.25"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.24/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "443ee26b0d67a166bbe21e019f0bbfa25c5916ff7b4f3dd26ebe9f7c82df79bf",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.25/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "adb0424f6dff47cdb748e782826576525135b26e88c270fcb48c0cdd1ea09ace",
     "size_mb": 303.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.24"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.25"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.24/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "443ee26b0d67a166bbe21e019f0bbfa25c5916ff7b4f3dd26ebe9f7c82df79bf",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.25/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "adb0424f6dff47cdb748e782826576525135b26e88c270fcb48c0cdd1ea09ace",
     "size_mb": 303.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.24"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.25"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.24/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "b2722af92b4d3ed0c58fd99aaca6b354cf9fe2a5287441f84ba2ff5ef3342243",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.25/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "601c971b5ecaa2b24532de90922e2397a605038eafb45665fdad435d310855ca",
     "size_mb": 255.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.24"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.25"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.24/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "5303114887b9758a29877e3627d5ad71cd6ce172b229d32f6aa867e0bbf806c4",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.25/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "c54781d030f41cd7c7e78a673d3365913fd666a929f44d16305018ef4a6e62da",
     "size_mb": 224.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.24"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.25"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.24/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "148ef87dd8a6bc91a5cdfa2bc356917e4e744a063b1c84e5e09b5d6d211bc043",
-    "size_mb": 206.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.24"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.25/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "0c786ae69976765bce002ba0925ad566dff3cfa324d82fd672a19270309839d4",
+    "size_mb": 206.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.25"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.24/SPOS-ContractOffice-Setup.exe",
-    "sha256": "294ec0d5cf48a6c712b5a30fc2145662c404bdee0084dd0e9b65be4c1d59a2e5",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.25/SPOS-ContractOffice-Setup.exe",
+    "sha256": "41dc8de36c8235354cbed1d27c32e7396cbe7dc21d918880a603011fe2f6cc23",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.24"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.25"
   }
 }
