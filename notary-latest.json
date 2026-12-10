@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.21",
+  "latest_version": "1.9.22",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.21 — تنوع وتشكيل هائل في الترويسات: 10 فورمات جاهزة (بلاغ المالك: «الترويسه قليله التحكم… نوفر تنوع وتشكيل هائل… نجهز فورمات كثيره تناسب كل شخص»): 🏛️ عاد الجدول الرسمي القديم بصندوق بيانات الأرقام أعلى اليسار (النموذج الذي افتقدته) + 🖼️ الشعار أصبح حراً يمين الصفحة أو يسارها أو وسطها + 🎨 ثمانية فورمات جديدة: بانر عصري، بسيط نظيف، داخل صندوق مؤطر، رسمي فخم، عصري بشريط جانبي، مضغوط بسطرين + 🖥️ معرض فورمات حي في استوديو الترويسات يعرض كل فورمات ببيانات مكتبك قبل الاختيار + ✨ معاينة الترويسات في الإعدادات أُعيد بناؤها جميلة مقروءة (كانت الورقة كاملة مصغّرة بلا معنى) + 🔀 دُمجت الترويسات وتنسيق الوثائق في «استوديو الوثيقة» واحداً + 📝 تنسيق الوثيقة قوي: خط الوثيقة (أميري/القاهرة) وسماكة الإطار (بلا/رفيع/عادي/سميك) والعلامة المائية من المحرر نفسه + 🐛 أُصلح «التأثيرات تطبق على الكل بدل المحدد»: أزرار السطر المحدد صارت أولاً وأزرار الوثيقة كلها في قسم مطوي بتحذير + النقر على فراغ الذيل لا يلتقط الذيل كاملاً بل سطره الحقيقي + تحرير «ترويسة المكتب» يكبّر الترويسة كلها فعلاً (أحجام em). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.22 — معاينة العقد بلا سكرول نهائياً + التحكم الدقيق فوق أي فورمات ترويسة (بلاغ المالك: «لازالت المعاينة الخارجية للعقود سيئة فلا يجوز وجود سكرول فيها إطلاقاً — أيضاً أنشأت فورمات عدة ولكن التحكم شبه معدوم»): 🖥️ نافذة معاينة العقد تفتح الآن على «ملاءمة الصفحة» — الصفحة كاملة داخل الشاشة بلا أي تمرير نهائياً والتنقل بين الصفحات بالأسهم كقارئ PDF وأشرطة التمرير مخفية كلياً + 🐛 أُصلح زر «الصفحة التالية» الذي كان يرتد للسابقة فوراً (خلل قديم) + 🎛️ قسم «التحكم الدقيق» الجديد في محرر الترويسة فوق أي فورمات من العشرة: منزلقات الأحجام (الشعار والميزان، اسم المكتب، الترويسة كلها) + التباعد (مضغوط/عادي/مريح) + المسطرة (مفردة/مزدوجة/سميكة/بلا) + خط الترويسة (أميري/القاهرة) + لون اسم المكتب ولون البيانات + إظهار/إخفاء سطر المحرر وسطر المدينة وسطر الأرقام + شرائح حقول الأرقام الستة واحداً واحداً — كل شيء بمعاينة حية فورية ويُحفظ مع الترويسة ويعمل في الطباعة والمعاينة وPDF + 🔧 الجدول الرسمي بلا أرقام يصير عمودين متوازنين بلا خلية فارغة. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.0",
-    "changelog": "v1.9.21 — تنوع وتشكيل هائل في الترويسات: 10 فورمات جاهزة (بلاغ المالك: «الترويسه قليله التحكم… نوفر تنوع وتشكيل هائل… نجهز فورمات كثيره تناسب كل شخص»): 🏛️ عاد الجدول الرسمي القديم بصندوق بيانات الأرقام أعلى اليسار (النموذج الذي افتقدته) + 🖼️ الشعار أصبح حراً يمين الصفحة أو يسارها أو وسطها + 🎨 ثمانية فورمات جديدة: بانر عصري، بسيط نظيف، داخل صندوق مؤطر، رسمي فخم، عصري بشريط جانبي، مضغوط بسطرين + 🖥️ معرض فورمات حي في استوديو الترويسات يعرض كل فورمات ببيانات مكتبك قبل الاختيار + ✨ معاينة الترويسات في الإعدادات أُعيد بناؤها جميلة مقروءة (كانت الورقة كاملة مصغّرة بلا معنى) + 🔀 دُمجت الترويسات وتنسيق الوثائق في «استوديو الوثيقة» واحداً + 📝 تنسيق الوثيقة قوي: خط الوثيقة (أميري/القاهرة) وسماكة الإطار (بلا/رفيع/عادي/سميك) والعلامة المائية من المحرر نفسه + 🐛 أُصلح «التأثيرات تطبق على الكل بدل المحدد»: أزرار السطر المحدد صارت أولاً وأزرار الوثيقة كلها في قسم مطوي بتحذير + النقر على فراغ الذيل لا يلتقط الذيل كاملاً بل سطره الحقيقي + تحرير «ترويسة المكتب» يكبّر الترويسة كلها فعلاً (أحجام em). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.21/SPOS-ContractOffice-Setup.exe",
-    "sha256": "2848f0a43ad0ef81d14c44a17d9164e2c8a0b88630b47610860646ee6a00a7cb",
+    "changelog": "v1.9.22 — معاينة العقد بلا سكرول نهائياً + التحكم الدقيق فوق أي فورمات ترويسة (بلاغ المالك: «لازالت المعاينة الخارجية للعقود سيئة فلا يجوز وجود سكرول فيها إطلاقاً — أيضاً أنشأت فورمات عدة ولكن التحكم شبه معدوم»): 🖥️ نافذة معاينة العقد تفتح الآن على «ملاءمة الصفحة» — الصفحة كاملة داخل الشاشة بلا أي تمرير نهائياً والتنقل بين الصفحات بالأسهم كقارئ PDF وأشرطة التمرير مخفية كلياً + 🐛 أُصلح زر «الصفحة التالية» الذي كان يرتد للسابقة فوراً (خلل قديم) + 🎛️ قسم «التحكم الدقيق» الجديد في محرر الترويسة فوق أي فورمات من العشرة: منزلقات الأحجام (الشعار والميزان، اسم المكتب، الترويسة كلها) + التباعد (مضغوط/عادي/مريح) + المسطرة (مفردة/مزدوجة/سميكة/بلا) + خط الترويسة (أميري/القاهرة) + لون اسم المكتب ولون البيانات + إظهار/إخفاء سطر المحرر وسطر المدينة وسطر الأرقام + شرائح حقول الأرقام الستة واحداً واحداً — كل شيء بمعاينة حية فورية ويُحفظ مع الترويسة ويعمل في الطباعة والمعاينة وPDF + 🔧 الجدول الرسمي بلا أرقام يصير عمودين متوازنين بلا خلية فارغة. تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.22/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ad8e846a7d8517ab1a33e4064f4f8663854d869bd493226dd9b38e33afdc4b5a",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.21"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.22"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.21/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "3b05c1f257db7e72ae5117f89dae0d2776599febe249340e80af297da7dac6c2",
-    "size_mb": 303.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.21"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.22/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "0877b66c12c485d2fc16e96313257b6b78c79120dc4817c6a6c8e59ee93a063c",
+    "size_mb": 303.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.22"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.21/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "3b05c1f257db7e72ae5117f89dae0d2776599febe249340e80af297da7dac6c2",
-    "size_mb": 303.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.21"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.22/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "0877b66c12c485d2fc16e96313257b6b78c79120dc4817c6a6c8e59ee93a063c",
+    "size_mb": 303.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.22"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.21/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "3c6b067ba49cecdc846829e5568616261cabc09792f1a5d83ae7c9ae7b1b6387",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.22/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "5bae7c142cd087810f6bc298d5b02094b72f7d7ffd845d538eb782d5ac032fbc",
     "size_mb": 255.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.21"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.22"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.21/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "47121843b04e75247774d13e3e45224371403723a063bb0ab538883946e4ed6b",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.22/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "c4c79681e083cf6a7d94aea1e19d091232416cad5cdbf64857a3319dba3ac4e3",
     "size_mb": 224.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.21"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.22"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.21/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "951d136de75bfd26d24bf8db3faa24e781488a09c69519134011aa90f754c1a6",
-    "size_mb": 207.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.21"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.22/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "fad08e6134f405d41737c8eb7c2be6bf205c0f0546968407fad89ef538a38974",
+    "size_mb": 204.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.22"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.21/SPOS-ContractOffice-Setup.exe",
-    "sha256": "2848f0a43ad0ef81d14c44a17d9164e2c8a0b88630b47610860646ee6a00a7cb",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.22/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ad8e846a7d8517ab1a33e4064f4f8663854d869bd493226dd9b38e33afdc4b5a",
     "size_mb": 0.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.21"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.22"
   }
 }
