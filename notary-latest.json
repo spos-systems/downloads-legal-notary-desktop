@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.27",
+  "latest_version": "1.9.28",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.27 — نوافذ المنظومة بلا أي نافذة ويندوز قبيحة + تصدير Excel يصمد للكميات الضخمة + المثبّت WPF دائماً بهوية محرر العقود (بلاغ المالك: «النوافذ سيئة الشكل عند أزرار تصدير إكسل وغيرها… تظهر نوافذ ويندوز القبيحة بدل نوافذ المنظومة»): 🪟 نافذة «حفظ الملف» ونافذة «فتح ملف» بثيم المنظومة نفسها (مواقع سريعة + تصفح مجلدات + اسم الملف + تحذير استبدال) بديلاً عن حوارات ويندوز الرمادية في كل مكان: تصدير العقود/السندات/الأطراف + تصدير ZIP + تنزيل النسخ الاحتياطية + رفع المرفقات والبصمات والشعارات وصور العقود الممسوحة واسترجاع النسخة + استيراد القوالب (9 مواضع) + 📊 أزرار تصدير Excel: بثٌّ تدفقي chunk بعد chunk من الخادم مباشرة إلى القرص عبر مؤشر (لا دفعات واحدة تنفجر الذاكرة) + إحصاء فوري «سجل من إجمالي» + شريط تقدم + زر إلغاء + تهريب CSV كامل (قيمة تحتوي اقتباساً كانت تكسر الملف) + بطاقة تنزيلات عالمية شبكة أمان لأي تنزيل يفلت + 💾 النسخ الاحتياطي (محلي وسحابي) مؤكد شامل: كل الجداول مع الممسوح ضوئياً (المرفقات والنسخ الموقعة وصور العقود المؤرشفة ونسخ PDF) بترتيب وتنظيم كامل (ZIP بمجلدات لكل عقد + manifest ببصمة SHA-256 لكل ملف + database/*.json) — نفس البايتات ترفع للسحابة + 🎨 المثبّت: مُطلِق WPF «المثبّت الجميل» عاد دائماً (أُلغي التراجع التلقائي لـ NSIS نهائياً) وأعيد تلوينه كاملاً من الأزرق إلى هوية محرر العقود: أخضر زمردي عميق (#005C41) وذهبي متميّز — نفس ألوان globals.css للتطبيق حرفياً (البطاقة الدافئة، لوحة الهوية الزمردية، شريط التقدم الذهبي المنساب، زر الإتمام الزمردي). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.28 — المثبّت باسم الشركة صولة للأنظمة SPOS وبطل محرر العقود (بلاغ المالك: «الأفضل في المثبت أن يظهر اسم شركتي صولة للأنظمة SPOS بدل SPOS Contract Office لأنها تحت شعار الشركة — وأيضاً تحته بدل رسمة الكمبيوتر الشبكي الأبيض رسمة توحي بمحرر العقود»): ✒️ اسم الشركة «صولة للأنظمة SPOS» يظهر تحت شعار الشركة مباشرة في واجهتي التثبيت والإزالة معاً (وسطر الوصف تحته يحمل هوية المنتج: مكتب العقود والتوثيق — منظومة صولة) + 📄 بطل المثبّت صار هوية محرر العقود: ورقة عقد بيضاء بعنوان زمردي وأسطر نص وسطر توقيع ذهبي بتخطيط حي وختم توثيق أخضر بعلامة صح — يوقّع عليها قلم ذهبي بنفس ذهب شريط التقدم، مع عقود مصغّرة طائرة وحلقة مدارية حية (بدل رسمة الكمبيوتر الشبكي الأبيض) + 🗂️ شارة النسخة المكتبية والعلامة المائية في جسم الحالات صارتا بنقش العقود بدل نقش الشاشة — التحديث مباشر فوق أي إصدار: بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
-    "version": "1.0.0",
-    "changelog": "v1.9.27 — نوافذ المنظومة بلا أي نافذة ويندوز قبيحة + تصدير Excel يصمد للكميات الضخمة + المثبّت WPF دائماً بهوية محرر العقود (بلاغ المالك: «النوافذ سيئة الشكل عند أزرار تصدير إكسل وغيرها… تظهر نوافذ ويندوز القبيحة بدل نوافذ المنظومة»): 🪟 نافذة «حفظ الملف» ونافذة «فتح ملف» بثيم المنظومة نفسها (مواقع سريعة + تصفح مجلدات + اسم الملف + تحذير استبدال) بديلاً عن حوارات ويندوز الرمادية في كل مكان: تصدير العقود/السندات/الأطراف + تصدير ZIP + تنزيل النسخ الاحتياطية + رفع المرفقات والبصمات والشعارات وصور العقود الممسوحة واسترجاع النسخة + استيراد القوالب (9 مواضع) + 📊 أزرار تصدير Excel: بثٌّ تدفقي chunk بعد chunk من الخادم مباشرة إلى القرص عبر مؤشر (لا دفعات واحدة تنفجر الذاكرة) + إحصاء فوري «سجل من إجمالي» + شريط تقدم + زر إلغاء + تهريب CSV كامل (قيمة تحتوي اقتباساً كانت تكسر الملف) + بطاقة تنزيلات عالمية شبكة أمان لأي تنزيل يفلت + 💾 النسخ الاحتياطي (محلي وسحابي) مؤكد شامل: كل الجداول مع الممسوح ضوئياً (المرفقات والنسخ الموقعة وصور العقود المؤرشفة ونسخ PDF) بترتيب وتنظيم كامل (ZIP بمجلدات لكل عقد + manifest ببصمة SHA-256 لكل ملف + database/*.json) — نفس البايتات ترفع للسحابة + 🎨 المثبّت: مُطلِق WPF «المثبّت الجميل» عاد دائماً (أُلغي التراجع التلقائي لـ NSIS نهائياً) وأعيد تلوينه كاملاً من الأزرق إلى هوية محرر العقود: أخضر زمردي عميق (#005C41) وذهبي متميّز — نفس ألوان globals.css للتطبيق حرفياً (البطاقة الدافئة، لوحة الهوية الزمردية، شريط التقدم الذهبي المنساب، زر الإتمام الزمردي). تحديث مباشر فوق أي إصدار — بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.27/SPOS-ContractOffice-Setup.exe",
-    "sha256": "a24be081ef72073ee0e54ef2c50271176ffb37e0ed3015d2bbcf26f0ca628204",
+    "version": "1.0.1",
+    "changelog": "v1.9.28 — المثبّت باسم الشركة صولة للأنظمة SPOS وبطل محرر العقود (بلاغ المالك: «الأفضل في المثبت أن يظهر اسم شركتي صولة للأنظمة SPOS بدل SPOS Contract Office لأنها تحت شعار الشركة — وأيضاً تحته بدل رسمة الكمبيوتر الشبكي الأبيض رسمة توحي بمحرر العقود»): ✒️ اسم الشركة «صولة للأنظمة SPOS» يظهر تحت شعار الشركة مباشرة في واجهتي التثبيت والإزالة معاً (وسطر الوصف تحته يحمل هوية المنتج: مكتب العقود والتوثيق — منظومة صولة) + 📄 بطل المثبّت صار هوية محرر العقود: ورقة عقد بيضاء بعنوان زمردي وأسطر نص وسطر توقيع ذهبي بتخطيط حي وختم توثيق أخضر بعلامة صح — يوقّع عليها قلم ذهبي بنفس ذهب شريط التقدم، مع عقود مصغّرة طائرة وحلقة مدارية حية (بدل رسمة الكمبيوتر الشبكي الأبيض) + 🗂️ شارة النسخة المكتبية والعلامة المائية في جسم الحالات صارتا بنقش العقود بدل نقش الشاشة — التحديث مباشر فوق أي إصدار: بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.28/SPOS-ContractOffice-Setup.exe",
+    "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.27"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.28"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.27/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "3cedfbad49fb10117c1d6f52a5650e8f9dfdf0facdbacbe3b11fec7a069ced44",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.28/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "3f464b91e78e661a432764d044f776b3ae98d4966e347ab525fce4bf3151fdef",
     "size_mb": 303.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.27"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.28"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.27/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "3cedfbad49fb10117c1d6f52a5650e8f9dfdf0facdbacbe3b11fec7a069ced44",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.28/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "3f464b91e78e661a432764d044f776b3ae98d4966e347ab525fce4bf3151fdef",
     "size_mb": 303.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.27"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.28"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.27/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "13d622260e7a1906fe7553a4ec74dec3ef0381eb9bfc100033f6ecef3bf3828d",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.28/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "62cf8c2fc218b4f5be2730542181ae72345921e19a27989e33582f0f1b769b4d",
     "size_mb": 255.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.27"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.28"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.27/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "be4985e337d22887bff8ca215c58d916a82c7d43afed6a842659b69eaac16988",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.28/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "172a9d8a5ac853034cf379085f2b3a5ac488de44ba3593643a188665964a292a",
     "size_mb": 224.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.27"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.28"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.27/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "1bd71bff7e11720a9a203435f8a9ff7b30862c533662a7193f10fc1ba5a35d1e",
-    "size_mb": 206.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.27"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.28/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "83374a1e0ef878b4534eda13e4a9ae71963537294ae53048a3047db82d6109a8",
+    "size_mb": 205.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.28"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.27/SPOS-ContractOffice-Setup.exe",
-    "sha256": "a24be081ef72073ee0e54ef2c50271176ffb37e0ed3015d2bbcf26f0ca628204",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.28/SPOS-ContractOffice-Setup.exe",
+    "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.27"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.28"
   }
 }
