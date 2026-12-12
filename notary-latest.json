@@ -1,49 +1,43 @@
 {
-  "latest_version": "1.9.29",
+  "latest_version": "1.9.30",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.29 — حماية أقوى للترخيص: كل رد من خادم التراخيص يُفحص توقيعه الرقمي ويُقارن بما هو موقّع، والترخيص مرتبط بجهازك، فلا يُفتح المكتب إلا على ترخيص صادر من SPOS فعلاً — ولا بيانات تُمس والتحديث فوق أي إصدار مباشرة.",
+  "changelog": "v1.9.30 — نبضات النشاط لخادم التراخيص: مكتب العقود الآن يُبلّغ عن كل فتح للنظام وكل 6 ساعات أثناء العمل، فيظهر عملاؤك في «إحصائيات النشاط» بتطبيق المدير v2.7.0 — من فتح مكتبه ومتى، وآخر دخول لكل عميل. لا شيء يتغير في شاشاتك، والتحديث فوق أي إصدار مباشرة.",
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.29 — حماية أقوى للترخيص: كل رد من خادم التراخيص يُفحص توقيعه الرقمي ويُقارن بما هو موقّع، والترخيص مرتبط بجهازك، فلا يُفتح المكتب إلا على ترخيص صادر من SPOS فعلاً — ولا بيانات تُمس والتحديث فوق أي إصدار مباشرة.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.29/SPOS-ContractOffice-Setup.exe",
+    "changelog": "v1.9.30 — نبضات النشاط لخادم التراخيص: مكتب العقود الآن يُبلّغ عن كل فتح للنظام وكل 6 ساعات أثناء العمل، فيظهر عملاؤك في «إحصائيات النشاط» بتطبيق المدير v2.7.0 — من فتح مكتبه ومتى، وآخر دخول لكل عميل. لا شيء يتغير في شاشاتك، والتحديث فوق أي إصدار مباشرة.",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Setup.exe",
     "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.29"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.29/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "a0f868cbe5d65b3208cf421977179fac5a8874515be7d63f07a87ceb05cddd83",
-    "size_mb": 303.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.29"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "833d59e570ebc2e6e57550d6ef745aad51c89c3eaa0f727a8225e950917d3e59",
+    "size_mb": 304.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.29/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "a0f868cbe5d65b3208cf421977179fac5a8874515be7d63f07a87ceb05cddd83",
-    "size_mb": 303.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.29"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "833d59e570ebc2e6e57550d6ef745aad51c89c3eaa0f727a8225e950917d3e59",
+    "size_mb": 304.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.29/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "08eee3ce503ebddcceb162de7f9387daede2259fac62a298792cc726845911cb",
-    "size_mb": 255.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.29"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "35474a01d287d129be231fed08edfe7994801fddeb34f518c02262d362efb6e7",
+    "size_mb": 257.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.29/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "897994a002e9a7d3212d16861cbdde1326d652f18677e1cbafa789776b60f6b7",
-    "size_mb": 224.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.29"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "c4e28d00640615789739c0aaecbaa7c8fbfec56e8e7d44419525c8fc51be4a57",
+    "size_mb": 225.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.29/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "4ea71832044a043298fbbec398f5104a0a6d909e776ec4d77ccc4adff7853b69",
-    "size_mb": 206.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.29"
-  },
-  "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.29/SPOS-ContractOffice-Setup.exe",
-    "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
-    "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.29"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "6f33109b2377601ac6f7a7030ee2229d641b714c0fde2b4b35b2a72120c530ed",
+    "size_mb": 206.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
   }
 }
