@@ -1,43 +1,49 @@
 {
-  "latest_version": "1.9.30",
+  "latest_version": "1.9.31",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.30 — نبضات النشاط لخادم التراخيص: مكتب العقود الآن يُبلّغ عن كل فتح للنظام وكل 6 ساعات أثناء العمل، فيظهر عملاؤك في «إحصائيات النشاط» بتطبيق المدير v2.7.0 — من فتح مكتبه ومتى، وآخر دخول لكل عميل. لا شيء يتغير في شاشاتك، والتحديث فوق أي إصدار مباشرة.",
+  "changelog": "v1.9.31 — أرقام إنجليزية موحّدة في كل المنظومة (طلب المالك: «ازل كل الارقام العربية واستبدلها بالإنجليزية 123»): مسح شامل لكل نصوص المنظومة أزال الأرقام العربية الهندية (من صفر إلى تسعة) واستبدلها بالإنجليزية (123) بلا استثناء — 95 رقماً في 13 ملفاً شملت واجهات المستخدم ورسائل النظام: قائمة مدة الإقفال التلقائي في الإعدادات (5 دقائق / 10 دقائق / 15 دقيقة / 30 دقيقة)، ورسالة صحة النظام (تتجدد تلقائياً كل 30 ثانية)، وشاشة انتظار الجهاز الفرعي (فحص الاتصال كل 5 ثوانٍ)، ونص شاشة الدخول (30 ثانية)، وتذييل تقرير التشخيص (آخر 120 سطراً من server.log)، ورسالة إعادة بناء قاعدة البيانات (محاولة 2 من 2) — مع التأكد أن كل تنسيقات المبالغ والتواريخ في المنظومة كانت أصلاً بأرقام إنجليزية (ar-LY وar-EG-u-nu-latn) فبقيت كما هي بلا أي تغيير + 🎯 ثمرة مراجعة الدقة: شارة الإصدار في شاشات الإعداد والترخيص كانت محجوزة «الإصدار 1.0.0» مهما تقدّمت المنظومة — صارت تجلب الرقم الحقيقي (1.9.31) من الخادم في ثلاث شاشات (الإعداد الأولي وشاشة تفعيل الترخيص وبطاقة الترخيص) — التحديث مباشر فوق أي إصدار: بياناتك وقاعدتك وقوالبك كما هي تماماً",
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.30 — نبضات النشاط لخادم التراخيص: مكتب العقود الآن يُبلّغ عن كل فتح للنظام وكل 6 ساعات أثناء العمل، فيظهر عملاؤك في «إحصائيات النشاط» بتطبيق المدير v2.7.0 — من فتح مكتبه ومتى، وآخر دخول لكل عميل. لا شيء يتغير في شاشاتك، والتحديث فوق أي إصدار مباشرة.",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Setup.exe",
+    "changelog": "v1.9.31 — أرقام إنجليزية موحّدة في كل المنظومة (طلب المالك: «ازل كل الارقام العربية واستبدلها بالإنجليزية 123»): مسح شامل لكل نصوص المنظومة أزال الأرقام العربية الهندية (من صفر إلى تسعة) واستبدلها بالإنجليزية (123) بلا استثناء — 95 رقماً في 13 ملفاً شملت واجهات المستخدم ورسائل النظام: قائمة مدة الإقفال التلقائي في الإعدادات (5 دقائق / 10 دقائق / 15 دقيقة / 30 دقيقة)، ورسالة صحة النظام (تتجدد تلقائياً كل 30 ثانية)، وشاشة انتظار الجهاز الفرعي (فحص الاتصال كل 5 ثوانٍ)، ونص شاشة الدخول (30 ثانية)، وتذييل تقرير التشخيص (آخر 120 سطراً من server.log)، ورسالة إعادة بناء قاعدة البيانات (محاولة 2 من 2) — مع التأكد أن كل تنسيقات المبالغ والتواريخ في المنظومة كانت أصلاً بأرقام إنجليزية (ar-LY وar-EG-u-nu-latn) فبقيت كما هي بلا أي تغيير + 🎯 ثمرة مراجعة الدقة: شارة الإصدار في شاشات الإعداد والترخيص كانت محجوزة «الإصدار 1.0.0» مهما تقدّمت المنظومة — صارت تجلب الرقم الحقيقي (1.9.31) من الخادم في ثلاث شاشات (الإعداد الأولي وشاشة تفعيل الترخيص وبطاقة الترخيص) — التحديث مباشر فوق أي إصدار: بياناتك وقاعدتك وقوالبك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Setup.exe",
     "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "833d59e570ebc2e6e57550d6ef745aad51c89c3eaa0f727a8225e950917d3e59",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "1544ed051a5d62cba7f3f569a3ba0767d34bf1c50f2efd532985c5c607bed944",
     "size_mb": 304.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "833d59e570ebc2e6e57550d6ef745aad51c89c3eaa0f727a8225e950917d3e59",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "1544ed051a5d62cba7f3f569a3ba0767d34bf1c50f2efd532985c5c607bed944",
     "size_mb": 304.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "35474a01d287d129be231fed08edfe7994801fddeb34f518c02262d362efb6e7",
-    "size_mb": 257.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "40c136ac771012ec095b77969d312b5e40cd6fd6f5accb74d6fd381b6e27e370",
+    "size_mb": 258.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "c4e28d00640615789739c0aaecbaa7c8fbfec56e8e7d44419525c8fc51be4a57",
-    "size_mb": 225.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "054d86f360147c629ada9e582ae2eec244580289e836f9287d9bee9e8c8abdad",
+    "size_mb": 226.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.30/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "6f33109b2377601ac6f7a7030ee2229d641b714c0fde2b4b35b2a72120c530ed",
-    "size_mb": 206.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.30"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "e1359de66e0d0ad91b74a791276afecdc23e7a2b7d2349fba4ae2a6d499cd609",
+    "size_mb": 206.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+  },
+  "installer": {
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Setup.exe",
+    "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
+    "size_mb": 1.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
   }
 }
