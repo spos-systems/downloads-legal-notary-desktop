@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.31",
+  "latest_version": "1.9.32",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.31 — أرقام إنجليزية موحّدة في كل المنظومة (طلب المالك: «ازل كل الارقام العربية واستبدلها بالإنجليزية 123»): مسح شامل لكل نصوص المنظومة أزال الأرقام العربية الهندية (من صفر إلى تسعة) واستبدلها بالإنجليزية (123) بلا استثناء — 95 رقماً في 13 ملفاً شملت واجهات المستخدم ورسائل النظام: قائمة مدة الإقفال التلقائي في الإعدادات (5 دقائق / 10 دقائق / 15 دقيقة / 30 دقيقة)، ورسالة صحة النظام (تتجدد تلقائياً كل 30 ثانية)، وشاشة انتظار الجهاز الفرعي (فحص الاتصال كل 5 ثوانٍ)، ونص شاشة الدخول (30 ثانية)، وتذييل تقرير التشخيص (آخر 120 سطراً من server.log)، ورسالة إعادة بناء قاعدة البيانات (محاولة 2 من 2) — مع التأكد أن كل تنسيقات المبالغ والتواريخ في المنظومة كانت أصلاً بأرقام إنجليزية (ar-LY وar-EG-u-nu-latn) فبقيت كما هي بلا أي تغيير + 🎯 ثمرة مراجعة الدقة: شارة الإصدار في شاشات الإعداد والترخيص كانت محجوزة «الإصدار 1.0.0» مهما تقدّمت المنظومة — صارت تجلب الرقم الحقيقي (1.9.31) من الخادم في ثلاث شاشات (الإعداد الأولي وشاشة تفعيل الترخيص وبطاقة الترخيص) — التحديث مباشر فوق أي إصدار: بياناتك وقاعدتك وقوالبك كما هي تماماً",
+  "changelog": "v1.9.32 — ثمرة المراجعة الدقيقة الشاملة (طلب المالك: «اريد مراجعه دقيقه لكل شي من منطق العقود للحفظ للمال وغيره فنحن نريد دقه مبهره وبعدها الدقه في حمايه حقوقنا والاكواد»): أربع مراجعات عميقة متوازية لمنطق العقود والمبالغ والتراخيص والبيانات أسفرت عن إصلاحات جوهرية في ثلاثة محاور — (1) دقة المال: أرقام العقود والسندات بتسلسل متصل لا يتعطل بعد الحذف ولا يعيد استخدام رقم وثيقة رسمية، تسجيل الدفعة ذرّي (العقد والسند معاً أو لا شيء)، حذف السند يُنقص المحصَّل من العقد، السند اليدوي المرتبط بالعقد يُحتسب في محصَّله، المستحقات تُحسب برسوم كل عقد بمبلغه لا بأكبر عقد، بوابة قيم ترفض المبالغ السالبة والفاسدة، تفقيط السند المطبوع يشمل القروش كالشاشة تماماً، أتعاب المكتب في التقارير من سندات القبض فقط مطابقة للإقفالات، وحدود اليوم في المخططات والتقارير محلية فلا ينسب سند الفجر لليوم السابق (2) دقة العقود: آلة حالات موحّدة لا تخفض عقداً معتمداً موقّعاً أبداً، الاعتماد الإلكتروني يفرض توقيع الطرفين، لا حذف للوثائق الرسمية (المعتمدة/الموقعة) — الأرشفة سبيلها، حذف طرف له عقود ممنوع، تمديد العقد المنتهي يعيده لحالته الأصلية لا إلى «معتمد» عمياء، إشعارات الانتهاء بلا تكرار، وقائمة العقود بترقيم صفحي كامل (3) حماية الحقوق والأكواد: كوكي الجلسة موقّع HMAC فلا يُزوَّر من جهاز آخر، قفل محاولات الدخول الفاشلة، كلمات مرور المستخدمين bcrypt مملّحة وبصمتها محجوبة عن سجل التدقيق، الخادم يرتبط بـ127.0.0.1 إلا في الوضع الشبكي، مسار مسح قاعدة PostgreSQL صار خلف بوابة مدير، قناة التحديث لا تثق بمانيفست من العميل وتشترط HTTPS وبصمة إلزامية، وكل مسارات القراءة الحساسة (العقود والسندات والأطراف والنسخ والتقارير) صارت خلف جلسة — (4) حفظ البيانات: أسعار القوالب داخل كل نسخة احتياطية بعد أن كانت تسقط كلياً — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.31 — أرقام إنجليزية موحّدة في كل المنظومة (طلب المالك: «ازل كل الارقام العربية واستبدلها بالإنجليزية 123»): مسح شامل لكل نصوص المنظومة أزال الأرقام العربية الهندية (من صفر إلى تسعة) واستبدلها بالإنجليزية (123) بلا استثناء — 95 رقماً في 13 ملفاً شملت واجهات المستخدم ورسائل النظام: قائمة مدة الإقفال التلقائي في الإعدادات (5 دقائق / 10 دقائق / 15 دقيقة / 30 دقيقة)، ورسالة صحة النظام (تتجدد تلقائياً كل 30 ثانية)، وشاشة انتظار الجهاز الفرعي (فحص الاتصال كل 5 ثوانٍ)، ونص شاشة الدخول (30 ثانية)، وتذييل تقرير التشخيص (آخر 120 سطراً من server.log)، ورسالة إعادة بناء قاعدة البيانات (محاولة 2 من 2) — مع التأكد أن كل تنسيقات المبالغ والتواريخ في المنظومة كانت أصلاً بأرقام إنجليزية (ar-LY وar-EG-u-nu-latn) فبقيت كما هي بلا أي تغيير + 🎯 ثمرة مراجعة الدقة: شارة الإصدار في شاشات الإعداد والترخيص كانت محجوزة «الإصدار 1.0.0» مهما تقدّمت المنظومة — صارت تجلب الرقم الحقيقي (1.9.31) من الخادم في ثلاث شاشات (الإعداد الأولي وشاشة تفعيل الترخيص وبطاقة الترخيص) — التحديث مباشر فوق أي إصدار: بياناتك وقاعدتك وقوالبك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Setup.exe",
+    "changelog": "v1.9.32 — ثمرة المراجعة الدقيقة الشاملة (طلب المالك: «اريد مراجعه دقيقه لكل شي من منطق العقود للحفظ للمال وغيره فنحن نريد دقه مبهره وبعدها الدقه في حمايه حقوقنا والاكواد»): أربع مراجعات عميقة متوازية لمنطق العقود والمبالغ والتراخيص والبيانات أسفرت عن إصلاحات جوهرية في ثلاثة محاور — (1) دقة المال: أرقام العقود والسندات بتسلسل متصل لا يتعطل بعد الحذف ولا يعيد استخدام رقم وثيقة رسمية، تسجيل الدفعة ذرّي (العقد والسند معاً أو لا شيء)، حذف السند يُنقص المحصَّل من العقد، السند اليدوي المرتبط بالعقد يُحتسب في محصَّله، المستحقات تُحسب برسوم كل عقد بمبلغه لا بأكبر عقد، بوابة قيم ترفض المبالغ السالبة والفاسدة، تفقيط السند المطبوع يشمل القروش كالشاشة تماماً، أتعاب المكتب في التقارير من سندات القبض فقط مطابقة للإقفالات، وحدود اليوم في المخططات والتقارير محلية فلا ينسب سند الفجر لليوم السابق (2) دقة العقود: آلة حالات موحّدة لا تخفض عقداً معتمداً موقّعاً أبداً، الاعتماد الإلكتروني يفرض توقيع الطرفين، لا حذف للوثائق الرسمية (المعتمدة/الموقعة) — الأرشفة سبيلها، حذف طرف له عقود ممنوع، تمديد العقد المنتهي يعيده لحالته الأصلية لا إلى «معتمد» عمياء، إشعارات الانتهاء بلا تكرار، وقائمة العقود بترقيم صفحي كامل (3) حماية الحقوق والأكواد: كوكي الجلسة موقّع HMAC فلا يُزوَّر من جهاز آخر، قفل محاولات الدخول الفاشلة، كلمات مرور المستخدمين bcrypt مملّحة وبصمتها محجوبة عن سجل التدقيق، الخادم يرتبط بـ127.0.0.1 إلا في الوضع الشبكي، مسار مسح قاعدة PostgreSQL صار خلف بوابة مدير، قناة التحديث لا تثق بمانيفست من العميل وتشترط HTTPS وبصمة إلزامية، وكل مسارات القراءة الحساسة (العقود والسندات والأطراف والنسخ والتقارير) صارت خلف جلسة — (4) حفظ البيانات: أسعار القوالب داخل كل نسخة احتياطية بعد أن كانت تسقط كلياً — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.32/SPOS-ContractOffice-Setup.exe",
     "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.32"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "1544ed051a5d62cba7f3f569a3ba0767d34bf1c50f2efd532985c5c607bed944",
-    "size_mb": 304.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.32/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "f1d92320dc5f5bfdaad229b49685efd0e4ea4fa4b070af4b89afcc34e83dac7c",
+    "size_mb": 303.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.32"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "1544ed051a5d62cba7f3f569a3ba0767d34bf1c50f2efd532985c5c607bed944",
-    "size_mb": 304.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.32/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "f1d92320dc5f5bfdaad229b49685efd0e4ea4fa4b070af4b89afcc34e83dac7c",
+    "size_mb": 303.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.32"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "40c136ac771012ec095b77969d312b5e40cd6fd6f5accb74d6fd381b6e27e370",
-    "size_mb": 258.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.32/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "2919b993d5a42fc5261444cac7ebbea4ba27127602b9626520f4aee045385cab",
+    "size_mb": 256,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.32"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "054d86f360147c629ada9e582ae2eec244580289e836f9287d9bee9e8c8abdad",
-    "size_mb": 226.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.32/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "1bc3535895a049f3aa25b183e89e54eaa35d9d917e4a442cf17ed3360d7773cd",
+    "size_mb": 224.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.32"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "e1359de66e0d0ad91b74a791276afecdc23e7a2b7d2349fba4ae2a6d499cd609",
-    "size_mb": 206.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.32/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "ab9661f7024e02e1cf411181bd90d4fd6604c5f450d969a091bc6caa01fe6ec6",
+    "size_mb": 207.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.32"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.31/SPOS-ContractOffice-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.32/SPOS-ContractOffice-Setup.exe",
     "sha256": "e6d3e8cd0fb898cd7f5d151a62439f63a54b6c2bb72934872401f5734a903c71",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.31"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.32"
   }
 }
