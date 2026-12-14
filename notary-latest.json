@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.34",
+  "latest_version": "1.9.35",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.34 — إصلاح عطل «فشل التحديث — قناة التحديث تشترط HTTPS» عند 15% (بلاغ المالك): فحص HTTPS الإلزامي منذ v1.9.32 كان بنمط خاطئ برابط $ لا يطابق أي رابط حقيقي أبداً ففشل كل تحديث تلقائي لحظة بدء التنزيل برسالة «قناة التحديث تشترط HTTPS» رغم أن الروابط سليمة HTTPS فعلاً — الفحص الآن من URL صريح وشرط HTTPS باقٍ كما هو (لا تنازل أمنياً) — وزادت متانة القناة: انقطاع الإنترنت منتصف التنزيل لم يعد يفشل التحديث (استئناف من آخر بايتة على القرص عبر Range: bytes=N- حتى ثلاث إعادات متدرجة) ورسائل أخطاء الشبكة صارت عربية مفهومة بدل نص Node الخام — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً: الترخيص الجسري الصادر من صولة (bridgeExpiryDate) لم يعد يعرض زر الترقية العائم ولا نافذتها — فالمكتب الذي يعمل بصلاحية جسر ترقيته قيد المعالجة عند صولة أصلاً والعدّاد التنازلي تشويش لا يخدمه — والجهاز الفرعي (وضع الجسر إلى الرئيسي عبر مقعد جسري) لم يعد يعرض الودجت أيضاً: ترخيصه يُدار بالكامل من الجهاز الرئيسي فلا معنى لترقية من الفرعي — الحسم محلي صارم من DEVICE_ROLE ورابط القاعدة (نهج loadNetConfig) داخل getSecurityStatus نفسها (isBridge + deviceRole)، وتعذّر الحسم يبقي السلوك كما كان (لا قفل على غير يقين) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
+  "changelog": "v1.9.35 — استعادة خادم قاعدة البيانات المدمج (pg-runtime) إلى حزمة ويندوز: بناءا v1.9.33 وv1.9.34 نُشرا بلا resources/pg-runtime إطلاقاً (الحجم انخفض من 304 إلى 258 م.ب — عين المالك التقطت الانخفاض وشكت في البناء وصدقت شكها) فأي تثبيت أو تحديث إليهما على ويندوز يفقد خادم PostgreSQL المدمج الذي يقوم عليه الوضع الشبكي والجهاز الرئيسي (قاعدة SQLite للجهاز الواحد سليمة لا تُمس) — الجذر: علامة «تجهيز جاهز» داخل مجلد التجهيز وُثقت بلا أي تحقق من المحتوى فمرّت شجرة فارغة تحمل ملف العلامة الفارغ وحده إلى التغليف ونُشرت كما هي — العلاج: العلامة لا تُقبل الآن إلا بتحقق فعلي (ثنائي postgres.exe + عدد ملفات كامل) وبوابات إجبارية ثلاث (بعد electron-builder وعلى الشجرة غير المضغوطة وعلى الأرشيف النهائي قبل أي رفع) تمنع نشر أي حزمة بلا الخادم المدمج مهما حدث upstream — إصدارا v1.9.33 وv1.9.34 سُحبا من النشر نهائياً كي لا يثبتهما أحد — من على v1.9.33 أو v1.9.34: هذا التحديث يعيد الخادم المدمج تلقائياً — من على v1.9.32: حمّل يدوياً مرة واحدة (محدّثه المعطوب لا يستطيع التنزيل) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.34 — إصلاح عطل «فشل التحديث — قناة التحديث تشترط HTTPS» عند 15% (بلاغ المالك): فحص HTTPS الإلزامي منذ v1.9.32 كان بنمط خاطئ برابط $ لا يطابق أي رابط حقيقي أبداً ففشل كل تحديث تلقائي لحظة بدء التنزيل برسالة «قناة التحديث تشترط HTTPS» رغم أن الروابط سليمة HTTPS فعلاً — الفحص الآن من URL صريح وشرط HTTPS باقٍ كما هو (لا تنازل أمنياً) — وزادت متانة القناة: انقطاع الإنترنت منتصف التنزيل لم يعد يفشل التحديث (استئناف من آخر بايتة على القرص عبر Range: bytes=N- حتى ثلاث إعادات متدرجة) ورسائل أخطاء الشبكة صارت عربية مفهومة بدل نص Node الخام — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً: الترخيص الجسري الصادر من صولة (bridgeExpiryDate) لم يعد يعرض زر الترقية العائم ولا نافذتها — فالمكتب الذي يعمل بصلاحية جسر ترقيته قيد المعالجة عند صولة أصلاً والعدّاد التنازلي تشويش لا يخدمه — والجهاز الفرعي (وضع الجسر إلى الرئيسي عبر مقعد جسري) لم يعد يعرض الودجت أيضاً: ترخيصه يُدار بالكامل من الجهاز الرئيسي فلا معنى لترقية من الفرعي — الحسم محلي صارم من DEVICE_ROLE ورابط القاعدة (نهج loadNetConfig) داخل getSecurityStatus نفسها (isBridge + deviceRole)، وتعذّر الحسم يبقي السلوك كما كان (لا قفل على غير يقين) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Setup.exe",
-    "sha256": "ba82fc61dc58aa90b89cf5fb4e1968bf81e149f5fbf11fb554530c0fcfd4ffe6",
+    "changelog": "v1.9.35 — استعادة خادم قاعدة البيانات المدمج (pg-runtime) إلى حزمة ويندوز: بناءا v1.9.33 وv1.9.34 نُشرا بلا resources/pg-runtime إطلاقاً (الحجم انخفض من 304 إلى 258 م.ب — عين المالك التقطت الانخفاض وشكت في البناء وصدقت شكها) فأي تثبيت أو تحديث إليهما على ويندوز يفقد خادم PostgreSQL المدمج الذي يقوم عليه الوضع الشبكي والجهاز الرئيسي (قاعدة SQLite للجهاز الواحد سليمة لا تُمس) — الجذر: علامة «تجهيز جاهز» داخل مجلد التجهيز وُثقت بلا أي تحقق من المحتوى فمرّت شجرة فارغة تحمل ملف العلامة الفارغ وحده إلى التغليف ونُشرت كما هي — العلاج: العلامة لا تُقبل الآن إلا بتحقق فعلي (ثنائي postgres.exe + عدد ملفات كامل) وبوابات إجبارية ثلاث (بعد electron-builder وعلى الشجرة غير المضغوطة وعلى الأرشيف النهائي قبل أي رفع) تمنع نشر أي حزمة بلا الخادم المدمج مهما حدث upstream — إصدارا v1.9.33 وv1.9.34 سُحبا من النشر نهائياً كي لا يثبتهما أحد — من على v1.9.33 أو v1.9.34: هذا التحديث يعيد الخادم المدمج تلقائياً — من على v1.9.32: حمّل يدوياً مرة واحدة (محدّثه المعطوب لا يستطيع التنزيل) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Setup.exe",
+    "sha256": "51fed785572bbff8833ce2bd3ae2d5c64272ece3a98eff198f88220017546058",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "2127f22f064681e20129826770056db1a0479a9df6efdc1528ccae9311c76dbb",
-    "size_mb": 258.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "5a6aacac57a68f2509d2bf1561682bc2b3e2b5fe71ef99998141c2c69fd5455c",
+    "size_mb": 303.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "2127f22f064681e20129826770056db1a0479a9df6efdc1528ccae9311c76dbb",
-    "size_mb": 258.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "5a6aacac57a68f2509d2bf1561682bc2b3e2b5fe71ef99998141c2c69fd5455c",
+    "size_mb": 303.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "c9e3e246952b4a36e220e1ffbba5a573836946897efbd29e0334c7f9b3367766",
-    "size_mb": 256.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "77de2d3c8e5baa0300fd9a198a26f7045f54fd4e0bbaa0151ceb37fe70256282",
+    "size_mb": 256,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "308fda827e15fffc80294d76591e195a74bc5bdf2fa9cf99071af9c7312cf833",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "922cbe70bc654f0961aa42b2f3caace9819d9c63ad8f169a76b6b202524d754a",
     "size_mb": 224.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "8806dde22084708632c9431dbc3735bca917280f83d4edc42b89a2afaa801de1",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "d89ac928089ff5d259b00e502040533577b02ae36bb5563bb3b297f8b31a77e7",
     "size_mb": 206.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Setup.exe",
-    "sha256": "ba82fc61dc58aa90b89cf5fb4e1968bf81e149f5fbf11fb554530c0fcfd4ffe6",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Setup.exe",
+    "sha256": "51fed785572bbff8833ce2bd3ae2d5c64272ece3a98eff198f88220017546058",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
   }
 }
