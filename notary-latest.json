@@ -1,49 +1,49 @@
 {
-  "latest_version": "1.9.33",
+  "latest_version": "1.9.34",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.33 — ودجت الترقية لا يظهر أبداً في وضع الجسر (طلب المالك: «لايجب ابدا ان يظهر ودجت الترقيه في وضع الجسر»): الترخيص الجسري الصادر من صولة (bridgeExpiryDate) لم يعد يعرض زر الترقية العائم ولا نافذتها — فالمكتب الذي يعمل بصلاحية جسر ترقيته قيد المعالجة عند صولة أصلاً والعدّاد التنازلي تشويش لا يخدمه — والجهاز الفرعي (وضع الجسر إلى الرئيسي عبر مقعد جسري) لم يعد يعرض الودجت أيضاً: ترخيصه يُدار بالكامل من الجهاز الرئيسي فلا معنى لترقية من الفرعي — الحسم محلي صارم من DEVICE_ROLE ورابط القاعدة (نهج loadNetConfig) داخل getSecurityStatus نفسها (isBridge + deviceRole)، وتعذّر الحسم يبقي السلوك كما كان (لا قفل على غير يقين) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
+  "changelog": "v1.9.34 — إصلاح عطل «فشل التحديث — قناة التحديث تشترط HTTPS» عند 15% (بلاغ المالك): فحص HTTPS الإلزامي منذ v1.9.32 كان بنمط خاطئ برابط $ لا يطابق أي رابط حقيقي أبداً ففشل كل تحديث تلقائي لحظة بدء التنزيل برسالة «قناة التحديث تشترط HTTPS» رغم أن الروابط سليمة HTTPS فعلاً — الفحص الآن من URL صريح وشرط HTTPS باقٍ كما هو (لا تنازل أمنياً) — وزادت متانة القناة: انقطاع الإنترنت منتصف التنزيل لم يعد يفشل التحديث (استئناف من آخر بايتة على القرص عبر Range: bytes=N- حتى ثلاث إعادات متدرجة) ورسائل أخطاء الشبكة صارت عربية مفهومة بدل نص Node الخام — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً: الترخيص الجسري الصادر من صولة (bridgeExpiryDate) لم يعد يعرض زر الترقية العائم ولا نافذتها — فالمكتب الذي يعمل بصلاحية جسر ترقيته قيد المعالجة عند صولة أصلاً والعدّاد التنازلي تشويش لا يخدمه — والجهاز الفرعي (وضع الجسر إلى الرئيسي عبر مقعد جسري) لم يعد يعرض الودجت أيضاً: ترخيصه يُدار بالكامل من الجهاز الرئيسي فلا معنى لترقية من الفرعي — الحسم محلي صارم من DEVICE_ROLE ورابط القاعدة (نهج loadNetConfig) داخل getSecurityStatus نفسها (isBridge + deviceRole)، وتعذّر الحسم يبقي السلوك كما كان (لا قفل على غير يقين) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.33 — ودجت الترقية لا يظهر أبداً في وضع الجسر (طلب المالك: «لايجب ابدا ان يظهر ودجت الترقيه في وضع الجسر»): الترخيص الجسري الصادر من صولة (bridgeExpiryDate) لم يعد يعرض زر الترقية العائم ولا نافذتها — فالمكتب الذي يعمل بصلاحية جسر ترقيته قيد المعالجة عند صولة أصلاً والعدّاد التنازلي تشويش لا يخدمه — والجهاز الفرعي (وضع الجسر إلى الرئيسي عبر مقعد جسري) لم يعد يعرض الودجت أيضاً: ترخيصه يُدار بالكامل من الجهاز الرئيسي فلا معنى لترقية من الفرعي — الحسم محلي صارم من DEVICE_ROLE ورابط القاعدة (نهج loadNetConfig) داخل getSecurityStatus نفسها (isBridge + deviceRole)، وتعذّر الحسم يبقي السلوك كما كان (لا قفل على غير يقين) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.33/SPOS-ContractOffice-Setup.exe",
-    "sha256": "8319837d0932218f1ac647a987bfc1d5961689c088345343dc35c8b9a6272205",
+    "changelog": "v1.9.34 — إصلاح عطل «فشل التحديث — قناة التحديث تشترط HTTPS» عند 15% (بلاغ المالك): فحص HTTPS الإلزامي منذ v1.9.32 كان بنمط خاطئ برابط $ لا يطابق أي رابط حقيقي أبداً ففشل كل تحديث تلقائي لحظة بدء التنزيل برسالة «قناة التحديث تشترط HTTPS» رغم أن الروابط سليمة HTTPS فعلاً — الفحص الآن من URL صريح وشرط HTTPS باقٍ كما هو (لا تنازل أمنياً) — وزادت متانة القناة: انقطاع الإنترنت منتصف التنزيل لم يعد يفشل التحديث (استئناف من آخر بايتة على القرص عبر Range: bytes=N- حتى ثلاث إعادات متدرجة) ورسائل أخطاء الشبكة صارت عربية مفهومة بدل نص Node الخام — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً: الترخيص الجسري الصادر من صولة (bridgeExpiryDate) لم يعد يعرض زر الترقية العائم ولا نافذتها — فالمكتب الذي يعمل بصلاحية جسر ترقيته قيد المعالجة عند صولة أصلاً والعدّاد التنازلي تشويش لا يخدمه — والجهاز الفرعي (وضع الجسر إلى الرئيسي عبر مقعد جسري) لم يعد يعرض الودجت أيضاً: ترخيصه يُدار بالكامل من الجهاز الرئيسي فلا معنى لترقية من الفرعي — الحسم محلي صارم من DEVICE_ROLE ورابط القاعدة (نهج loadNetConfig) داخل getSecurityStatus نفسها (isBridge + deviceRole)، وتعذّر الحسم يبقي السلوك كما كان (لا قفل على غير يقين) — التحديث مباشر فوق أي إصدار: بياناتك وقواعدك وقوالبك وتراخيصك كما هي تماماً",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ba82fc61dc58aa90b89cf5fb4e1968bf81e149f5fbf11fb554530c0fcfd4ffe6",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.33"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.33/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "8dca5d48567fa22c56d3f6852b48926a19f154ff0d5f31129b48815d66a6657b",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "2127f22f064681e20129826770056db1a0479a9df6efdc1528ccae9311c76dbb",
     "size_mb": 258.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.33"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.33/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "8dca5d48567fa22c56d3f6852b48926a19f154ff0d5f31129b48815d66a6657b",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "2127f22f064681e20129826770056db1a0479a9df6efdc1528ccae9311c76dbb",
     "size_mb": 258.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.33"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.33/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "f98ff20f325e566c7008283bf021a49b12bae03a71ecad7f2ebc7e3ce5b4f3fd",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "c9e3e246952b4a36e220e1ffbba5a573836946897efbd29e0334c7f9b3367766",
     "size_mb": 256.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.33"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.33/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "9d405654109e34359d6985a0096df6c6e8c294c5f668706b3ae07f86d1ee283d",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "308fda827e15fffc80294d76591e195a74bc5bdf2fa9cf99071af9c7312cf833",
     "size_mb": 224.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.33"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.33/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "2cd212192f022d34fb45821f961c551aeae30a2417e86ec4aa0cf4fba144fc82",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "8806dde22084708632c9431dbc3735bca917280f83d4edc42b89a2afaa801de1",
     "size_mb": 206.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.33"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.33/SPOS-ContractOffice-Setup.exe",
-    "sha256": "8319837d0932218f1ac647a987bfc1d5961689c088345343dc35c8b9a6272205",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.34/SPOS-ContractOffice-Setup.exe",
+    "sha256": "ba82fc61dc58aa90b89cf5fb4e1968bf81e149f5fbf11fb554530c0fcfd4ffe6",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.33"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.34"
   }
 }
