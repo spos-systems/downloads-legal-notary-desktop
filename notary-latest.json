@@ -1,61 +1,59 @@
 {
-  "latest_version": "1.9.35",
+  "latest_version": "1.9.36",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.35 — حزمة ويندوز تصل كاملة المكوّنات مع خادم قاعدة البيانات المدمج الذي يقوم عليه الوضع الشبكي والجهاز الرئيسي، وفحوصات سلامة تلقائية تضمن اكتمال كل حزمة قبل وصولها إليك — التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً",
+  "changelog": "v1.9.36 — تحديث صيانة وتجربة تحديث أرحب: ملاحظات التحديث صارت نقاطاً قصيرة واضحة تخص مكتبك — والتحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً",
+  "features": [
+    "ملاحظات التحديث صارت نقاطاً قصيرة واضحة — تقرأ ما يهم مكتبك في ثوانٍ، بلا تفاصيل تقنية لا تخصك",
+    "صيانة دورية للنظام تُبقي عمل مكتبك اليومي ثابتاً وسلساً على ويندوز ولينكس",
+    "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
+  ],
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.35 — حزمة ويندوز تصل كاملة المكوّنات مع خادم قاعدة البيانات المدمج الذي يقوم عليه الوضع الشبكي والجهاز الرئيسي، وفحوصات سلامة تلقائية تضمن اكتمال كل حزمة قبل وصولها إليك — التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً",
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Setup.exe",
-    "sha256": "51fed785572bbff8833ce2bd3ae2d5c64272ece3a98eff198f88220017546058",
-    "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35",
+    "changelog": "v1.9.36 — تحديث صيانة وتجربة تحديث أرحب: ملاحظات التحديث صارت نقاطاً قصيرة واضحة تخص مكتبك — والتحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً",
     "features": [
-      "حزمة ويندوز تصل الآن كاملة المكوّنات — مع خادم قاعدة البيانات المدمج الذي تقوم عليه مشاركة الشبكة والجهاز الرئيسي",
-      "فحوصات سلامة تلقائية جديدة تضمن اكتمال كل حزمة قبل وصولها إليك",
-      "من كان على v1.9.33 أو v1.9.34: هذا التحديث يكتمل لمكتبه بكل مكوناته تلقائياً فور التثبيت",
+      "ملاحظات التحديث صارت نقاطاً قصيرة واضحة — تقرأ ما يهم مكتبك في ثوانٍ، بلا تفاصيل تقنية لا تخصك",
+      "صيانة دورية للنظام تُبقي عمل مكتبك اليومي ثابتاً وسلساً على ويندوز ولينكس",
       "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
-    ]
+    ],
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Setup.exe",
+    "sha256": "160f71ace56dbd77ca1714173ca1b5b3a773f8cbb2c566dc16d5561345ebe158",
+    "size_mb": 1.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "5a6aacac57a68f2509d2bf1561682bc2b3e2b5fe71ef99998141c2c69fd5455c",
-    "size_mb": 303.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "bd83783ba5c6bfe968fabf22240343e8bf13a00294774d6af4cdbfdea89481b5",
+    "size_mb": 306,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "5a6aacac57a68f2509d2bf1561682bc2b3e2b5fe71ef99998141c2c69fd5455c",
-    "size_mb": 303.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "bd83783ba5c6bfe968fabf22240343e8bf13a00294774d6af4cdbfdea89481b5",
+    "size_mb": 306,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "77de2d3c8e5baa0300fd9a198a26f7045f54fd4e0bbaa0151ceb37fe70256282",
-    "size_mb": 256,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "c20603532c078ffe1a9c788023bd800d0a01ec07f4cd3f74180b0b073e101bcf",
+    "size_mb": 258.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "922cbe70bc654f0961aa42b2f3caace9819d9c63ad8f169a76b6b202524d754a",
-    "size_mb": 224.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "81392c4ac520ffa77a129c5e77be0ad07ff2e3d27465ae9ea5eca6caea2fac8e",
+    "size_mb": 227,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "d89ac928089ff5d259b00e502040533577b02ae36bb5563bb3b297f8b31a77e7",
-    "size_mb": 206.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "74a327971dd54fe0f8566ec781dad0bde9d3ed7a047715a3d1a674770c844779",
+    "size_mb": 206.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.35/SPOS-ContractOffice-Setup.exe",
-    "sha256": "51fed785572bbff8833ce2bd3ae2d5c64272ece3a98eff198f88220017546058",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Setup.exe",
+    "sha256": "160f71ace56dbd77ca1714173ca1b5b3a773f8cbb2c566dc16d5561345ebe158",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.35"
-  },
-  "features": [
-    "حزمة ويندوز تصل الآن كاملة المكوّنات — مع خادم قاعدة البيانات المدمج الذي تقوم عليه مشاركة الشبكة والجهاز الرئيسي",
-    "فحوصات سلامة تلقائية جديدة تضمن اكتمال كل حزمة قبل وصولها إليك",
-    "من كان على v1.9.33 أو v1.9.34: هذا التحديث يكتمل لمكتبه بكل مكوناته تلقائياً فور التثبيت",
-    "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
-  ]
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+  }
 }
