@@ -1,41 +1,41 @@
 {
-  "latest_version": "1.9.39",
+  "latest_version": "1.9.40",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.39 — إصلاحان جوهريان بعد ملاحظاتكم على 1.9.38: (1) الواجهة كانت تُحدَّث فعلاً على الخادم لكن المتصفح الداخلي يواصل عرض النسخة القديمة من الكاش حتى بعد التحديث — الآن يمسح التطبيق الكاش عند كل تشغيل فتظهر كل الإصلاحات فوراً. (2) أزرار الطباعة: نافذة الطباعة تُفتح مرئيةً في مركز الشاشة مع تركيزها وانتظار قصير قبل فتح الحوار، وإعادة محاولة تلقائية إذا فشل ويندوز في قراءة قائمة الطابعات من أول محاولة",
+  "changelog": "v1.9.40 — إصلاح الطباعة نهائياً ومعاينة التقارير صفحات A4 حقيقية: (1) الطباعة: إن رفض ويندوز فتح حوار الطباعة (تعطل تعداد الطابعات الذي ظهر عندك) يفتح التطبيق التقرير تلقائياً كملف PDF في مجلد التنزيلات وبعارض النظام — لن تبقى بدون نسخة مطبوعة أبداً، وعندما يصحح ويندوز أمر الطابعة يعود الحوار الرسمي كما هو. (2) معاينة التقارير: زر توليد أي تقرير يعرضه الآن كصفحات A4 بيضاء واضحة على خلفية رمادية — نفس معاينة محرر القوالب تماماً.",
   "features": [
-    "إصلاح جذري لواجهة ما بعد التحديث: كان الكاش الداخلي يُبقي الشاشات القديمة (واجهة التوكن، المعاينة القديمة) معروضةً حتى بعد التحديث الناجح — الآن يُمسح تلقائياً عند كل تشغيل فترى كل جديد فوراً",
-    "نافذة الطباعة تظهر مرئية منذ لحظة إنشائها وفي مركز الشاشة، ثم تُركَّز ويُنتظر لحظة قبل فتح حوار الطباعة — الحوار يفتح فعلاً بدل رسالة فشل",
-    "إعادة محاولة تلقائية للطباعة: إن فشل ويندوز في تعداد الطابعات من المحاولة الأولى (رسالة Failed to enumerate printers) يعيد النظام المحاولة تلقائياً بعد لحظة قبل إظهار أي خطأ",
-    "معاينة تقارير «تصدير PDF» نفس معاينة محرر القوالب: صفحات A4 واضحة، تكبير وتصغير، ملاءمة العرض أو الصفحة، تنقّل بين الصفحات، وزر طباعة داخل المعاينة",
-    "إعدادات النسخ الاحتياطي أبسط: لا توكن ولا رابط كرون — النسخ التلقائي يعمل داخل التطبيق نفسه عند فتحه حسب الجدول (يومي/أسبوعي/شهري)",
+    "الطباعة لا تفشل مرة أخرى: إن كان حوار الطباعة لدى ويندوز معطلاً (رسالة Failed to enumerate printers) يفتح التطبيق التقرير تلقائياً PDF في مجلد التنزيلات وبعارض النظام — اطبعه أو احفظه من هناك فوراً",
+    "ترتيب أذكى لفتح الحوار: يفحص التطبيق قائمة الطابعات أولاً فلا يضيع وقتاً في محاولات عبثية، ويجرب الحوار بثلاث محاولات متدرجة باسم طابعتك الصريحة إن أمكن",
+    "معاينة التقارير صارت A4 حقيقية: كل تقرير (شهري/سنوي/كشف حساب/رسوم) يُعرض كصفحات A4 بيضاء مفصولة على خلفية رمادية — بعرض 210 ملم مثل الورق المطبوع تماماً",
+    "نافذة الطباعة نفسها صارت أجمل: التقرير يظهر فيها كصفحات ورقية مرتبة بدل نص أبيض متواصل",
+    "كل إصلاحات 1.9.38 و1.9.39 محفوظة: معاينة محرر القوالب في كل مكان، لا توكن ولا كرون في النسخ الاحتياطي، ومسح الكاش عند كل تشغيل",
     "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
   ],
   "launcher": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.39/SPOS-ContractOffice-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.40/SPOS-ContractOffice-Setup.exe",
     "sha256": "141b5974db5d326a18f784a5bbcca0ddb4ccb1674f7b8cb6d52a0cdb552e22cf"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.39/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "624817cf3b3be10b2ccab1f8c982ce43059b2b07c1cac7feb5a848c8853e750a"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.40/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "e959956a5d1330311fe1d28871ddcfe8c33f5c5c84d56c76418ba295485adb54"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.39/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "624817cf3b3be10b2ccab1f8c982ce43059b2b07c1cac7feb5a848c8853e750a"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.40/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "e959956a5d1330311fe1d28871ddcfe8c33f5c5c84d56c76418ba295485adb54"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.39/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "8a76794f15ec0f3d13e19aedb497f1d4612fba445fc831c358c727149b9bd057"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.40/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "94ba927af8282443ede05758e908074741cb4dd10a12524470cc3aa4521dc648"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.39/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "1e10ad493dbe080d67e7ba06ba438752adb8d6ab44d2466854622d6c12f50f98"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.40/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "54d0606bade4b7dfb40df24543d27616dd21efd9e7a417e03b835bcac762ae4a"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.39/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "20ebd8b96721ca4f9c02fa0881f2a8db2b04e7fd7a9c3a25fe0455c34cfc7f89"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.40/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "5a89ad6faac25ce26d8e2a9d9c56973aa70511c79619263aca37972777475bba"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.39/SPOS-ContractOffice-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.40/SPOS-ContractOffice-Setup.exe",
     "sha256": "141b5974db5d326a18f784a5bbcca0ddb4ccb1674f7b8cb6d52a0cdb552e22cf"
   }
 }
