@@ -1,63 +1,63 @@
 {
-  "latest_version": "1.9.37",
+  "latest_version": "1.9.38",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.37 — نسخك الاحتياطية صارت موثوقة ومرئية: نسخة يومية تلقائية فعلاً مع مؤشر حالتها في لوحة التحكم، طباعة التقارير المتقدمة تعمل، معاينة PDF نظيفة بلا هوامش سوداء، وصلاحيات دقيقة لصفحات كل موظف",
+  "changelog": "v1.9.38 — الطباعة تفتح حوارها فعلاً، معاينة التقارير صارت معاينة محرر القوالب نفسها (تكبير/تصغير/تنقّل بين الصفحات)، واختفت واجهة التوكن من إعدادات النسخ الاحتياطي — النسخة اليومية تعمل داخل التطبيق بلا أي إعداد خارجي",
   "features": [
-    "نسخة احتياطية يومية تلقائية موثوقة — وحالتها صارت مرئية أمامك في لوحة التحكم دائماً",
-    "زر طباعة التقرير في التقارير المتقدمة صار يفتح حوار الطباعة فعلاً ويطبع التقرير كاملاً",
-    "معاينة التقارير PDF صارت نظيفة وصافية — بلا هوامش سوداء حول الصفحة",
-    "صلاحيات أدق لكل موظف: تتحكم في الصفحات التي يراها داخل النظام، والمحرر مثلاً لا يرى التقارير المالية",
+    "زر الطباعة يفتح حوار الطباعة فعلاً — كان يظهر إشعار «أُرسل للطباعة» بلا أي حوار بسبب نافذة الطباعة المخفية في إلكترون",
+    "معاينة تقارير تصدير PDF صارت نفس معاينة محرر القوالب المعتمدة: صفحات A4 واضحة، تكبير وتصغير وملاءمة العرض/الصفحة، تنقّل بين الصفحات، وزر طباعة داخل المعاينة",
+    "أي فشل حقيقي في الطباعة يظهر الآن برسالة خطأ واضحة بدل نجاح صامت",
+    "حُذفت واجهة توكن الـ cron ورابطها من إعدادات النسخ الاحتياطي — النسخ التلقائي يعمل داخل التطبيق عند فتحه حسب الجدول (يومي/أسبوعي/شهري) بلا أي إعداد خارجي",
     "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
   ],
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.37 — نسخك الاحتياطية صارت موثوقة ومرئية: نسخة يومية تلقائية فعلاً مع مؤشر حالتها في لوحة التحكم، طباعة التقارير المتقدمة تعمل، معاينة PDF نظيفة بلا هوامش سوداء، وصلاحيات دقيقة لصفحات كل موظف",
+    "changelog": "v1.9.38 — الطباعة تفتح حوارها فعلاً، معاينة التقارير صارت معاينة محرر القوالب نفسها (تكبير/تصغير/تنقّل بين الصفحات)، واختفت واجهة التوكن من إعدادات النسخ الاحتياطي — النسخة اليومية تعمل داخل التطبيق بلا أي إعداد خارجي",
     "features": [
-      "نسخة احتياطية يومية تلقائية موثوقة — وحالتها صارت مرئية أمامك في لوحة التحكم دائماً",
-      "زر طباعة التقرير في التقارير المتقدمة صار يفتح حوار الطباعة فعلاً ويطبع التقرير كاملاً",
-      "معاينة التقارير PDF صارت نظيفة وصافية — بلا هوامش سوداء حول الصفحة",
-      "صلاحيات أدق لكل موظف: تتحكم في الصفحات التي يراها داخل النظام، والمحرر مثلاً لا يرى التقارير المالية",
+      "زر الطباعة يفتح حوار الطباعة فعلاً — كان يظهر إشعار «أُرسل للطباعة» بلا أي حوار بسبب نافذة الطباعة المخفية في إلكترون",
+      "معاينة تقارير تصدير PDF صارت نفس معاينة محرر القوالب المعتمدة: صفحات A4 واضحة، تكبير وتصغير وملاءمة العرض/الصفحة، تنقّل بين الصفحات، وزر طباعة داخل المعاينة",
+      "أي فشل حقيقي في الطباعة يظهر الآن برسالة خطأ واضحة بدل نجاح صامت",
+      "حُذفت واجهة توكن الـ cron ورابطها من إعدادات النسخ الاحتياطي — النسخ التلقائي يعمل داخل التطبيق عند فتحه حسب الجدول (يومي/أسبوعي/شهري) بلا أي إعداد خارجي",
       "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
     ],
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.38/SPOS-ContractOffice-Setup.exe",
     "sha256": "141b5974db5d326a18f784a5bbcca0ddb4ccb1674f7b8cb6d52a0cdb552e22cf",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.38"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "2cd801c44962c6ac746e715218ba36ae7cbf96eac29b7e64497d04201775d387",
-    "size_mb": 303.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.38/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "dfc4ebccc73ad3be3893c3749fbbe283226deca3054f1c017a68d302ad19c92f",
+    "size_mb": 304,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.38"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "2cd801c44962c6ac746e715218ba36ae7cbf96eac29b7e64497d04201775d387",
-    "size_mb": 303.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.38/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "dfc4ebccc73ad3be3893c3749fbbe283226deca3054f1c017a68d302ad19c92f",
+    "size_mb": 304,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.38"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "213bf485977b1b977664882405048915d0ade58f1e6c1a5ba744a4d93be57747",
-    "size_mb": 256.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.38/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "0b70aa96539a6465602c82c2540f4b3d4b66ade71ae7d1e0f71367e0e38a12f9",
+    "size_mb": 256,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.38"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "d68ef78d89b8279c1db3002e55971aec0f1261358e7584aabf094f41e07dcaea",
-    "size_mb": 225.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.38/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "9a6292e18ba8dfc377e3fc37c7d10fe56337b85f62ee9fcc39646eafd493b159",
+    "size_mb": 207.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.38"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "24f114ef4cb215a0a7006bf9fb227d8ef090c63a33b9f7d8759075e9c058446b",
-    "size_mb": 205.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.38/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "b929b14a606f139b024265ad5c6fd1f26a664dc45672d478148129b5d0a5cc03",
+    "size_mb": 187,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.38"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.38/SPOS-ContractOffice-Setup.exe",
     "sha256": "141b5974db5d326a18f784a5bbcca0ddb4ccb1674f7b8cb6d52a0cdb552e22cf",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.38"
   }
 }
