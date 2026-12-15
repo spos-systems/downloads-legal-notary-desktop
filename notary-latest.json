@@ -1,59 +1,63 @@
 {
-  "latest_version": "1.9.36",
+  "latest_version": "1.9.37",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.36 — تحديث صيانة وتجربة تحديث أرحب: ملاحظات التحديث صارت نقاطاً قصيرة واضحة تخص مكتبك — والتحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً",
+  "changelog": "v1.9.37 — نسخك الاحتياطية صارت موثوقة ومرئية: نسخة يومية تلقائية فعلاً مع مؤشر حالتها في لوحة التحكم، طباعة التقارير المتقدمة تعمل، معاينة PDF نظيفة بلا هوامش سوداء، وصلاحيات دقيقة لصفحات كل موظف",
   "features": [
-    "ملاحظات التحديث صارت نقاطاً قصيرة واضحة — تقرأ ما يهم مكتبك في ثوانٍ، بلا تفاصيل تقنية لا تخصك",
-    "صيانة دورية للنظام تُبقي عمل مكتبك اليومي ثابتاً وسلساً على ويندوز ولينكس",
+    "نسخة احتياطية يومية تلقائية موثوقة — وحالتها صارت مرئية أمامك في لوحة التحكم دائماً",
+    "زر طباعة التقرير في التقارير المتقدمة صار يفتح حوار الطباعة فعلاً ويطبع التقرير كاملاً",
+    "معاينة التقارير PDF صارت نظيفة وصافية — بلا هوامش سوداء حول الصفحة",
+    "صلاحيات أدق لكل موظف: تتحكم في الصفحات التي يراها داخل النظام، والمحرر مثلاً لا يرى التقارير المالية",
     "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
   ],
   "launcher": {
     "version": "1.0.1",
-    "changelog": "v1.9.36 — تحديث صيانة وتجربة تحديث أرحب: ملاحظات التحديث صارت نقاطاً قصيرة واضحة تخص مكتبك — والتحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً",
+    "changelog": "v1.9.37 — نسخك الاحتياطية صارت موثوقة ومرئية: نسخة يومية تلقائية فعلاً مع مؤشر حالتها في لوحة التحكم، طباعة التقارير المتقدمة تعمل، معاينة PDF نظيفة بلا هوامش سوداء، وصلاحيات دقيقة لصفحات كل موظف",
     "features": [
-      "ملاحظات التحديث صارت نقاطاً قصيرة واضحة — تقرأ ما يهم مكتبك في ثوانٍ، بلا تفاصيل تقنية لا تخصك",
-      "صيانة دورية للنظام تُبقي عمل مكتبك اليومي ثابتاً وسلساً على ويندوز ولينكس",
+      "نسخة احتياطية يومية تلقائية موثوقة — وحالتها صارت مرئية أمامك في لوحة التحكم دائماً",
+      "زر طباعة التقرير في التقارير المتقدمة صار يفتح حوار الطباعة فعلاً ويطبع التقرير كاملاً",
+      "معاينة التقارير PDF صارت نظيفة وصافية — بلا هوامش سوداء حول الصفحة",
+      "صلاحيات أدق لكل موظف: تتحكم في الصفحات التي يراها داخل النظام، والمحرر مثلاً لا يرى التقارير المالية",
       "التحديث مباشر فوق أي إصدار: بياناتك وعقودك وقوالبك وتراخيصك كما هي تماماً"
     ],
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Setup.exe",
-    "sha256": "160f71ace56dbd77ca1714173ca1b5b3a773f8cbb2c566dc16d5561345ebe158",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Setup.exe",
+    "sha256": "141b5974db5d326a18f784a5bbcca0ddb4ccb1674f7b8cb6d52a0cdb552e22cf",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "bd83783ba5c6bfe968fabf22240343e8bf13a00294774d6af4cdbfdea89481b5",
-    "size_mb": 306,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "2cd801c44962c6ac746e715218ba36ae7cbf96eac29b7e64497d04201775d387",
+    "size_mb": 303.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Windows-x64.zip",
-    "sha256": "bd83783ba5c6bfe968fabf22240343e8bf13a00294774d6af4cdbfdea89481b5",
-    "size_mb": 306,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Windows-x64.zip",
+    "sha256": "2cd801c44962c6ac746e715218ba36ae7cbf96eac29b7e64497d04201775d387",
+    "size_mb": 303.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Linux-x64.zip",
-    "sha256": "c20603532c078ffe1a9c788023bd800d0a01ec07f4cd3f74180b0b073e101bcf",
-    "size_mb": 258.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Linux-x64.zip",
+    "sha256": "213bf485977b1b977664882405048915d0ade58f1e6c1a5ba744a4d93be57747",
+    "size_mb": 256.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Linux-x64.AppImage",
-    "sha256": "81392c4ac520ffa77a129c5e77be0ad07ff2e3d27465ae9ea5eca6caea2fac8e",
-    "size_mb": 227,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Linux-x64.AppImage",
+    "sha256": "d68ef78d89b8279c1db3002e55971aec0f1261358e7584aabf094f41e07dcaea",
+    "size_mb": 225.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Linux-x64.deb",
-    "sha256": "74a327971dd54fe0f8566ec781dad0bde9d3ed7a047715a3d1a674770c844779",
-    "size_mb": 206.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Linux-x64.deb",
+    "sha256": "24f114ef4cb215a0a7006bf9fb227d8ef090c63a33b9f7d8759075e9c058446b",
+    "size_mb": 205.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
   },
   "installer": {
-    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.36/SPOS-ContractOffice-Setup.exe",
-    "sha256": "160f71ace56dbd77ca1714173ca1b5b3a773f8cbb2c566dc16d5561345ebe158",
+    "url": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/download/v1.9.37/SPOS-ContractOffice-Setup.exe",
+    "sha256": "141b5974db5d326a18f784a5bbcca0ddb4ccb1674f7b8cb6d52a0cdb552e22cf",
     "size_mb": 1.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.36"
+    "changelogUrl": "https://github.com/spos-systems/downloads-legal-notary-desktop/releases/tag/v1.9.37"
   }
 }
